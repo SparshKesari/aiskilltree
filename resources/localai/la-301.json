@@ -4579,6 +4579,692 @@
       "type": "Paper",
       "url": "https://proceedings.mlr.press/v235/zhang24bn.html",
       "author": "Zheng Zhang"
+    },
+    {
+      "title": "Building an iOS Application | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/on-device-training/ios-app.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Improve image resolution on mobile | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/superres.html",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Mobile objection detection on iOS | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/deploy-ios.html",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Object detection and pose estimation with YOLOv8 | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/pose-detection.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "On-device Large Language Models with Keras and TensorFlow Lite",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/kerasnlp-tflite",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "On-Device Training: Building an Android Application",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/on-device-training/android-app.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "technobird22/llama-Android-example",
+      "type": "Repo",
+      "url": "https://github.com/technobird22/llama-Android-example",
+      "author": "Tsinghua University",
+      "level": 2
+    },
+    {
+      "title": "abdulmominsakib/localmind",
+      "type": "Repo",
+      "url": "https://github.com/abdulmominsakib/localmind",
+      "author": "abdulmominsakib",
+      "level": 2
+    },
+    {
+      "title": "Create a custom model for your image classifier",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/tflite-computer-vision-train-model?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "Edge Impulse Inferencing on Android",
+      "type": "Repo",
+      "url": "https://github.com/edgeimpulse/example-android-inferencing/blob/main/README.md",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "examples/lite/examples/audio_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/audio_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/gesture_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/gesture_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/image_segmentation/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/image_segmentation/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/model_personalization/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/model_personalization/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/object_detection/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/object_detection/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/pose_estimation/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/pose_estimation/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/text_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/text_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "ExperimentalMachines/openweights",
+      "type": "Repo",
+      "url": "https://github.com/ExperimentalMachines/openweights",
+      "author": "ExperimentalMachines",
+      "level": 2
+    },
+    {
+      "title": "jakansha2001/gemma-on-device-demo",
+      "type": "Repo",
+      "url": "https://github.com/jakansha2001/gemma-on-device-demo",
+      "author": "Jakansha Jain",
+      "level": 2
+    },
+    {
+      "title": "lamaboshi/ai-vision-scanner",
+      "type": "Repo",
+      "url": "https://github.com/lamaboshi/ai-vision-scanner",
+      "author": "lamaboshi",
+      "level": 2
+    },
+    {
+      "title": "rdiazjr/droid-llama: Llama cpp wrapper for android, Run LLM in you own android device",
+      "type": "Repo",
+      "url": "https://github.com/rdiazjr/droid-llama",
+      "author": "rdiazjr",
+      "level": 2
+    },
+    {
+      "title": "Recognize Flowers with TensorFlow Lite on Android",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/recognize-flowers-with-tensorflow-on-android?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "rockname/PhotoSelectionClassifier",
+      "type": "Repo",
+      "url": "https://github.com/rockname/PhotoSelectionClassifier",
+      "author": "rockname",
+      "level": 3
+    },
+    {
+      "title": "RunanywhereAI/react-native-starter-app: React Native Starter App using RunAnywhere SDK",
+      "type": "Repo",
+      "url": "https://github.com/RunanywhereAI/react-native-starter-app",
+      "author": "RunAnywhere",
+      "level": 2
+    },
+    {
+      "title": "RunanywhereAI/runanywhere-android",
+      "type": "Repo",
+      "url": "https://github.com/RunanywhereAI/runanywhere-android",
+      "author": "RunAnywhere",
+      "level": 2
+    },
+    {
+      "title": "uakbr/WhisperKit-iOS-Demo: An iOS application that provides real-time speech transcription using WhisperKit",
+      "type": "Repo",
+      "url": "https://github.com/uakbr/WhisperKit-iOS-Demo",
+      "author": "uakbr",
+      "level": 2
+    },
+    {
+      "title": "umerahmedd/Object-Recognition-Swift",
+      "type": "Repo",
+      "url": "https://github.com/umerahmedd/Object-Recognition-Swift",
+      "author": "umerahmedd",
+      "level": 2
+    },
+    {
+      "title": "Update your app to use a spam filtering Machine Learning model",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/tflite-nlp-update-app?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "Write a mobile image classification Android application",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/deploy-android.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "QNN Execution Provider",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/execution-providers/QNN-ExecutionProvider.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Detect objects in images with ML Kit: Android",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/mlkit-android-odt",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "preeti-chauhan/cv-proto-03-live-object-detector",
+      "type": "Repo",
+      "url": "https://github.com/preeti-chauhan/cv-proto-03-live-object-detector",
+      "author": "Preeti Chauhan",
+      "level": 2
+    },
+    {
+      "title": "callstackincubator/ai: On-device LLM execution in React Native with Vercel AI SDK compatibility",
+      "type": "Repo",
+      "url": "https://github.com/callstackincubator/ai",
+      "author": "Callstack",
+      "level": 2
+    },
+    {
+      "title": "google-ai-edge/gallery",
+      "type": "Repo",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "mobiledevpro/ai-mobile-chat-app-android: On-device AI Assistant built with Gemma 4 LLM & LiteRT",
+      "type": "Repo",
+      "url": "https://github.com/mobiledevpro/ai-mobile-chat-app-android",
+      "author": "mobiledevpro",
+      "level": 2
+    },
+    {
+      "title": "Train and deploy on-device image classification model with AutoML Vision in ML Kit",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/automl-vision-edge-in-mlkit/index.html",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "john-rocky/executorch-samples",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/executorch-samples",
+      "author": "John Rocky",
+      "level": 2
+    },
+    {
+      "title": "tucan9389/SemanticSegmentation-CoreML: The example project of inferencing Semantic Segementation using Core ML",
+      "type": "Repo",
+      "url": "https://github.com/tucan9389/SemanticSegmentation-CoreML",
+      "author": "tucan9389",
+      "level": 2
+    },
+    {
+      "title": "chartmann1590/pixeldream: PixelDream - on-device AI image generation Android app",
+      "type": "Repo",
+      "url": "https://github.com/chartmann1590/pixeldream",
+      "author": "chartmann1590",
+      "level": 2
+    },
+    {
+      "title": "joreilly/OnDeviceAI",
+      "type": "Repo",
+      "url": "https://github.com/joreilly/OnDeviceAI",
+      "author": "John O’Reilly",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/video_classification/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/video_classification/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "On-Device Image Generation on Android with MediaPipe",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/mp-image-generation-basic-android?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "john-rocky/CoreML-Face-Parsing",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-Face-Parsing",
+      "author": "Daisuke Majima",
+      "level": 2
+    },
+    {
+      "title": "coreml-examples/depth-anything-example/README.md at main · huggingface/coreml-examples",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/coreml-examples/blob/main/depth-anything-example/README.md",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Build ONNX Runtime for Android",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/build/android.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "tucan9389/InstanceSegmentation-CoreML",
+      "type": "Repo",
+      "url": "https://github.com/tucan9389/InstanceSegmentation-CoreML",
+      "author": "tucan9389",
+      "level": 2
+    },
+    {
+      "title": "john-rocky/CoreML-YOLOv5: A sample project how to use YOLOv5 in iOS",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-YOLOv5",
+      "author": "John Rocky",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/digit_classifier/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/digit_classifier/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "mlkit/android/translate-showcase/README.md at master · googlesamples/mlkit",
+      "type": "Repo",
+      "url": "https://github.com/googlesamples/mlkit/blob/master/android/translate-showcase/README.md",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Run SLMs on Snapdragon devices",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/genai/tutorials/snapdragon.html",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "CoreML-Models/sample_apps/SinSRDemo/README.md at master · john-rocky/CoreML-Models",
+      "type": "Repo",
+      "url": "https://github.com/john-rocky/CoreML-Models/blob/master/sample_apps/SinSRDemo/README.md",
+      "author": "John Rocky",
+      "level": 2
+    },
+    {
+      "title": "examples/lite/examples/recommendation/android/README.md at master · tensorflow/examples",
+      "type": "Repo",
+      "url": "https://github.com/tensorflow/examples/blob/master/lite/examples/recommendation/android/README.md",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Vulkan Backend",
+      "type": "Docs",
+      "url": "https://docs.pytorch.org/executorch/stable/android-vulkan.html",
+      "author": "PyTorch",
+      "level": 3
+    },
+    {
+      "title": "Gesture Recognizer",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Face Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Hand Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Audio Classifier",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/audio/audio_classifier/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Build intelligent Android apps: On-device inference",
+      "type": "Article",
+      "url": "https://developer.android.com/blog/posts/build-intelligent-android-apps-on-device-inference",
+      "author": "Android Developers",
+      "level": 2
+    },
+    {
+      "title": "Semantic search using the Embeddings API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/embedding/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "PhiCookBook/md/02.Application/01.TextAndChat/Phi3/UsingPhi35TFLiteCreateAndroidApp.md at main · microsoft/PhiCookBook · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/microsoft/PhiCookBook/blob/main/md/02.Application/01.TextAndChat/Phi3/UsingPhi35TFLiteCreateAndroidApp.md",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Selfie segmentation with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/selfie-segmentation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GitHub - stevan-milovanovic/LiteRT-for-Android: Image Classification, Image Captioning and LLM inference with LiteRT · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/stevan-milovanovic/LiteRT-for-Android",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Build agentic workflows with Gemini Nano",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/agent/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "ML Kit’s Prompt API",
+      "type": "Article",
+      "url": "https://developer.android.com/blog/posts/ml-kit-s-prompt-api-unlock-custom-on-device-gemini-nano-experiences",
+      "author": "Android Developers",
+      "level": 2
+    },
+    {
+      "title": "Image Classifier",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_classifier/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "ORT Mobile Model Export Helpers | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/tutorials/mobile/helpers/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Object Detector",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/object_detector/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "NNAPI Execution Provider",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/execution-providers/NNAPI-ExecutionProvider",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Image Segmenter",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Pose Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Holistic Landmarker",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/holistic_landmarker/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Face Detector",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_detector/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Image Embedder",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_embedder/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Text Classifier",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/text/text_classifier/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Interactive Segmenter",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/vision/interactive_segmenter/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Language Detector",
+      "type": "Docs",
+      "url": "https://ai.google.dev/edge/mediapipe/solutions/text/language_detector/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Scan barcodes with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/barcode-scanning/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect faces with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/face-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect face mesh info with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/face-mesh-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Label images with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/image-labeling/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Label images with a custom model on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/image-labeling/custom-models/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect and track objects with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/object-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect, track and classify objects with a custom classification model on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/object-detection/custom-models/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Recognizing digital ink with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/digital-ink-recognition/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Detect poses with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/pose-detection/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Subject segmentation with ML Kit for Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/vision/subject-segmentation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Identify the language of text with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/identification/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Translate text with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/translation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Generate smart replies with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/smart-reply/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Extract entities with ML Kit on Android",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/language/entity-extraction/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Decisions API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/decision/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Speech Recognition API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/speech-recognition/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Speech Translation API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/speech-translation/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Text to Speech API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/text-to-speech/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Image Description API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/image-description/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Summarization API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/summarization/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Proofreading API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/proofreading/android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GenAI Rewriting API",
+      "type": "Docs",
+      "url": "https://developers.google.com/ml-kit/genai/rewriting/android",
+      "author": "Google",
+      "level": 2
     }
   ]
 }

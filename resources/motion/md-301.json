@@ -630,6 +630,97 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=dijFhq5_0Ys",
       "author": "Graydon Webster"
+    },
+    {
+      "title": "motion-canvas/examples: A set of examples for Motion Canvas",
+      "type": "Repo",
+      "url": "https://github.com/motion-canvas/examples",
+      "author": "Motion Canvas",
+      "level": 3
+    },
+    {
+      "title": "Playing videos in sequence",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/videos/sequence",
+      "author": "Remotion",
+      "level": 3
+    },
+    {
+      "title": "Signals | Motion Canvas",
+      "type": "Course",
+      "url": "https://motioncanvas.io/docs/signals/",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Tweening | Motion Canvas",
+      "type": "Course",
+      "url": "https://motioncanvas.io/docs/tweening/",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Recreating the Apple fireworks animation",
+      "type": "Course",
+      "url": "https://www.remotion.dev/learn/apple-wow",
+      "author": "Remotion",
+      "level": 2
+    },
+    {
+      "title": "Prepend an image to a video with Remotion and animate it",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=IY93o8eoqO0",
+      "author": "Baptiste Devessier",
+      "level": 2
+    },
+    {
+      "title": "Using Remotion for AI Generated Motion Graphics",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ctNCOCFa3AE",
+      "author": "Ripple Training",
+      "level": 2
+    },
+    {
+      "title": "Rendering | Motion Canvas",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/rendering/",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Remotion + React Three Fiber Starter Template",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/remotion-three-gltf-example",
+      "author": "Remotion",
+      "level": 3
+    },
+    {
+      "title": "Remotion Mapbox example",
+      "type": "Repo",
+      "url": "https://github.com/remotion-dev/mapbox-example",
+      "author": "Remotion",
+      "level": 3
+    },
+    {
+      "title": "Transitions",
+      "type": "Docs",
+      "url": "https://www.remotion.dev/docs/transitioning",
+      "author": "Remotion",
+      "level": 2
+    },
+    {
+      "title": "Animation flow",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/flow",
+      "author": "Motion Canvas",
+      "level": 2
+    },
+    {
+      "title": "Scene hierarchy",
+      "type": "Docs",
+      "url": "https://motioncanvas.io/docs/hierarchy",
+      "author": "Motion Canvas",
+      "level": 2
     }
   ]
 }

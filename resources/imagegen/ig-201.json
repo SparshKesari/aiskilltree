@@ -9565,6 +9565,356 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/465a13a95741fab2e912f98adb07df1d-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "cloneofsimo/lora: Using Low-rank adaptation to quickly fine-tune diffusion models.",
+      "type": "Repo",
+      "url": "https://github.com/cloneofsimo/lora",
+      "author": "cloneofsimo",
+      "level": 3
+    },
+    {
+      "title": "cocktailpeanut/fluxgym: Dead simple FLUX LoRA training UI with LOW VRAM support",
+      "type": "Repo",
+      "url": "https://github.com/cocktailpeanut/fluxgym",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "diffusers/examples/dreambooth/README_flux.md at main · huggingface/diffusers",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/dreambooth/README_flux.md",
+      "author": "Hugging Face",
+      "level": 4
+    },
+    {
+      "title": "DreamBooth",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/dreambooth/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "Fine-tuning Stable Diffusion",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/finetune_stable_diffusion/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "LoRA · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/diffusers/training/lora",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "SimpleTuner/documentation/quickstart/FLUX.md at main · bghira/SimpleTuner",
+      "type": "Course",
+      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/FLUX.md",
+      "author": "SimpleTuner",
+      "level": 4
+    },
+    {
+      "title": "Stable Diffusion XL · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/diffusers/training/sdxl",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Danideos/FLUX-Fill-LoRa-Training",
+      "type": "Repo",
+      "url": "https://github.com/Danideos/FLUX-Fill-LoRa-Training",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "edenartlab/flux-trainer: Eden Flux LoRA trainer and full-finetuning",
+      "type": "Repo",
+      "url": "https://github.com/edenartlab/flux-trainer",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "eps696/SDfu: Stable Diffusers for studies",
+      "type": "Repo",
+      "url": "https://github.com/eps696/SDfu",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "huggingface/finetrainers: Scalable and memory-optimized training of diffusion models",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/finetrainers",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "landoxy/flux-lora-training",
+      "type": "Repo",
+      "url": "https://github.com/landoxy/flux-lora-training",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "OneTrainer/README.md at master · tehybel/OneTrainer",
+      "type": "Repo",
+      "url": "https://github.com/tehybel/OneTrainer/blob/master/README.md",
+      "author": "OneTrainer",
+      "level": 3
+    },
+    {
+      "title": "paazmaya/image-lora-trainer",
+      "type": "Repo",
+      "url": "https://github.com/paazmaya/image-lora-trainer",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "tdrussell/diffusion-pipe: A pipeline parallel training script for diffusion models.",
+      "type": "Repo",
+      "url": "https://github.com/tdrussell/diffusion-pipe",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "Using LoRA for Efficient Stable Diffusion Fine-Tuning",
+      "type": "Article",
+      "url": "https://huggingface.co/blog/lora",
+      "author": "Pedro Cuenca, Sayak Paul",
+      "level": 3
+    },
+    {
+      "title": "X-GenGroup/Flow-Factory: A unified framework for easy fine-tuning in Flow-Matching models",
+      "type": "Repo",
+      "url": "https://github.com/X-GenGroup/Flow-Factory",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "derrian-distro/LoRA_Easy_Training_Scripts",
+      "type": "Repo",
+      "url": "https://github.com/derrian-distro/LoRA_Easy_Training_Scripts",
+      "author": "derrian-distro",
+      "level": 3
+    },
+    {
+      "title": "Train Stable Diffusion on 15 Photos of Your Face: Full SDXL Fine-Tuning With OneTrainer (2024)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0t5l6CP9eBg",
+      "author": "SECourses",
+      "level": 4
+    },
+    {
+      "title": "Train a Face Into Stable Diffusion With Just 10 Photos: Textual Inversion Full Tutorial (2023)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dNOpWt-epdQ",
+      "author": "SECourses",
+      "level": 2
+    },
+    {
+      "title": "Load adapters · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/main/using-diffusers/loading_adapters",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "How to Train a LoRA Model: Step-by-Step Guide | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/tools/how-to-train-a-lora-model",
+      "author": "fal",
+      "level": 3
+    },
+    {
+      "title": "Create AI Images of Yourself with Stable Diffusion & DreamBooth",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=vhr9Qn3yq7w",
+      "author": "AgileDevArt",
+      "level": 2
+    },
+    {
+      "title": "diffusers/examples/advanced_diffusion_training/README_flux.md at main · huggingface/diffusers",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/advanced_diffusion_training/README_flux.md",
+      "author": "Hugging Face",
+      "level": 4
+    },
+    {
+      "title": "sd-scripts/docs/train_network_advanced.md at main · kohya-ss/sd-scripts",
+      "type": "Docs",
+      "url": "https://github.com/kohya-ss/sd-scripts/blob/main/docs/train_network_advanced.md",
+      "author": "Kohya",
+      "level": 4
+    },
+    {
+      "title": "Finetuning Flux Dev on a 3090! (Local LoRA Training)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HzGW_Kyermg",
+      "author": "alvdansen studio",
+      "level": 2
+    },
+    {
+      "title": "Flux LoRAs: basics to advanced (single image, single layers training) with RunPod and AI-Toolkit",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bTv28MYHEfY",
+      "author": "Andrea Baioni",
+      "level": 2
+    },
+    {
+      "title": "Fine-tuning a FLUX.1-dev style LoRA",
+      "type": "Course",
+      "url": "https://modal.com/blog/fine-tuning-flux-style-lora",
+      "author": "Modal",
+      "level": 4
+    },
+    {
+      "title": "SimpleTuner/documentation/quickstart/SD3.md at main · bghira/SimpleTuner",
+      "type": "Course",
+      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/SD3.md",
+      "author": "SimpleTuner",
+      "level": 4
+    },
+    {
+      "title": "Fine-tune FLUX.2 [klein] with a LoRA under 60 minutes",
+      "type": "Course",
+      "url": "https://huggingface.co/blog/black-forest-labs/flux-2-klein-lora",
+      "author": "Hugging Face",
+      "level": 4
+    },
+    {
+      "title": "Train FLUX on Your Own Photos With Just 8GB VRAM: Kohya GUI LoRA Tutorial (2024, Windows)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nySGu12Y05k",
+      "author": "SECourses",
+      "level": 2
+    },
+    {
+      "title": "FLUX.2 [klein] Style Training - Black Forest Labs",
+      "type": "Course",
+      "url": "https://docs.bfl.ai/flux_2/flux2_klein_training_example",
+      "author": "Black Forest Labs",
+      "level": 4
+    },
+    {
+      "title": "sd-scripts/docs/sdxl_train_network.md at main · kohya-ss/sd-scripts · GitHub",
+      "type": "Course",
+      "url": "https://github.com/kohya-ss/sd-scripts/blob/main/docs/sdxl_train_network.md",
+      "author": "Kohya",
+      "level": 3
+    },
+    {
+      "title": "SimpleTuner/documentation/DREAMBOOTH.md at main · bghira/SimpleTuner · GitHub",
+      "type": "Course",
+      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/DREAMBOOTH.md",
+      "author": "SimpleTuner",
+      "level": 3
+    },
+    {
+      "title": "GitHub - Akegarasu/lora-scripts: SD-Trainer. LoRA & Dreambooth training scripts & GUI use kohya-ss's trainer, for diffusion model. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Akegarasu/lora-scripts",
+      "author": "SD-Trainer",
+      "level": 3
+    },
+    {
+      "title": "OneTrainer/docs/QuickStartGuide.md at master · ferminliz/OneTrainer · GitHub",
+      "type": "Course",
+      "url": "https://github.com/ferminliz/OneTrainer/blob/master/docs/QuickStartGuide.md",
+      "author": "OneTrainer",
+      "level": 3
+    },
+    {
+      "title": "LoRA training scripts of the world, unite!",
+      "type": "Course",
+      "url": "https://huggingface.co/blog/sdxl_lora_advanced_script",
+      "author": "Hugging Face",
+      "level": 4
+    },
+    {
+      "title": "Training with Predefined Configurations — NVIDIA NeMo Framework User Guide",
+      "type": "Docs",
+      "url": "https://docs.nvidia.com/nemo-framework/user-guide/24.07/multimodalmodels/text2image/stablediffusion/trainingpredefined.html",
+      "author": "NVIDIA",
+      "level": 4
+    },
+    {
+      "title": "SimpleTuner/documentation/quickstart/FLUX_KONTEXT.md at main · bghira/SimpleTuner · GitHub",
+      "type": "Course",
+      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/FLUX_KONTEXT.md",
+      "author": "SimpleTuner",
+      "level": 4
+    },
+    {
+      "title": "diffusers/examples/textual_inversion/README.md at main · huggingface/diffusers · GitHub",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/textual_inversion/README.md",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "SimpleTuner/documentation/quickstart/SDXL.md at main · bghira/SimpleTuner · GitHub",
+      "type": "Course",
+      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/SDXL.md",
+      "author": "SimpleTuner",
+      "level": 4
+    },
+    {
+      "title": "Fine-tune FLUX.1 to create images of yourself – Replicate blog",
+      "type": "Article",
+      "url": "https://replicate.com/blog/fine-tune-flux-with-faces/",
+      "author": "Replicate",
+      "level": 3
+    },
+    {
+      "title": "Create an infinite icon library by fine-tuning Stable Diffusion",
+      "type": "Article",
+      "url": "https://modal.com/blog/fine-tuning-stable-diffusion",
+      "author": "Modal",
+      "level": 3
+    },
+    {
+      "title": "diffusers/examples/dreambooth/README_sd3.md at main · huggingface/diffusers · GitHub",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/dreambooth/README_sd3.md",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "diffusers/examples/flux-control/README.md at main · huggingface/diffusers · GitHub",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/flux-control/README.md",
+      "author": "Hugging Face",
+      "level": 4
+    },
+    {
+      "title": "diffusers/examples/t2i_adapter/README_sdxl.md at main · huggingface/diffusers · GitHub",
+      "type": "Course",
+      "url": "https://github.com/huggingface/diffusers/blob/main/examples/t2i_adapter/README_sdxl.md",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "FLUX.2 [klein] Training - Black Forest Labs",
+      "type": "Docs",
+      "url": "https://docs.bfl.ai/flux_2/flux2_klein_training",
+      "author": "Black Forest Labs",
+      "level": 3
+    },
+    {
+      "title": "SimpleTuner/documentation/quickstart/FLUX2.md at main · bghira/SimpleTuner · GitHub",
+      "type": "Course",
+      "url": "https://github.com/bghira/SimpleTuner/blob/main/documentation/quickstart/FLUX2.md",
+      "author": "SimpleTuner",
+      "level": 4
+    },
+    {
+      "title": "sd-scripts/docs/lora_post_hoc_ema.md at main · kohya-ss/sd-scripts · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/kohya-ss/sd-scripts/blob/main/docs/lora_post_hoc_ema.md",
+      "author": "Kohya",
+      "level": 3
     }
   ]
 }

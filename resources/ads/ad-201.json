@@ -2298,6 +2298,223 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=bLUkIgY8MTE",
       "author": "WsCube Tech"
+    },
+    {
+      "title": "Debug Google Search Traffic Drops | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Ecommerce URL Structure Best Practices",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/specialty/ecommerce/designing-a-url-structure-for-ecommerce-sites",
+      "author": "Google Search Central",
+      "level": 2
+    },
+    {
+      "title": "How To Add Product Snippet Structured Data | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to Specify a Canonical with rel=\"canonical\" and Other Methods | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Troubleshoot Google Search Crawling Errors | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Build and Submit a Sitemap | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to Write Meta Descriptions | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/snippet",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Product Variant Structured Data (ProductGroup, Product) | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Understand JavaScript SEO Basics | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How To Use Search Console | Google Search Central | Documentation | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/monitor-debug/search-console-start/",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Blog SEO: How to search engine optimize your blog content",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/blog-search-engine-optimization",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "Learn About Article Schema Markup | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/article",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Ecommerce Website Navigation Structure | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "SEO Guide for Web Developers | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/get-started-developers",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "SEO Starter Guide: The Basics | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Redirects and Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Influencing Title Links in Google Search | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/title-link",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Using Search Console and Google Analytics Data for SEO | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Technical SEO Techniques and Strategies | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/fundamentals/get-started",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Manage Your Sitemaps With Sitemap Index Files | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Image Sitemaps | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to Complete a Technical SEO Audit in 8 Steps",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/technical-seo-audit/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "How to Do an SEO Audit in 13 Easy Steps (With Checklist)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-audit/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "How to Do a Website Audit to Improve SEO and UX (in 10 Steps)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/website-audit/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "How to Measure SEO Performance & Results (The Right Way)",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/seo-performance-results/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "Advanced Keyword Research: 5 Tips for Finding Untapped Keywords",
+      "type": "Article",
+      "url": "https://ahrefs.com/blog/advanced-keyword-research/",
+      "author": "Ahrefs",
+      "level": 2
+    },
+    {
+      "title": "Generate Structured Data with JavaScript | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/generate-structured-data-with-javascript",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How To Add Breadcrumb (BreadcrumbList) Markup | Google Search Central  |  Documentation  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Web developer tools for debugging JavaScript issues in Google Search  |  Articles  |  web.dev",
+      "type": "Docs",
+      "url": "https://web.dev/articles/google-search-tools",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "SEO tips to help your content catch leads [expert advice]",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/seo-tips",
+      "author": "HubSpot",
+      "level": 2
+    },
+    {
+      "title": "The Ins-and-Outs of Content Optimization, Straight From a Marketer",
+      "type": "Article",
+      "url": "https://blog.hubspot.com/marketing/content-optimization",
+      "author": "HubSpot",
+      "level": 2
     }
   ]
 }

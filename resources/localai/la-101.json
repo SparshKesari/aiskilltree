@@ -8968,6 +8968,461 @@
       "type": "Article",
       "url": "https://dev.to/alexmchughdev/how-i-built-an-open-source-visual-qa-tool-after-every-ai-agent-i-tried-failed-3nf7",
       "author": "Alex McHugh"
+    },
+    {
+      "title": "AbhinaavRamesh/langgraph-ollama-tutorial",
+      "type": "Repo",
+      "url": "https://github.com/AbhinaavRamesh/langgraph-ollama-tutorial",
+      "author": "Abhinaav Ramesh",
+      "level": 3
+    },
+    {
+      "title": "dlab-berkeley/Local-LLMs-for-Research",
+      "type": "Repo",
+      "url": "https://github.com/dlab-berkeley/Local-LLMs-for-Research",
+      "author": "UC Berkeley D-Lab",
+      "level": 2
+    },
+    {
+      "title": "hugobowne/build-ai-products-with-gemma: 10+ hours of how to build AI products with local models",
+      "type": "Repo",
+      "url": "https://github.com/hugobowne/build-ai-products-with-gemma",
+      "author": "Hugo Bowne-Anderson",
+      "level": 2
+    },
+    {
+      "title": "NCState-AI-Workshop/Local_LLM_Demos: Demonstrating the features and control of local LLMs.",
+      "type": "Repo",
+      "url": "https://github.com/NCState-AI-Workshop/Local_LLM_Demos",
+      "author": "NC State AI Workshop",
+      "level": 2
+    },
+    {
+      "title": "plalan/agentic-ai-academy",
+      "type": "Repo",
+      "url": "https://github.com/plalan/agentic-ai-academy",
+      "author": "Lalan Prasad",
+      "level": 2
+    },
+    {
+      "title": "sroecker/LLM_AppDev-HandsOn: Repository and hands-on workshop on how to develop applications with local LLMs",
+      "type": "Repo",
+      "url": "https://github.com/sroecker/LLM_AppDev-HandsOn",
+      "author": "Stefan Roecker",
+      "level": 3
+    },
+    {
+      "title": "Getting started with local LLMs (SWIB26) - Local LLM Workshop",
+      "type": "Course",
+      "url": "https://llm-workshop.thalhath.org/v3/",
+      "author": "Nishad Thalhath",
+      "level": 2
+    },
+    {
+      "title": "Introduction to MLC LLM - mlc-llm 0.1.0 documentation",
+      "type": "Docs",
+      "url": "https://llm.mlc.ai/docs/get_started/introduction",
+      "author": "MLC AI",
+      "level": 2
+    },
+    {
+      "title": "JeanRiffel/local-llm-lab",
+      "type": "Repo",
+      "url": "https://github.com/JeanRiffel/local-llm-lab",
+      "author": "Jean Riffel",
+      "level": 3
+    },
+    {
+      "title": "llama.cpp · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/transformers/community_integrations/llama_cpp",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "llama.cpp/examples/eval-callback/README.md at master · ggml-org/llama.cpp",
+      "type": "Docs",
+      "url": "https://github.com/ggml-org/llama.cpp/blob/master/examples/eval-callback/README.md",
+      "author": "ggml-org",
+      "level": 3
+    },
+    {
+      "title": "LLM inference",
+      "type": "Docs",
+      "url": "https://ml-explore.github.io/mlx/build/html/examples/llama-inference.html",
+      "author": "MLX team",
+      "level": 3
+    },
+    {
+      "title": "mlx-examples/llms/gguf_llm/README.md at main · ml-explore/mlx-examples",
+      "type": "Docs",
+      "url": "https://github.com/ml-explore/mlx-examples/blob/main/llms/gguf_llm/README.md",
+      "author": "MLX team",
+      "level": 2
+    },
+    {
+      "title": "mlx-examples/llms/llama/README.md at main · ml-explore/mlx-examples",
+      "type": "Docs",
+      "url": "https://github.com/ml-explore/mlx-examples/blob/main/llms/llama/README.md",
+      "author": "MLX team",
+      "level": 2
+    },
+    {
+      "title": "Offline Inference - vLLM",
+      "type": "Docs",
+      "url": "https://docs.vllm.ai/en/v0.31.0/examples/basic/offline_inference/",
+      "author": "vLLM",
+      "level": 2
+    },
+    {
+      "title": "ollama/ollama-python: Ollama Python library",
+      "type": "Docs",
+      "url": "https://github.com/ollama/ollama-python",
+      "author": "Ollama",
+      "level": 1
+    },
+    {
+      "title": "Optimized Inference Deployment · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/course/chapter2/8",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Qwen3/docs/source/run_locally/lmstudio.md at main · QwenLM/Qwen3",
+      "type": "Docs",
+      "url": "https://github.com/QwenLM/Qwen3/blob/main/docs/source/run_locally/lmstudio.md",
+      "author": "Qwen team",
+      "level": 1
+    },
+    {
+      "title": "Running LLM Locally: Ollama · ua-datalab/Generative-AI Wiki",
+      "type": "Course",
+      "url": "https://github.com/ua-datalab/Generative-AI/wiki/Running-LLM-Locally:-Ollama",
+      "author": "UArizona DataLab",
+      "level": 1
+    },
+    {
+      "title": "tusharv/local-llm: Tool to Setup and Run LLM Locally",
+      "type": "Repo",
+      "url": "https://github.com/tusharv/local-llm",
+      "author": "Tushar V",
+      "level": 2
+    },
+    {
+      "title": "webprims/local-llm-examples",
+      "type": "Repo",
+      "url": "https://github.com/webprims/local-llm-examples",
+      "author": "WebPrims",
+      "level": 1
+    },
+    {
+      "title": "Lab 6: Building a Simple RAG System - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L06_RAG_Implementation/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "daemon-labs-io/docker-local-rag: 🧠 Building Local RAG Systems: Give Your AI a Private Brain",
+      "type": "Repo",
+      "url": "https://github.com/daemon-labs-io/docker-local-rag",
+      "author": "Daemon Labs",
+      "level": 3
+    },
+    {
+      "title": "Lab 10: Data Creation - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L10_Data_Creation/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "jam963/local-inference-tutorial",
+      "type": "Repo",
+      "url": "https://github.com/jam963/local-inference-tutorial",
+      "author": "jam963",
+      "level": 2
+    },
+    {
+      "title": "seefor/ai-networking-workshop",
+      "type": "Repo",
+      "url": "https://github.com/seefor/ai-networking-workshop",
+      "author": "seefor",
+      "level": 3
+    },
+    {
+      "title": "Lab 8: LLM Testing - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L08_LLM_Testing/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "Lab 12: Tool Use - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L12_Tool_Use/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "17 Local LLMs with Ollama: Running Models and RAG on Your Own Machine",
+      "type": "Course",
+      "url": "https://www.cs.umd.edu/class/fall2026/cmsc389A/Ollama.html",
+      "author": "University of Maryland",
+      "level": 3
+    },
+    {
+      "title": "llm-workshop/02-ollama at main - furst/llm-workshop - Locally sourced, openly shared",
+      "type": "Course",
+      "url": "https://lem.che.udel.edu/git/furst/llm-workshop/src/branch/main/02-ollama",
+      "author": "University of Delaware / Furst",
+      "level": 1
+    },
+    {
+      "title": "LLM Instruction-following pipeline with OpenVINO - OpenVINO™ documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-question-answering-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 2
+    },
+    {
+      "title": "ps2026-classwork/ps2026-ai/manuals-toc-oriented/02-llm_applications_ollama_langchain_workshop_manual.md at main · mindful-ai/ps2026-classwork",
+      "type": "Course",
+      "url": "https://github.com/mindful-ai/ps2026-classwork/blob/main/ps2026-ai/manuals-toc-oriented/02-llm_applications_ollama_langchain_workshop_manual.md",
+      "author": "Mindful AI",
+      "level": 2
+    },
+    {
+      "title": "Create a RAG system using OpenVINO and LangChain - OpenVINO™ documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-rag-langchain-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Lab 3alt: Building a Stateful Chatbot - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L03alt_Stateful_Chatbot/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "Lab 4: Building an LLM-to-LLM Debater - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L04_LLM_Debater/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "Lab 5: Text Operations: Summarize, Classify, Extract - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L05_Text_Ops_Summarize_Classify/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "celsowm/llama-cpp-wasm: Minimal browser inference runtime for GGUF models using llama.cpp compiled to WebAssembly.",
+      "type": "Repo",
+      "url": "https://github.com/celsowm/llama-cpp-wasm",
+      "author": "celsowm",
+      "level": 3
+    },
+    {
+      "title": "Lab 3: Building a Movie Recommender with Validation - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L03_Recommender_Validation/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "WebLLM Javascript SDK - mlc-llm 0.1.0 documentation",
+      "type": "Docs",
+      "url": "https://llm.mlc.ai/docs/deploy/webllm.html",
+      "author": "MLC AI",
+      "level": 3
+    },
+    {
+      "title": "MissaouiChedy/LLMs-Go-Local",
+      "type": "Repo",
+      "url": "https://github.com/MissaouiChedy/LLMs-Go-Local",
+      "author": "MissaouiChedy",
+      "level": 2
+    },
+    {
+      "title": "Phi-3 tutorial | onnxruntime",
+      "type": "Docs",
+      "url": "https://onnxruntime.ai/docs/genai/tutorials/phi3-python.html",
+      "author": "Microsoft ONNX Runtime",
+      "level": 2
+    },
+    {
+      "title": "ollama/ollama-js: Ollama JavaScript library",
+      "type": "Docs",
+      "url": "https://github.com/ollama/ollama-js",
+      "author": "Ollama",
+      "level": 1
+    },
+    {
+      "title": "Kosmos-2: Multimodal Large Language Model and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/kosmos2-multimodal-large-language-model-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Lab 1: Setup Local and Remote LLMs - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L01_Setup_Local_Remote/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "Create ReAct Agent using OpenVINO and LangChain — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-agent-react-langchain-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Tensor Parallelism — MLX 0.33.0 documentation",
+      "type": "Docs",
+      "url": "https://ml-explore.github.io/mlx/build/html/examples/tensor_parallelism.html",
+      "author": "MLX team",
+      "level": 3
+    },
+    {
+      "title": "Lab 13: Agent Project - CS/NPRE 398, Applied LLMs",
+      "type": "Course",
+      "url": "https://appliedllms.web.illinois.edu/20_Labs/L13_Agent_Project/",
+      "author": "University of Illinois Urbana-Champaign",
+      "level": 2
+    },
+    {
+      "title": "Create an LLM-powered Chatbot using OpenVINO Generate API — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-chatbot-generate-api-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Create an LLM-powered Chatbot using OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-chatbot-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Audio-language assistant with Qwen2Audio and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/qwen2-audio-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Visual-language assistant with GLM-Edge-V and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/glm-edge-v-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 2
+    },
+    {
+      "title": "Generative-AI-for-beginners-dotnet/01-IntroductionToGenerativeAI/setup-local-ollama.md at main · microsoft/Generative-AI-for-beginners-dotnet · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/microsoft/Generative-AI-for-beginners-dotnet/blob/main/01-IntroductionToGenerativeAI/setup-local-ollama.md",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "GGUF usage with llama.cpp · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/hub/main/gguf-llamacpp",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with WebLLM — web-llm 0.2.89 documentation",
+      "type": "Docs",
+      "url": "https://webllm.mlc.ai/docs/user/get_started.html",
+      "author": "MLC AI",
+      "level": 1
+    },
+    {
+      "title": "docker-development-youtube-series/ai/models/llama-cpp/README.md at master · marcel-dempers/docker-development-youtube-series · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/marcel-dempers/docker-development-youtube-series/blob/master/ai/models/llama-cpp/README.md",
+      "author": "Marcel Dempers",
+      "level": 3
+    },
+    {
+      "title": "Create Function-calling Agent using OpenVINO and Qwen-Agent — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-agent-functioncall-qwen-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Create an Agentic RAG using OpenVINO and LlamaIndex — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-agent-rag-llamaindex-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Create a native Agent with OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-agent-react-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Create a RAG system using OpenVINO and LlamaIndex — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/llm-rag-llamaindex-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "LocalAI and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/localai-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 2
+    },
+    {
+      "title": "Structure Extraction with NuExtract and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/nuextract-structure-extraction-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 2
+    },
+    {
+      "title": "Visual-language assistant with Qwen2VL and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/qwen2-vl-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Text Generation via Speculative Decoding using FastDraft and OpenVINO™ — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/speculative-sampling-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Accelerate Inference of Sparse Transformer Models with OpenVINO™ and 4th Gen Intel® Xeon® Scalable Processors — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/sparsity-optimization-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
+    },
+    {
+      "title": "Multimodal understanding and generation with Janus and OpenVINO — OpenVINO™  documentation",
+      "type": "Course",
+      "url": "https://docs.openvino.ai/2024/notebooks/janus-multimodal-generation-with-output.html",
+      "author": "Intel OpenVINO",
+      "level": 3
     }
   ]
 }

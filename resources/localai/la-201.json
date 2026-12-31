@@ -6116,6 +6116,524 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/7d53575463291ea6b5a23cf6e571f59b-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Apple MLX Fine Tuning Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=yOcUCnLgvt8",
+      "author": "Chris Hay",
+      "level": 2
+    },
+    {
+      "title": "Apple MLX Tutorial: Fine-Tune an LLM on Your Mac (QLoRA)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=DuCGcvkTtfw",
+      "author": "RainyTech",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning Llama2 with LoRA - torchtune 0.6 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/torchtune/stable/tutorials/lora_finetune.html",
+      "author": "PyTorch",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning Llama2 with QLoRA - torchtune 0.6 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/torchtune/stable/tutorials/qlora_finetune.html",
+      "author": "PyTorch",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning Open-Source LLM using QLoRA with MLflow and PEFT | MLflow AI Platform",
+      "type": "Course",
+      "url": "https://www.mlflow.org/docs/latest/ml/deep-learning/transformers/tutorials/fine-tuning/transformers-peft/",
+      "author": "MLflow",
+      "level": 3
+    },
+    {
+      "title": "lit-gpt/tutorials/finetune_lora.md at main · havietisov/lit-gpt",
+      "type": "Docs",
+      "url": "https://github.com/havietisov/lit-gpt/blob/main/tutorials/finetune_lora.md",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "LLMs-from-scratch/ch07/01_main-chapter-code/README.md at main · rasbt/LLMs-from-scratch",
+      "type": "Repo",
+      "url": "https://github.com/rasbt/LLMs-from-scratch/blob/main/ch07/01_main-chapter-code/README.md",
+      "author": "Sebastian Raschka",
+      "level": 3
+    },
+    {
+      "title": "LoRA for token classification · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/peft/main/en/task_guides/token-classification-lora",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Md-Emon-Hasan/All-LLM-Fine-Funing-Methods",
+      "type": "Repo",
+      "url": "https://github.com/Md-Emon-Hasan/All-LLM-Fine-Funing-Methods",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "mlx-examples/lora at main · ml-explore/mlx-examples",
+      "type": "Repo",
+      "url": "https://github.com/ml-explore/mlx-examples/tree/main/lora",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "P-tuning for sequence classification · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/peft/main/en/task_guides/ptuning-seq-classification",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Parameter-efficient fine-tuning of Gemma with LoRA and QLoRA",
+      "type": "Course",
+      "url": "https://keras.io/examples/keras_recipes/parameter_efficient_finetuning_of_gemma_with_lora_and_qlora/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "Parameter-efficient fine-tuning of GPT-2 with LoRA",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/parameter_efficient_finetuning_of_gpt2_with_lora/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "QLoRA-How to Fine-tune an LLM on a Single GPU (w/ Python Code)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XpoKB3usmKc",
+      "author": "Shaw Talebi",
+      "level": 2
+    },
+    {
+      "title": "sattarrasouli/finetune-mlx: QLoRA fine-tuning on Apple Silicon with MLX-LM",
+      "type": "Repo",
+      "url": "https://github.com/sattarrasouli/finetune-mlx",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "sdburde/llm-finetune-lab",
+      "type": "Repo",
+      "url": "https://github.com/sdburde/llm-finetune-lab",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: How to Fine-tune gpt-oss | Unsloth Documentation",
+      "type": "Course",
+      "url": "https://unsloth.ai/docs/models/gpt-oss-how-to-run-and-fine-tune/tutorial-how-to-fine-tune-gpt-oss",
+      "author": "Unsloth",
+      "level": 3
+    },
+    {
+      "title": "Fine-Tune Qwen 2.5 on Your Mac with MLX-The Complete Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KAEs-wjsU8Q",
+      "author": "Aditya Bharti",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tune Your Own LLM Locally | Llama 3.2 3B + LoRA + QLoRA",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YxiEzU7nyiA",
+      "author": "Vivek Pol",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning with LoRA or QLoRA",
+      "type": "Docs",
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LORA.md",
+      "author": "MLX team",
+      "level": 2
+    },
+    {
+      "title": "Local LLM Fine-tuning on Mac (M1 16GB)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3PIqhdRzhxE",
+      "author": "Shaw Talebi",
+      "level": 2
+    },
+    {
+      "title": "Prompt tuning for causal language modeling",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/peft/main/task_guides/clm-prompt-tuning",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "shifanthottoli/LLM-Model-From-Scratch",
+      "type": "Repo",
+      "url": "https://github.com/shifanthottoli/LLM-Model-From-Scratch",
+      "author": "Shifan Thottoli",
+      "level": 3
+    },
+    {
+      "title": "Meta Llama3 in torchtune - torchtune 0.6 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/torchtune/stable/tutorials/llama3.html",
+      "author": "PyTorch",
+      "level": 2
+    },
+    {
+      "title": "w5_l2_finetuninggpt2 - Data Science Lab",
+      "type": "Course",
+      "url": "https://bsc-iitm.github.io/data-science-lab/week-5/W5_L2_FineTuningGPT2.html",
+      "author": "IIT Madras",
+      "level": 2
+    },
+    {
+      "title": "Dolmaa24/mlxtuner",
+      "type": "Repo",
+      "url": "https://github.com/Dolmaa24/mlxtuner",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "Try It Yourself - An Introduction to Transformers",
+      "type": "Course",
+      "url": "https://zhubert.com/intro-to-transformers/fine-tuning-a-transformer/try-it/",
+      "author": "Zach Hubert",
+      "level": 2
+    },
+    {
+      "title": "SFT Trainer · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/trl/main/en/sft_trainer",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning Llama3 with QAT - torchtune 0.6 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/torchtune/stable/tutorials/qat_finetune.html",
+      "author": "PyTorch",
+      "level": 2
+    },
+    {
+      "title": "DPO Trainer · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/trl/main/en/dpo_trainer",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "End-to-End Workflow with torchtune - torchtune 0.6 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/torchtune/stable/tutorials/e2e_flow.html",
+      "author": "PyTorch",
+      "level": 2
+    },
+    {
+      "title": "GRPO Trainer · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/trl/main/en/grpo_trainer",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "(Part 2) Fine-tuning with QAT, QLoRA, and float8 - torchao 0.17 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/ao/stable/eager_tutorials/finetuning.html",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "KTO Trainer · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/docs/trl/main/en/kto_trainer",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Fine-tuning LLMs for Function Calling with xLAM Dataset · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/function_calling_fine_tuning_llms_on_xlam",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "A Practical Guide to Fine-Tuning and Deploying GPT Models Using Hugging Face Transformers - The JetBrains Blog",
+      "type": "Course",
+      "url": "https://blog.jetbrains.com/pycharm/2025/08/fine-tuning-and-deploying-gpt-models-using-hugging-face-transformers/",
+      "author": "JetBrains",
+      "level": 2
+    },
+    {
+      "title": "RTX-AI-Toolkit/tutorial-llama3-finetune.md at main · NVIDIA/RTX-AI-Toolkit",
+      "type": "Course",
+      "url": "https://github.com/NVIDIA/RTX-AI-Toolkit/blob/main/tutorial-llama3-finetune.md",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "ArkaSanka/lora-finetune-mlx",
+      "type": "Repo",
+      "url": "https://github.com/ArkaSanka/lora-finetune-mlx",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "Cyr-Ch/lora-qlora-101",
+      "type": "Repo",
+      "url": "https://github.com/Cyr-Ch/lora-qlora-101",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "basantapokharel/tinyllama-alpaca-instruction-finetuning",
+      "type": "Repo",
+      "url": "https://github.com/basantapokharel/tinyllama-alpaca-instruction-finetuning",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning Llama3 with Chat Data - torchtune 0.6 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/torchtune/stable/tutorials/chat.html",
+      "author": "PyTorch",
+      "level": 2
+    },
+    {
+      "title": "20x Faster TRL Fine-tuning with RapidFire AI · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/cookbook/rapidfire_sft_multiconfig_training",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "How to finetune your own LLM | Blog Le Wagon",
+      "type": "Course",
+      "url": "https://blog.lewagon.com/skills/how-to-finetune-your-own-llm/",
+      "author": "Le Wagon",
+      "level": 2
+    },
+    {
+      "title": "Mixed Precision Training - Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/mixed_precision.html",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "agentdynarq/llm-finetune-lab",
+      "type": "Repo",
+      "url": "https://github.com/agentdynarq/llm-finetune-lab",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Ademo93/qlora-finetuning-lab",
+      "type": "Repo",
+      "url": "https://github.com/Ademo93/qlora-finetuning-lab",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "once27/fine-tuining",
+      "type": "Repo",
+      "url": "https://github.com/once27/fine-tuining",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "smile-rr/fine-tuning: LoRA & QLoRA fine-tuning guide with LLaMA Factory Web UI and interactive Jupyter notebook",
+      "type": "Repo",
+      "url": "https://github.com/smile-rr/fine-tuning",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "toluwee/gpt2-fine-tuning-guide",
+      "type": "Repo",
+      "url": "https://github.com/toluwee/gpt2-fine-tuning-guide",
+      "author": "Toluwee",
+      "level": 2
+    },
+    {
+      "title": "Finetune Llama-3.2-3B with Unsloth - Azure Databricks | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/azure/databricks/machine-learning/ai-runtime/examples/tutorials/sgc-finetune-llama-unsloth",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Fine-tuning LLMs with Blackwell, RTX 50 series & Unsloth | Unsloth Documentation",
+      "type": "Article",
+      "url": "https://unsloth.ai/docs/blog/fine-tuning-llms-with-blackwell-rtx-50-series-and-unsloth",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "LoRA fine-tuning Hyperparameters Guide | Unsloth Documentation",
+      "type": "Docs",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/lora-hyperparameters-guide",
+      "author": "Unsloth",
+      "level": 2
+    },
+    {
+      "title": "How to Fine-Tune AI Models on MacBook — MLX Tutorial. | Trained Gemma 4 on My MacBook in 5 Minutes",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OOj94MtVhVM",
+      "author": "Aman Raj",
+      "level": 2
+    },
+    {
+      "title": "Fully Fine-tune a Small Language Model with Hugging Face Tutorial – Learn Hugging Face 🤗",
+      "type": "Course",
+      "url": "https://www.learnhuggingface.com/notebooks/hugging_face_llm_full_fine_tune_tutorial",
+      "author": "Daniel Bourke",
+      "level": 2
+    },
+    {
+      "title": "Kappatune",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/peft/tree/main/examples/KappaTune",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "GitHub - AnshChoudhary/finetuning-Llama2-7b: Fine-tuning the LLaMA 2-7B model (7 billion parameters) using QLoRA technique on a T4 GPU with 16 GB of VRAM. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/AnshChoudhary/finetuning-Llama2-7b",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "Fine-tuning LLMs Guide | Unsloth Documentation",
+      "type": "Course",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide",
+      "author": "Unsloth",
+      "level": 2
+    },
+    {
+      "title": "Token classification · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter7/2",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "LoRA – Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/lora.html",
+      "author": "Axolotl",
+      "level": 2
+    },
+    {
+      "title": "GitHub - tsmatz/finetune_llm_with_lora: Fine-tuning LLM with LoRA (Low-Rank Adaptation) from scratch (Oct 2023) · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tsmatz/finetune_llm_with_lora",
+      "author": "Авторы проекта GitHub",
+      "level": 2
+    },
+    {
+      "title": "Question answering · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter7/7",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "FSDP + QLoRA – Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/fsdp_qlora.html",
+      "author": "Axolotl",
+      "level": 2
+    },
+    {
+      "title": "Instruction Tuning – Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/dataset-formats/inst_tune.html",
+      "author": "Axolotl",
+      "level": 2
+    },
+    {
+      "title": "LoRA (Low-Rank Adaptation) · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter11/4",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Quantization-Aware Training (QAT) | Unsloth Documentation",
+      "type": "Article",
+      "url": "https://unsloth.ai/docs/blog/quantization-aware-training-qat",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "3x Faster LLM Training with Unsloth Kernels + Packing | Unsloth Documentation",
+      "type": "Article",
+      "url": "https://unsloth.ai/docs/blog/3x-faster-training-packing",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "LoRA Optimizations – Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/lora_optims.html",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Training Stability & Debugging – Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/training_stability.html",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Which Fine-Tuning Method Should I Use? – Axolotl",
+      "type": "Docs",
+      "url": "https://docs.axolotl.ai/docs/choosing_method.html",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "LoRA vs. QLoRA: Efficient fine-tuning techniques for LLMs",
+      "type": "Article",
+      "url": "https://modal.com/blog/lora-qlora",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Adapter injection · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/peft/main/en/developer_guides/low_level_api",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "Troubleshooting · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/peft/main/en/developer_guides/troubleshooting",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "PEFT checkpoint format · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/peft/main/en/developer_guides/checkpoint",
+      "author": "Авторы руководства",
+      "level": 2
+    },
+    {
+      "title": "LoRA Without Regret · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/trl/main/en/lora_without_regret",
+      "author": "Авторы руководства",
+      "level": 2
     }
   ]
 }

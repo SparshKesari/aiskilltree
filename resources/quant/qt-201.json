@@ -1428,6 +1428,181 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=HsFqboIfYI4",
       "author": "Analytics With Rajat"
+    },
+    {
+      "title": "142. Asset Pricing: Finite State Models - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/markov_asset.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "5 The forecaster’s toolbox - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/tscv.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "9 ARIMA models - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/arima.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "Two Modifications of Mean-Variance Portfolio Theory",
+      "type": "Course",
+      "url": "https://python-advanced.quantecon.org/black_litterman.html",
+      "author": "Thomas J. Sargent and John Stachurski, QuantEcon",
+      "level": 4
+    },
+    {
+      "title": "Usage - VectorBT",
+      "type": "Docs",
+      "url": "https://vectorbt.dev/getting-started/usage/",
+      "author": "VectorBT",
+      "level": 2
+    },
+    {
+      "title": "Walk Forward Optimization - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/optimization/walk-forward-optimization",
+      "author": "QuantConnect",
+      "level": 3
+    },
+    {
+      "title": "Getting Started - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/key-concepts/getting-started",
+      "author": "QuantConnect",
+      "level": 2
+    },
+    {
+      "title": "12 Advanced forecasting methods - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/advanced.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "Quickstart Guide - Backtrader",
+      "type": "Docs",
+      "url": "https://backtrader.com/docu/quickstart/quickstart/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "Features - VectorBT",
+      "type": "Docs",
+      "url": "https://vectorbt.dev/getting-started/features/",
+      "author": "VectorBT",
+      "level": 2
+    },
+    {
+      "title": "Key Concepts - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/key-concepts",
+      "author": "QuantConnect",
+      "level": 3
+    },
+    {
+      "title": "7 Time series regression models - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/regression-intro.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "8  Exponential smoothing – Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/expsmooth.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 3
+    },
+    {
+      "title": "Bracket Orders",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/bracket/bracket/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "69. Job Search V: Risk-Sensitive Preferences #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/mccall_risk.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "Orders - Creation/Execution - Backtrader",
+      "type": "Docs",
+      "url": "https://backtrader.com/docu/order-creation-execution/order-creation-execution/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "Key Concepts - QuantConnect.com",
+      "type": "Docs",
+      "url": "https://www.quantconnect.com/docs/v2/writing-algorithms/reality-modeling/slippage/key-concepts",
+      "author": "QuantConnect",
+      "level": 3
+    },
+    {
+      "title": "Optimization improvements",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/optimization-improvements/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "OCO orders",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/oco/oco/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "Futures and Spot Compensation",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/futurespot/future-vs-spot/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "StopTrail(Limit)",
+      "type": "Course",
+      "url": "https://www.backtrader.com/docu/order-creation-execution/trail/stoptrail/",
+      "author": "Backtrader",
+      "level": 2
+    },
+    {
+      "title": "75. Risk-Sensitive Inventory Management via Q-Learning #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/rs_inventory_q.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "143. Stochastic Consumption, Risk Aversion, and the Temporal Behavior of Asset Returns #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/hansen_singleton_1983.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "151. Affine Models of Asset Prices #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/affine_risk_prices.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "153. Long-term Risk: An Operator Approach #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/long_run_risk_operator.html",
+      "author": "QuantEcon",
+      "level": 2
     }
   ]
 }

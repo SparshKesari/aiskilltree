@@ -894,6 +894,76 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/87affd2029375d1be123ccdab5334c55-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "gaussian-splatting/README.md at main · graphdeco-inria/gaussian-splatting",
+      "type": "Repo",
+      "url": "https://github.com/graphdeco-inria/gaussian-splatting/blob/main/README.md",
+      "author": "GRAPHDECO",
+      "level": 3
+    },
+    {
+      "title": "Splatfacto",
+      "type": "Docs",
+      "url": "https://docs.nerf.studio/nerfology/methods/splat.html",
+      "author": "Nerfstudio contributors",
+      "level": 3
+    },
+    {
+      "title": "Using custom data",
+      "type": "Docs",
+      "url": "https://docs.nerf.studio/quickstart/custom_dataset.html",
+      "author": "Nerfstudio contributors",
+      "level": 2
+    },
+    {
+      "title": "Tutorial - COLMAP",
+      "type": "Course",
+      "url": "https://colmap.github.io/tutorial.html",
+      "author": "COLMAP",
+      "level": 2
+    },
+    {
+      "title": "How to Create Gaussian Splats with Nerfstudio",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LhAa1B9CFeY",
+      "author": "Pixel Reconstruct",
+      "level": 2
+    },
+    {
+      "title": "Free Photogrammetry: Photos to model in 6 minutes with COLMAP",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Zm1mkOi9_1c",
+      "author": "Peter Falkingham",
+      "level": 1
+    },
+    {
+      "title": "Photoscanning 100% Free: Complete Meshroom Tutorial | Photogrammetry Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=j3lhPKF8qjU",
+      "author": "Gleb Alexandrov",
+      "level": 2
+    },
+    {
+      "title": "Nerfstudio Viewer Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=nSFsugarWzk",
+      "author": "nerfstudio",
+      "level": 2
+    },
+    {
+      "title": "DroneCamp 2020: Open Source Data Processing with OpenDroneMap",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LPc9S4SfHnU",
+      "author": "UCANR-IGIS",
+      "level": 2
+    },
+    {
+      "title": "2D Images to 3D Models: Quick Guide (End-to-End 3D Reconstruction)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3TAs_xi6PAo",
+      "author": "Dr. Florent Poux",
+      "level": 2
     }
   ]
 }

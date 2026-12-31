@@ -13415,6 +13415,83 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/91b1966914203338495a76d13b23599c-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Neural Networks Part 1: Setting up the Architecture",
+      "type": "Course",
+      "url": "https://cs231n.github.io/neural-networks-1/",
+      "author": "Stanford University",
+      "level": 2
+    },
+    {
+      "title": "Neural Networks Part 2: Setting up the Data and the Loss",
+      "type": "Course",
+      "url": "https://cs231n.github.io/neural-networks-2/",
+      "author": "Stanford University",
+      "level": 2
+    },
+    {
+      "title": "Optimization: Stochastic Gradient Descent",
+      "type": "Course",
+      "url": "https://cs231n.github.io/optimization-1/",
+      "author": "Stanford University",
+      "level": 2
+    },
+    {
+      "title": "Backpropagation, Intuitions",
+      "type": "Course",
+      "url": "https://cs231n.github.io/optimization-2/",
+      "author": "Stanford CS231n",
+      "level": 2
+    },
+    {
+      "title": "Linear regression: Loss",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/linear-regression/loss",
+      "author": "Google for Developers",
+      "level": 1
+    },
+    {
+      "title": "Locally Weighted & Logistic Regression | Stanford CS229: Machine Learning - Lecture 3 (Autumn 2018)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=het9HFqo1TQ",
+      "author": "Stanford Online",
+      "level": 2
+    },
+    {
+      "title": "Neural Networks Part 3: Learning and Evaluation",
+      "type": "Course",
+      "url": "https://cs231n.github.io/neural-networks-3/",
+      "author": "Stanford CS231n",
+      "level": 3
+    },
+    {
+      "title": "Linear classification: Support Vector Machine, Softmax",
+      "type": "Course",
+      "url": "https://cs231n.github.io/linear-classify/",
+      "author": "Stanford University",
+      "level": 2
+    },
+    {
+      "title": "Convolutional Neural Networks: Architectures, Convolution / Pooling Layers",
+      "type": "Course",
+      "url": "https://cs231n.github.io/convolutional-networks/",
+      "author": "Stanford University",
+      "level": 2
+    },
+    {
+      "title": "Mega-Recitation 4: Neural Nets",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mega-recitation-4-neural-nets/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Linear regression | Machine Learning | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/linear-regression",
+      "author": "Google",
+      "level": 1
     }
   ]
 }

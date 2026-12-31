@@ -6852,6 +6852,734 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=tpp334E4mCc",
       "author": "Masai Brown-Andrews"
+    },
+    {
+      "title": "Class 1: Introduction to the study of contracts and contract law | Professor Josh Fairfield | W&L",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xvvsHjNR2yw",
+      "author": "Josh Fairfield",
+      "level": 2
+    },
+    {
+      "title": "Class 2: Consideration and Bargained-For Exchange | Professor Josh Fairfield | W&L",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0M9z870RcUw",
+      "author": "Josh Fairfield",
+      "level": 2
+    },
+    {
+      "title": "Class 4: Promissory Estoppel and Restitution",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jwiUsp2jiIo",
+      "author": "Josh Fairfield",
+      "level": 2
+    },
+    {
+      "title": "Class 5: Contract Formation: Offer, Acceptance, and Meeting of the Minds",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EfRTyciqRro",
+      "author": "Josh Fairfield",
+      "level": 2
+    },
+    {
+      "title": "Class 6: Negotiation and Closing",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=l2EtlNAXZrQ",
+      "author": "Josh Fairfield",
+      "level": 2
+    },
+    {
+      "title": "Class 8: Battle of the Forms and Rolling Contracts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6a4iPHX99G8",
+      "author": "Josh Fairfield",
+      "level": 2
+    },
+    {
+      "title": "Contracts Article 2 Remedies, audio lecture, optional slides",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bSOrHXhfm_k",
+      "author": "Prof. Eric E Johnson",
+      "level": 2
+    },
+    {
+      "title": "Law-AI/ecir2023tutorial",
+      "type": "Course",
+      "url": "https://github.com/Law-AI/ecir2023tutorial",
+      "author": "Law AI, ECIR 2023",
+      "level": 2
+    },
+    {
+      "title": "neuralmind-ai/coliee: Code to reproduce NeuralMind's submissions to COLIEE 2021 and COLIEE 2022",
+      "type": "Repo",
+      "url": "https://github.com/neuralmind-ai/coliee",
+      "author": "NeuralMind",
+      "level": 3
+    },
+    {
+      "title": "reglab/casehold",
+      "type": "Repo",
+      "url": "https://github.com/reglab/casehold",
+      "author": "Stanford RegLab",
+      "level": 3
+    },
+    {
+      "title": "VishwasPathania/capstone_cs781: this is the repo of capstone project",
+      "type": "Repo",
+      "url": "https://github.com/VishwasPathania/capstone_cs781",
+      "author": "Vishwas Pathania, IIT Kanpur",
+      "level": 4
+    },
+    {
+      "title": "What to Read in a Contract? Party-Specific Summarization of Legal Obligations, Entitlements, and Prohibitions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2212.09825",
+      "author": "Abhilasha Sancheti et al.",
+      "level": 3
+    },
+    {
+      "title": "Acceptance & the Postal Rule: Contract Law and Consideration | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0yaaQx9dYTA",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "Al-amoudi/legal-clause-classification",
+      "type": "Repo",
+      "url": "https://github.com/Al-amoudi/legal-clause-classification",
+      "author": "Al-amoudi",
+      "level": 3
+    },
+    {
+      "title": "coastalcph/lex-glue: LexGLUE: A Benchmark Dataset for Legal Language Understanding in English",
+      "type": "Repo",
+      "url": "https://github.com/coastalcph/lex-glue",
+      "author": "University of Copenhagen",
+      "level": 3
+    },
+    {
+      "title": "Consideration: Sufficient vs Adequate & Existing Duties | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=br1jl4AtRUQ",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "Contract Law in Two Hours",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pVT_fpz-6KM",
+      "author": "Anthony Marinac",
+      "level": 2
+    },
+    {
+      "title": "Contract Law: Formation and Terms",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6U62z2DnWyA",
+      "author": "Dr Yannis",
+      "level": 2
+    },
+    {
+      "title": "Devesh1602/Legal-Document-Precedent-Extraction-and-Classification",
+      "type": "Repo",
+      "url": "https://github.com/Devesh1602/Legal-Document-Precedent-Extraction-and-Classification",
+      "author": "Devesh1602",
+      "level": 3
+    },
+    {
+      "title": "freelawproject/eyecite: Find legal citations in any block of text",
+      "type": "Repo",
+      "url": "https://github.com/freelawproject/eyecite",
+      "author": "Free Law Project",
+      "level": 2
+    },
+    {
+      "title": "freelawproject/juriscraper: An API to scrape American court websites for metadata.",
+      "type": "Repo",
+      "url": "https://github.com/freelawproject/juriscraper",
+      "author": "Free Law Project",
+      "level": 3
+    },
+    {
+      "title": "Hello, World | Document Assembly Line",
+      "type": "Course",
+      "url": "https://assemblyline.suffolklitlab.org/docs/docassemble_intro/hello-world/",
+      "author": "Suffolk LIT Lab",
+      "level": 1
+    },
+    {
+      "title": "IlliaSator/contract-risk-analyzer",
+      "type": "Repo",
+      "url": "https://github.com/IlliaSator/contract-risk-analyzer",
+      "author": "Illia Sator",
+      "level": 3
+    },
+    {
+      "title": "Intention to Create Legal Relations, Conditions & Warranties | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EYu5EFBqlbE",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "Offer vs Invitation to Treat: Contract Law Explained | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-8lN0hmtyJo",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "openlegaldata/oldp: Open Legal Data Platform",
+      "type": "Repo",
+      "url": "https://github.com/openlegaldata/oldp",
+      "author": "Open Legal Data",
+      "level": 3
+    },
+    {
+      "title": "Privity of Contract, Pinnell’s Case & Promissory Estoppel | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6SS-oabZr4s",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "pypi-ahmad/legal-graphrag",
+      "type": "Repo",
+      "url": "https://github.com/pypi-ahmad/legal-graphrag",
+      "author": "Ahmad Mujtaba",
+      "level": 4
+    },
+    {
+      "title": "SuffolkLITLab/docassemble-DALTraining: Interview builder training templates",
+      "type": "Course",
+      "url": "https://github.com/SuffolkLITLab/docassemble-DALTraining",
+      "author": "Suffolk LIT Lab",
+      "level": 2
+    },
+    {
+      "title": "Termination of an Offer: Revocation, Rejection & Counteroffers | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0S6cCDcR2k4",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "The whole law on Formation of Contract",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_1pakX2yY1I",
+      "author": "Dr Yannis",
+      "level": 2
+    },
+    {
+      "title": "The whole law on Terms in Contracts",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jsvYSS5TwC8",
+      "author": "Dr Yannis",
+      "level": 2
+    },
+    {
+      "title": "Unit 1: Overview - Law 792-GRD: Legal Research and Writing for LLMs - LibGuides at University of Illinois Law Library",
+      "type": "Docs",
+      "url": "https://libguides.law.illinois.edu/c.php?g=437301&p=2980561",
+      "author": "University of Illinois Law Library",
+      "level": 2
+    },
+    {
+      "title": "xKDR/Legal-Notebooks",
+      "type": "Repo",
+      "url": "https://github.com/xKDR/Legal-Notebooks",
+      "author": "xKDR",
+      "level": 3
+    },
+    {
+      "title": "The Law of Contracts [No. 86 LECTURE]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ste2-9Z8gYk",
+      "author": "The Federalist Society",
+      "level": 2
+    },
+    {
+      "title": "Legal Document Analysis with Python | Complete NLP Project - LDA, Naive Bayes & SVM in Ubuntu",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GKjIXRG81SU",
+      "author": "Mini Code Club",
+      "level": 2
+    },
+    {
+      "title": "Cross-domain Retrieval in the Legal and Patent Domains: a Reproducibility Study",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2012.11405",
+      "author": "Sophia Althammer et al.",
+      "level": 3
+    },
+    {
+      "title": "The Law of Large Documents: Understanding the Structure of Legal Contracts Using Visual Cues",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2107.08128",
+      "author": "Allison Hegel et al.",
+      "level": 3
+    },
+    {
+      "title": "The Material Contracts Corpus",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2504.02864",
+      "author": "Peter Adelson et al.",
+      "level": 3
+    },
+    {
+      "title": "ContractIQ | Building an AI Legal Contract Analyzer with FastAPI & RAG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2OfbqdHtaLQ",
+      "author": "Tanish Jain",
+      "level": 2
+    },
+    {
+      "title": "Legal Document Simplifier and Risk Analyzer Using RAG and LLM",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=br5ob4YF8mk",
+      "author": "Shivam Salve [IITG]",
+      "level": 2
+    },
+    {
+      "title": "Contract Terms & Exclusion Clauses: Incorporation and Unfair Terms | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gW1gsCrKBLQ",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "Fine-Tuning DistilRoBERTa for Automated Legal Contract Clause Extraction: Transfer Learning Approach",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=5u05ca5Iep4",
+      "author": "Raghu Ram",
+      "level": 2
+    },
+    {
+      "title": "Introduction to Legal Research Part 5: Case Law Research Strategies",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=xolu5U2xnaM",
+      "author": "DePaul College of Law - Rinn Law Library",
+      "level": 2
+    },
+    {
+      "title": "Breach of Contract: Damages, Remoteness & Mitigation | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=f-tTSVXRp6A",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "Contract Remedies: Specific Performance, Injunctions & Rescission | Mike Little | ACCA LW ENG",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=L14jLiVdUqQ",
+      "author": "OpenTuition",
+      "level": 2
+    },
+    {
+      "title": "Working with Docx files | Document Assembly Line",
+      "type": "Course",
+      "url": "https://assemblyline.suffolklitlab.org/docs/docassemble_intro/working-with-docx/",
+      "author": "Suffolk LIT Lab",
+      "level": 2
+    },
+    {
+      "title": "Evaluating Customized vs. Generalist Transformer-based Models for Legal Contract Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2508.07849",
+      "author": "Amrita Singh et al.",
+      "level": 3
+    },
+    {
+      "title": "Clustering-based Automatic Construction of Legal Entity Knowledge Base from Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2012.01942",
+      "author": "Fuqi Song et al.",
+      "level": 3
+    },
+    {
+      "title": "The Unreasonable Effectiveness of the Baseline: Discussing SVMs in Legal Text Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2109.07234",
+      "author": "Benjamin Clavié et al.",
+      "level": 3
+    },
+    {
+      "title": "Generating Clarification Questions for Disambiguating Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2403.08053",
+      "author": "Anmol Singhal et al.",
+      "level": 3
+    },
+    {
+      "title": "CiteCaseLAW: Citation Worthiness Detection in Caselaw for Legal Assistive Writing",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2305.03508",
+      "author": "Mann Khatri et al.",
+      "level": 3
+    },
+    {
+      "title": "VerbCL: A Dataset of Verbatim Quotes for Highlight Extraction in Case Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2108.10120",
+      "author": "Julien Rossi et al.",
+      "level": 3
+    },
+    {
+      "title": "Agent-Specific Deontic Modality Detection in Legal Language",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2211.12752",
+      "author": "Abhilasha Sancheti et al.",
+      "level": 3
+    },
+    {
+      "title": "Contract Discovery: Dataset and a Few-Shot Semantic Retrieval Challenge with Competitive Baselines",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1911.03911",
+      "author": "Łukasz Borchmann et al.",
+      "level": 3
+    },
+    {
+      "title": "A Benchmark for Lease Contract Review",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2010.10386",
+      "author": "Spyretta Leivaditi et al.",
+      "level": 3
+    },
+    {
+      "title": "Named Entity Recognition in the Legal Domain using a Pointer Generator Network",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2012.09936",
+      "author": "Stavroula Skylaki et al.",
+      "level": 3
+    },
+    {
+      "title": "Improving Legal Entity Recognition Using a Hybrid Transformer Model and Semantic Filtering Approach",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2410.08521",
+      "author": "Duraimurugan Rajamanickam",
+      "level": 3
+    },
+    {
+      "title": "Extracting Complex Named Entities in Legal Documents via Weakly Supervised Object Detection",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2305.05836",
+      "author": "Hsiu-Wei Yang et al.",
+      "level": 3
+    },
+    {
+      "title": "Legal Area Classification: A Comparative Study of Text Classifiers on Singapore Supreme Court Judgments",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1904.06470",
+      "author": "Jerrold Soh Tsin Howe et al.",
+      "level": 3
+    },
+    {
+      "title": "Using Large Language Modelsto Support Thematic Analysisin Empirical Legal Studies",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2310.18729",
+      "author": "Jakub Drápal et al.",
+      "level": 3
+    },
+    {
+      "title": "Tips for Summer Research - Legal Research for Law Students - Law Library Guides at University of Virginia Arthur J. Morris Law Library",
+      "type": "Docs",
+      "url": "https://libguides.law.virginia.edu/introlegalresearch/summer-research",
+      "author": "University of Virginia",
+      "level": 2
+    },
+    {
+      "title": "Introduction - Case Law Research Guide - Guides at Georgetown Law Library",
+      "type": "Docs",
+      "url": "https://guides.ll.georgetown.edu/cases",
+      "author": "Georgetown Law Library",
+      "level": 2
+    },
+    {
+      "title": "Search for Case Law - Free & Low-Cost Legal Research - LibGuides at University of Illinois Law Library",
+      "type": "Docs",
+      "url": "https://libguides.law.illinois.edu/c.php?g=1334604&p=10059547",
+      "author": "University of Illinois Law Library",
+      "level": 2
+    },
+    {
+      "title": "Introduction - Statutes Research Guide - Guides at Georgetown Law Library",
+      "type": "Docs",
+      "url": "https://guides.ll.georgetown.edu/statutes",
+      "author": "Georgetown Law Library",
+      "level": 2
+    },
+    {
+      "title": "Introduction - California Legislative History Research - LibGuides at UC Berkeley Law Library",
+      "type": "Docs",
+      "url": "https://libguides.law.berkeley.edu/c.php?g=326647&p=10464308",
+      "author": "UC Berkeley Law Library",
+      "level": 2
+    },
+    {
+      "title": "LexPredict/lexpredict-lexnlp: LexNLP by LexPredict",
+      "type": "Repo",
+      "url": "https://github.com/lexpredict/lexpredict-lexnlp",
+      "author": "LexPredict",
+      "level": 3
+    },
+    {
+      "title": "The-Atticus-Project/cuad: CUAD (NeurIPS 2021)",
+      "type": "Repo",
+      "url": "https://github.com/TheAtticusProject/cuad",
+      "author": "Atticus Project",
+      "level": 3
+    },
+    {
+      "title": "Getting Started & Key Resources - Legislative History Research Guide - Guides at Georgetown Law Library",
+      "type": "Docs",
+      "url": "https://guides.ll.georgetown.edu/legislative_history",
+      "author": "Georgetown Law Library",
+      "level": 2
+    },
+    {
+      "title": "American Law Reports (ALR) - Secondary Sources Research Guide - Guides at Georgetown Law Library",
+      "type": "Docs",
+      "url": "https://guides.ll.georgetown.edu/secondary/ALR",
+      "author": "Georgetown Law Library",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson 388: A Prewriting Checklist for Effective Legal Writing.￼ | LawProse",
+      "type": "Article",
+      "url": "https://lawprose.org/lawprose-lesson-388-a-prewriting-checklist-for-effective-legal-writing/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "Judgement Citation Retrieval using Contextual Similarity",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2406.01609",
+      "author": "Akshat Mohan Dasula et al.",
+      "level": 3
+    },
+    {
+      "title": "Long-length Legal Document Classification",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1912.06905",
+      "author": "Lulu Wan et al.",
+      "level": 3
+    },
+    {
+      "title": "Large Scale Legal Text Classification Using Transformer Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2010.12871",
+      "author": "Zein Shaheen et al.",
+      "level": 3
+    },
+    {
+      "title": "Legal Case Document Summarization: Extractive and Abstractive Methods and their Evaluation",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2210.07544",
+      "author": "Abhay Shukla et al.",
+      "level": 3
+    },
+    {
+      "title": "LexAbSumm: Aspect-based Summarization of Legal Decisions",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2404.00594",
+      "author": "T. Y. S. S Santosh et al.",
+      "level": 3
+    },
+    {
+      "title": "Incorporating Domain Knowledge for Extractive Summarization of Legal Case Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2106.15876",
+      "author": "Paheli Bhattacharya et al.",
+      "level": 3
+    },
+    {
+      "title": "CoPERLex: Content Planning with Event-based Representations for Legal Case Summarization",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2501.14112",
+      "author": "T. Y. S. S. Santosh et al.",
+      "level": 3
+    },
+    {
+      "title": "Discovering Explanatory Sentences in Legal Case Decisions Using Pre-trained Language Models",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2112.07165",
+      "author": "Jaromir Savelka et al.",
+      "level": 3
+    },
+    {
+      "title": "Pre-training, Fine-tuning and Re-ranking: A Three-Stage Framework for Legal Question Answering",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2412.19482",
+      "author": "Shiwen Ni et al.",
+      "level": 3
+    },
+    {
+      "title": "3CEL: A corpus of legal Spanish contract clauses",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2501.15990v1",
+      "author": "Nuria Aldama García et al.",
+      "level": 3
+    },
+    {
+      "title": "ConReader: Exploring Implicit Relations in Contracts for Contract Clause Extraction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2210.08697v1",
+      "author": "Weiwen Xu et al.",
+      "level": 3
+    },
+    {
+      "title": "Plain English Summarization of Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/1906.00424v1",
+      "author": "Laura Manor et al.",
+      "level": 3
+    },
+    {
+      "title": "A Few Good Clauses: Comparing LLMs vs Domain-Trained Small Language Models on Structured Contract Extraction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2605.05532v1",
+      "author": "Nicole Lincoln et al.",
+      "level": 3
+    },
+    {
+      "title": "Towards Robust Legal Reasoning: Harnessing Logical LLMs in Law",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2502.17638v1",
+      "author": "Manuj Kant et al.",
+      "level": 3
+    },
+    {
+      "title": "Cross-Domain Contract Element Extraction with a Bi-directional Feedback Clause-Element Relation Network",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2105.06083v1",
+      "author": "Zihan Wang et al.",
+      "level": 3
+    },
+    {
+      "title": "LePREC: Reasoning as Classification over Structured Factors for Assessing Relevance of Legal Issues",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2604.19464v1",
+      "author": "Fanyu Wang et al.",
+      "level": 3
+    },
+    {
+      "title": "Resource-Efficient LLM Application for Structured Transformation of Unstructured Financial Contracts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2510.23990v1",
+      "author": "Maruf Ahmed Mridul et al.",
+      "level": 3
+    },
+    {
+      "title": "LawProse Lesson #254: The four necessities of brief-writing. | LawProse",
+      "type": "Article",
+      "url": "https://lawprose.org/lawprose-lesson-254-four-necessities-brief-writing/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson 349: A Key to Phrasing Sentences | LawProse",
+      "type": "Article",
+      "url": "https://lawprose.org/lawprose-lesson-349-a-key-to-phrasing-sentences/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson #499: Garnerizing Your Motion Practice | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-499-garnerizing-your-motion-practice/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson 426: The Supreme Court on Grammar and Meaning | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-426-the-supreme-court-on-grammar-and-meaning/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson 372: How to Write a Brief with a Team | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-372-how-to-write-a-brief-with-a-team/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson #303: Cleaned-up quotations and citations. | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-303-cleaned-up-quotations-and-citations/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "LawProse Lesson 386: There is no mystery to good legal writing.￼ | LawProse",
+      "type": "Article",
+      "url": "https://www.lawprose.org/lawprose-lesson-386-there-is-no-mystery-to-good-legal-writing/",
+      "author": "LawProse",
+      "level": 2
+    },
+    {
+      "title": "Time as Structure: A Temporal Backbone for Extraction and Reasoning over Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2608.15270v3",
+      "author": "Maryia Zhyrko et al.",
+      "level": 3
+    },
+    {
+      "title": "Towards Reliable Retrieval in RAG Systems for Large Legal Datasets",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2510.06999v1",
+      "author": "Markus Reuter et al.",
+      "level": 3
+    },
+    {
+      "title": "Explicitly Integrating Judgment Prediction with Legal Document Retrieval: A Law-Guided Generative Approach",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2312.09591v2",
+      "author": "Weicong Qin et al.",
+      "level": 3
+    },
+    {
+      "title": "Optimizing Legal Document Retrieval in Vietnamese with Semi-Hard Negative Mining",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2507.14619v1",
+      "author": "Van-Hoang Le et al.",
+      "level": 3
+    },
+    {
+      "title": "Legal-DC: Benchmarking Retrieval-Augmented Generation for Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2603.11772v1",
+      "author": "Yaocong Li et al.",
+      "level": 3
+    },
+    {
+      "title": "An Intent Taxonomy of Legal Case Retrieval",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2307.13298v1",
+      "author": "Yunqiu Shao et al.",
+      "level": 3
+    },
+    {
+      "title": "A Hierarchical Neural Framework for Classification and its Explanation in Large Unstructured Legal Documents",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2309.10563v3",
+      "author": "Nishchal Prasad et al.",
+      "level": 3
+    },
+    {
+      "title": "Legal Nugget Extraction for Granular Retrieval over Long Jurisprudential Texts",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2607.22479v1",
+      "author": "Lucas Pereira et al.",
+      "level": 3
+    },
+    {
+      "title": "Exploring Semi-supervised Hierarchical Stacked Encoder for Legal Judgement Prediction",
+      "type": "Paper",
+      "url": "https://arxiv.org/html/2311.08103v1",
+      "author": "Nishchal Prasad et al.",
+      "level": 3
     }
   ]
 }

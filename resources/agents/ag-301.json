@@ -2088,6 +2088,118 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=WjS95os2qGQ",
       "author": "Apex AI Systems"
+    },
+    {
+      "title": "Orchestration Building Blocks Steps",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/orchestrator-basics/build-a-simple-orchestration",
+      "author": "Salesforce",
+      "level": 2
+    },
+    {
+      "title": "Using Fin Attributes in workflows, reports, and the inbox | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12397045-using-fin-attributes-in-workflows-reports-and-the-inbox",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Workflow recipe: Managing your escalation queue - Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408821995290-Workflow-recipe-Managing-your-escalation-queue",
+      "author": "Zendesk",
+      "level": 2
+    },
+    {
+      "title": "Workflow: Route tickets to groups based on support address - Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4408823834394-Workflow-Route-tickets-to-groups-based-on-support-address",
+      "author": "Zendesk",
+      "level": 1
+    },
+    {
+      "title": "Automate Case Management for Faster Service Outcomes",
+      "type": "Docs",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/service_lex/service_lex_case_manage",
+      "author": "Salesforce",
+      "level": 2
+    },
+    {
+      "title": "Manage and troubleshoot assignment Workflows | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11961281-manage-and-troubleshoot-assignment-workflows",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Manage Fin AI Agent's escalation guidance and rules | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12396892-manage-fin-ai-agent-s-escalation-guidance-and-rules",
+      "author": "Intercom",
+      "level": 3
+    },
+    {
+      "title": "Creating Effective Case Escalation Rules in Salesforce",
+      "type": "Course",
+      "url": "https://trailhead.salesforce.com/content/learn/projects/create-a-process-for-managing-support-cases/create-an-escalation-rule",
+      "author": "Salesforce",
+      "level": 3
+    },
+    {
+      "title": "Workflow: Auto-assigning tickets to a specific agent or group - Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/7384207242778-Workflow-Auto-assigning-tickets-to-a-specific-agent-or-group",
+      "author": "Zendesk",
+      "level": 2
+    },
+    {
+      "title": "How to set up email workflows | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/12819765-how-to-set-up-email-workflows",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Hand off a conversation based on timezone | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/10531344-hand-off-a-conversation-based-on-timezone",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Choosing a routing method for automatically triaged tickets – Zendesk help",
+      "type": "Docs",
+      "url": "https://support.zendesk.com/hc/en-us/articles/4973607684506-Choosing-a-routing-method-for-automatically-triaged-tickets",
+      "author": "Zendesk",
+      "level": 2
+    },
+    {
+      "title": "Hand over Fin AI Agent conversations to another support tool | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/7995955-hand-over-fin-ai-agent-conversations-to-another-support-tool",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Route conversations to a team inbox | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11868425-route-conversations-to-a-team-inbox",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "Route conversations based on team capacity | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/8257517-route-conversations-based-on-team-capacity",
+      "author": "Intercom",
+      "level": 2
+    },
+    {
+      "title": "How to auto reassign conversations from unresponsive teammates | Intercom Help",
+      "type": "Docs",
+      "url": "https://www.intercom.com/help/en/articles/11793789-how-to-auto-reassign-conversations-from-unresponsive-teammates",
+      "author": "Intercom",
+      "level": 2
     }
   ]
 }

@@ -7496,6 +7496,510 @@
       "type": "Article",
       "url": "https://dev.to/alexgeorgiev17/bun-14s-bun-test-parallel-cuts-a-4-second-suite-to-about-1-second-4481",
       "author": "Alex Georgiev"
+    },
+    {
+      "title": "Getting started with Testcontainers for Python",
+      "type": "Course",
+      "url": "https://testcontainers.com/guides/getting-started-with-testcontainers-for-python/",
+      "author": "Testcontainers",
+      "level": 3
+    },
+    {
+      "title": "Add a test - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/tutorial/add-a-test",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "An Async Example · Jest",
+      "type": "Course",
+      "url": "https://jestjs.io/docs/tutorial-async",
+      "author": "Jest",
+      "level": 2
+    },
+    {
+      "title": "Building and testing Node.js",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/nodejs",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Building and testing Python - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Deploy a Node.js app with Azure DocumentDB - Azure App Service | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/azure/app-service/tutorial-nodejs-mongodb-app",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Docker Compose Quickstart | Docker Docs",
+      "type": "Course",
+      "url": "https://docs.docker.com/compose/gettingstarted/",
+      "author": "Docker",
+      "level": 2
+    },
+    {
+      "title": "Get started - CLI · Cloudflare Workers docs",
+      "type": "Course",
+      "url": "https://developers.cloudflare.com/workers/get-started/guide/",
+      "author": "Cloudflare",
+      "level": 2
+    },
+    {
+      "title": "Get Started - pytest documentation",
+      "type": "Course",
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "author": "pytest",
+      "level": 1
+    },
+    {
+      "title": "Get started with API Gateway - Amazon API Gateway",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/getting-started.html",
+      "author": "Amazon Web Services",
+      "level": 2
+    },
+    {
+      "title": "Get started with Grafana and Prometheus | Grafana documentation",
+      "type": "Course",
+      "url": "https://grafana.com/docs/grafana/latest/getting-started/get-started-grafana-prometheus/",
+      "author": "Grafana Labs",
+      "level": 2
+    },
+    {
+      "title": "Getting Started by Example | OpenTelemetry",
+      "type": "Course",
+      "url": "https://opentelemetry.io/docs/languages/python/getting-started/",
+      "author": "OpenTelemetry",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Guide | Vitest",
+      "type": "Course",
+      "url": "https://vitest.dev/guide/",
+      "author": "Vitest",
+      "level": 1
+    },
+    {
+      "title": "Getting Started | Helm",
+      "type": "Course",
+      "url": "https://helm.sh/docs/chart_template_guide/getting_started/",
+      "author": "Helm",
+      "level": 2
+    },
+    {
+      "title": "Hello Minikube | Kubernetes",
+      "type": "Course",
+      "url": "https://kubernetes.io/docs/tutorials/hello-minikube/",
+      "author": "Kubernetes",
+      "level": 2
+    },
+    {
+      "title": "How to Write Tests - The Rust Programming Language",
+      "type": "Course",
+      "url": "https://doc.rust-lang.org/book/ch11-01-writing-tests.html",
+      "author": "Rust Project",
+      "level": 2
+    },
+    {
+      "title": "Quickstart: Build and deploy a Node.js web app to Google Cloud with Cloud Run | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-nodejs-service",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Testing - FastAPI",
+      "type": "Course",
+      "url": "https://fastapi.tiangolo.com/tutorial/testing/",
+      "author": "FastAPI",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create and run your first GitLab CI/CD pipeline | GitLab Docs",
+      "type": "Course",
+      "url": "https://docs.gitlab.com/ci/quick_start/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Writing tests",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/writing-tests",
+      "author": "Playwright",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Getting started with fuzzing - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/tutorial/fuzz",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "Tutorial: Accessing a relational database - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/tutorial/database-access",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Integration tests in ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Accessibility testing | Playwright",
+      "type": "Course",
+      "url": "https://playwright.dev/docs/accessibility-testing",
+      "author": "Playwright",
+      "level": 2
+    },
+    {
+      "title": "Writing and organizing Cypress tests | Cypress Documentation",
+      "type": "Course",
+      "url": "https://docs.cypress.io/app/core-concepts/writing-and-organizing-tests",
+      "author": "Cypress",
+      "level": 2
+    },
+    {
+      "title": "unittest.mock - getting started - Python 3.15.3 documentation",
+      "type": "Course",
+      "url": "https://docs.python.org/3/library/unittest.mock-examples.html",
+      "author": "Python Software Foundation",
+      "level": 2
+    },
+    {
+      "title": "Testing - Command Line Applications in Rust",
+      "type": "Course",
+      "url": "https://rust-cli.github.io/book/tutorial/testing.html",
+      "author": "Rust CLI Working Group",
+      "level": 2
+    },
+    {
+      "title": "Create infrastructure | Terraform | HashiCorp Developer",
+      "type": "Course",
+      "url": "https://developer.hashicorp.com/terraform/tutorials/aws-get-started/aws-build",
+      "author": "HashiCorp",
+      "level": 3
+    },
+    {
+      "title": "How to write and report assertions in tests - pytest documentation",
+      "type": "Course",
+      "url": "https://docs.pytest.org/en/stable/how-to/assert.html",
+      "author": "pytest",
+      "level": 2
+    },
+    {
+      "title": "doctest - Test interactive Python examples - Python 3.15.3 documentation",
+      "type": "Course",
+      "url": "https://docs.python.org/3/library/doctest.html",
+      "author": "Python Software Foundation",
+      "level": 2
+    },
+    {
+      "title": "Example: Deploying PHP Guestbook application with Redis | Kubernetes",
+      "type": "Course",
+      "url": "https://kubernetes.io/docs/tutorials/stateless-application/guestbook/",
+      "author": "Kubernetes",
+      "level": 2
+    },
+    {
+      "title": "Testing with 'dotnet test' - .NET | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Running variations of jobs in a workflow - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Testing React Native Apps · Jest",
+      "type": "Course",
+      "url": "https://jestjs.io/docs/tutorial-react-native",
+      "author": "Jest",
+      "level": 2
+    },
+    {
+      "title": "Build and publish a Node.js package - Azure Pipelines | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/azure/devops/pipelines/ecosystems/javascript",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Docker Build GitHub Actions | Docker Docs",
+      "type": "Course",
+      "url": "https://docs.docker.com/build/ci/github-actions/",
+      "author": "Docker",
+      "level": 2
+    },
+    {
+      "title": "Configuring Redis using a ConfigMap | Kubernetes",
+      "type": "Course",
+      "url": "https://kubernetes.io/docs/tutorials/configuration/configure-redis-using-configmap/",
+      "author": "Kubernetes",
+      "level": 2
+    },
+    {
+      "title": "Creating a playbook - Ansible Community Documentation",
+      "type": "Course",
+      "url": "https://docs.ansible.com/ansible/latest/getting_started/get_started_playbook.html",
+      "author": "Ansible",
+      "level": 2
+    },
+    {
+      "title": "Writing and running tests | Django documentation | Django",
+      "type": "Course",
+      "url": "https://docs.djangoproject.com/en/5.2/topics/testing/overview/",
+      "author": "Django Software Foundation",
+      "level": 2
+    },
+    {
+      "title": "Testing in Java & JVM projects",
+      "type": "Docs",
+      "url": "https://docs.gradle.org/current/userguide/java_testing.html",
+      "author": "Gradle",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a complex pipeline | GitLab Docs",
+      "type": "Course",
+      "url": "https://docs.gitlab.com/ci/quick_start/tutorial/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Fixtures | Playwright",
+      "type": "Course",
+      "url": "https://playwright.dev/docs/test-fixtures",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Intercepting network requests | Cypress Documentation",
+      "type": "Course",
+      "url": "https://docs.cypress.io/app/guides/network-requests",
+      "author": "Cypress",
+      "level": 2
+    },
+    {
+      "title": "Publishing Docker images - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/publish-packages/publish-docker-images",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Creating PostgreSQL service containers - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-postgresql-service-containers",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a GitLab pipeline to push to Google Artifact Registry | GitLab Docs",
+      "type": "Course",
+      "url": "https://docs.gitlab.com/tutorials/create_gitlab_pipeline_push_to_google_artifact_registry/",
+      "author": "GitLab",
+      "level": 3
+    },
+    {
+      "title": "Mock APIs | Playwright",
+      "type": "Course",
+      "url": "https://playwright.dev/docs/mock",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Creating Redis service containers - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-redis-service-containers",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create, register, and run your own project runner | GitLab Docs",
+      "type": "Course",
+      "url": "https://docs.gitlab.com/tutorials/create_register_first_runner/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Automate runner creation and registration | GitLab Docs",
+      "type": "Course",
+      "url": "https://docs.gitlab.com/tutorials/automate_runner_creation/",
+      "author": "GitLab",
+      "level": 3
+    },
+    {
+      "title": "Assertions | Playwright",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/test-assertions",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Parallelism | Playwright",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/test-parallel",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "How to use fixtures - pytest documentation",
+      "type": "Docs",
+      "url": "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+      "author": "pytest",
+      "level": 2
+    },
+    {
+      "title": "How to parametrize fixtures and test functions - pytest documentation",
+      "type": "Docs",
+      "url": "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+      "author": "pytest",
+      "level": 2
+    },
+    {
+      "title": "How to monkeypatch/mock modules and environments - pytest documentation",
+      "type": "Docs",
+      "url": "https://docs.pytest.org/en/stable/how-to/monkeypatch.html",
+      "author": "pytest",
+      "level": 2
+    },
+    {
+      "title": "Using workflow run logs - GitHub Docs",
+      "type": "Docs",
+      "url": "https://docs.github.com/en/actions/monitoring-and-troubleshooting-workflows/monitoring-workflows/using-workflow-run-logs",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Multi-stage builds | Docker Docs",
+      "type": "Docs",
+      "url": "https://docs.docker.com/build/building/multi-stage/",
+      "author": "Docker",
+      "level": 2
+    },
+    {
+      "title": "Store and share data with workflow artifacts - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/store-and-share-data",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Unit test reports | GitLab Docs",
+      "type": "Docs",
+      "url": "https://docs.gitlab.com/ci/testing/unit_test_reports/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "API testing | Playwright",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/api-testing",
+      "author": "Playwright",
+      "level": 2
+    },
+    {
+      "title": "Authentication | Playwright",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/auth",
+      "author": "Playwright",
+      "level": 2
+    },
+    {
+      "title": "Sharding | Playwright",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/test-sharding",
+      "author": "Playwright",
+      "level": 2
+    },
+    {
+      "title": "Retries | Playwright",
+      "type": "Docs",
+      "url": "https://playwright.dev/docs/test-retries",
+      "author": "Playwright",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Configure GitLab Runner to use the Google Kubernetes Engine | GitLab Docs",
+      "type": "Course",
+      "url": "https://docs.gitlab.com/tutorials/configure_gitlab_runner_to_use_gke/",
+      "author": "GitLab",
+      "level": 3
+    },
+    {
+      "title": "Creating an example workflow - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/create-an-example-workflow",
+      "author": "GitHub",
+      "level": 1
+    },
+    {
+      "title": "Publishing Node.js packages - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/publish-packages/publish-nodejs-packages",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Creating a Docker container action - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/create-a-docker-container-action",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Communicating with Docker service containers - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/use-containerized-services/use-docker-service-containers",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Troubleshooting Actions Runner Controller errors - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/use-actions-runner-controller/troubleshoot",
+      "author": "GitHub",
+      "level": 3
+    },
+    {
+      "title": "Creating a composite action - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/create-actions/create-a-composite-action",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Publishing Java packages with Gradle - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/publish-packages/publish-java-packages-with-gradle",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Building and testing Rust - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/build-and-test-code/rust",
+      "author": "GitHub",
+      "level": 2
     }
   ]
 }

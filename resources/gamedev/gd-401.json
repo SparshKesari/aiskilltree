@@ -828,6 +828,41 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=e83pKSlfGR0",
       "author": "Unreal Sensei"
+    },
+    {
+      "title": "Behavior Tree in Unreal Engine - Quick Start Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/behavior-tree-in-unreal-engine-quick-start-guide?lang=en-US",
+      "author": "Epic Games",
+      "level": 2
+    },
+    {
+      "title": "StateTree Quick Start Guide | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/statetree-quick-start-guide",
+      "author": "Epic Games",
+      "level": 2
+    },
+    {
+      "title": "Smart Objects in Unreal Engine - Quick Start | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/smart-objects-in-unreal-engine-quick-start?lang=en-US",
+      "author": "Epic Games",
+      "level": 2
+    },
+    {
+      "title": "Environment Query System Quick Start in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/environment-query-system-quick-start-in-unreal-engine",
+      "author": "Epic Games",
+      "level": 3
+    },
+    {
+      "title": "Custom Navigation Areas and Query Filters Quick Start in Unreal Engine | Unreal Engine 5.9 Documentation | Epic Developer Community",
+      "type": "Course",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/custom-navigation-areas-and-query-filters-quick-start-in-unreal-engine?lang=en-US",
+      "author": "Epic Games",
+      "level": 2
     }
   ]
 }

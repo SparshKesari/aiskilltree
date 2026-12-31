@@ -3090,6 +3090,993 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=89xetFKfBj0",
       "author": "Jason Barrett"
+    },
+    {
+      "title": "Advice for the Pre-Product/Market Fit Days",
+      "type": "Article",
+      "url": "https://review.firstround.com/advice-for-the-pre-product-market-fit-days-this-founders-playbook-for-pivoting-with-purpose/",
+      "author": "Tara Viswanathan",
+      "level": 2
+    },
+    {
+      "title": "dijonmusters/build-a-saas-with-next-js-supabase-and-stripe",
+      "type": "Repo",
+      "url": "https://github.com/dijonmusters/build-a-saas-with-next-js-supabase-and-stripe",
+      "author": "Jon Meyers",
+      "level": 2
+    },
+    {
+      "title": "From Weekend Project to Fortune 10 Adoption - Reducto's Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/reductos-path-to-product-market-fit/",
+      "author": "Adit Abraham",
+      "level": 2
+    },
+    {
+      "title": "Gusto’s Path to Product-Market Fit - How Listening to Customers Built a $9.6B Company",
+      "type": "Article",
+      "url": "https://review.firstround.com/gustos-path-to-product-market-fit/",
+      "author": "Tomer London",
+      "level": 2
+    },
+    {
+      "title": "How Superhuman Built an Engine to Find Product Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit/",
+      "author": "Rahul Vohra",
+      "level": 2
+    },
+    {
+      "title": "Integrate Firebase with a Next.js app | Firebase Codelabs",
+      "type": "Course",
+      "url": "https://firebase.google.com/codelabs/firebase-nextjs",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Merge’s Path to Product-Market Fit: The Importance of Founder-led Sales (Even for a Self-Serve Product)",
+      "type": "Article",
+      "url": "https://review.firstround.com/merges-path-to-product-market-fit/",
+      "author": "Shensi Ding",
+      "level": 2
+    },
+    {
+      "title": "Retool’s Path to Product-Market Fit - Lessons for Getting to 100 Happy Customers, Faster",
+      "type": "Article",
+      "url": "https://review.firstround.com/retools-path-to-product-market-fit-lessons-for-getting-to-100-happy-customers-faster/",
+      "author": "David Hsu",
+      "level": 2
+    },
+    {
+      "title": "stripe-samples/subscription-use-cases: Create subscriptions with fixed prices or usage based billing.",
+      "type": "Repo",
+      "url": "https://github.com/stripe-samples/subscription-use-cases",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Vanta's Path to Product-Market Fit - Solve the Customer’s Problem, Then Write Code",
+      "type": "Article",
+      "url": "https://review.firstround.com/vantas-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "AngularFire web codelab | Firebase Codelabs",
+      "type": "Course",
+      "url": "https://firebase.google.com/codelabs/firebase-web",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "boxyhq/saas-starter-kit",
+      "type": "Repo",
+      "url": "https://github.com/boxyhq/saas-starter-kit",
+      "author": "BoxyHQ",
+      "level": 3
+    },
+    {
+      "title": "calcom/cal.diy: Scheduling infrastructure for absolutely everyone.",
+      "type": "Repo",
+      "url": "https://github.com/calcom/cal.com",
+      "author": "Cal.diy",
+      "level": 3
+    },
+    {
+      "title": "documenso/documenso: The Open Source DocuSign Alternative.",
+      "type": "Repo",
+      "url": "https://github.com/documenso/documenso",
+      "author": "Documenso",
+      "level": 3
+    },
+    {
+      "title": "formbricks/formbricks: The Open Source Qualtrics Alternative",
+      "type": "Repo",
+      "url": "https://github.com/formbricks/formbricks",
+      "author": "Formbricks",
+      "level": 3
+    },
+    {
+      "title": "Lecture 1: What is Entrepreneurship",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 2: What is Innovation",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-2/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 3: Varieties of Innovation",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-3/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 4: Three Ways to Start a Company",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-4/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 6: How to Do Market Segmentation",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-6/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 7: What is a Beachhead Market",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-7/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 9: Market Segmentation with SensAble Technologies: Part I",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-9/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Next.js App Router | AI SDK",
+      "type": "Course",
+      "url": "https://ai-sdk.dev/docs/getting-started/nextjs-app-router",
+      "author": "Vercel",
+      "level": 2
+    },
+    {
+      "title": "nextjs/saas-starter: Get started quickly with Next.js, Postgres, Stripe, and shadcn/ui.",
+      "type": "Repo",
+      "url": "https://github.com/nextjs/saas-starter",
+      "author": "Vercel",
+      "level": 3
+    },
+    {
+      "title": "Start with Next.js - Docs - Appwrite",
+      "type": "Course",
+      "url": "https://appwrite.io/docs/quick-starts/nextjs",
+      "author": "Appwrite",
+      "level": 2
+    },
+    {
+      "title": "vercel/chatbot: A full-featured, hackable Next.js AI chatbot built by Vercel",
+      "type": "Repo",
+      "url": "https://github.com/vercel/ai-chatbot",
+      "author": "Vercel",
+      "level": 3
+    },
+    {
+      "title": "wasp-lang/open-saas",
+      "type": "Repo",
+      "url": "https://github.com/wasp-lang/open-saas",
+      "author": "Wasp",
+      "level": 3
+    },
+    {
+      "title": "Lecture 5: Six Myths of Entrepreneurship",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-5/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "supabase-community/nextjs-subscription-payments",
+      "type": "Repo",
+      "url": "https://github.com/supabase-community/nextjs-subscription-payments",
+      "author": "Supabase",
+      "level": 3
+    },
+    {
+      "title": "Sentry's Path to Product-Market Fit - A High School Dropout Turned an Open-Source Project into a $3B Company",
+      "type": "Article",
+      "url": "https://review.firstround.com/sentrys-path-to-product-market-fit/",
+      "author": "David Cramer",
+      "level": 2
+    },
+    {
+      "title": "How to Know if Your Idea’s the Right One - A Founder’s Guide for Successful Early-Stage Customer Discovery",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-know-if-your-ideas-the-right-one-a-founders-guide-for-successful-early-stage-customer-discovery/",
+      "author": "Jeanette Mellinger",
+      "level": 2
+    },
+    {
+      "title": "Founder-Led Growth Playbook",
+      "type": "Article",
+      "url": "https://review.firstround.com/founder-led-growth-playbook/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Don’t Ship Your Pitch Deck to Your Website. Here’s How to Translate Your Story for Customers",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-adapt-your-pitch-deck-into-your-website/",
+      "author": "Emily Kramer",
+      "level": 2
+    },
+    {
+      "title": "How to Validate a Business Idea & Its Potential in 5 Steps",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-test-a-business-idea-essential-tools-for-validating-before-you-launch/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "12 Frameworks for Finding Startup Ideas - Advice for Future Founders",
+      "type": "Article",
+      "url": "https://review.firstround.com/12-frameworks-for-finding-startup-ideas-advice-for-future-founders/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Three Frameworks You Need to Kick-start Sales",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-three-frameworks-you-need-to-kick-start-sales/",
+      "author": "Whitney Sales",
+      "level": 2
+    },
+    {
+      "title": "Serval's Path to Product-Market Fit - Win Enterprise Buyers by Treating Them Like Consumers",
+      "type": "Article",
+      "url": "https://review.firstround.com/servals-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "This GTM-Leader-Turned-Investor Crowdsources Early Lessons From Stripe, Figma & More",
+      "type": "Article",
+      "url": "https://review.firstround.com/this-gtm-leader-turned-investor-crowdsources-early-lessons-from-stripe-figma-and-more/",
+      "author": "Meka Asonye",
+      "level": 2
+    },
+    {
+      "title": "Your first 10 customers",
+      "type": "Docs",
+      "url": "https://stripe.com/guides/atlas/starting-sales",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "How to Get Startup Ideas",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/startupideas.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "Pricing low-touch SaaS",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/saas-pricing",
+      "author": "Patrick McKenzie",
+      "level": 2
+    },
+    {
+      "title": "Startup = Growth",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/growth.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "Do Things that Don't Scale",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/ds.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "What is a go-to-market strategy? A quick GTM guide | Stripe",
+      "type": "Docs",
+      "url": "https://stripe.com/resources/more/what-is-a-go-to-market-strategy-a-quick-gtm-guide-for-startups",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Strategy for Startups: Creating a Winning Startup Strategy | Stripe",
+      "type": "Docs",
+      "url": "https://stripe.com/resources/more/strategy-for-startups-a-guide-to-creating-a-winning-business-plan",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "The Playbook for Hiring the Right Marketer at the Right Time for Your Startup",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-playbook-for-hiring-the-right-marketer-at-the-right-time-for-your-startup/",
+      "author": "Maya Spivak",
+      "level": 2
+    },
+    {
+      "title": "Building a Deep Tech Company? Most Startup Advice Doesn’t Apply - Read This Instead",
+      "type": "Article",
+      "url": "https://review.firstround.com/building-a-deep-tech-company-most-startup-advice-doesnt-apply-read-this-instead/",
+      "author": "Celine Halioua",
+      "level": 2
+    },
+    {
+      "title": "The Simple Rules That Could Transform How You Launch Your Product",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-simple-rules-that-could-transform-how-you-launch-your-product/",
+      "author": "Brenden Mulligan",
+      "level": 2
+    },
+    {
+      "title": "Pricing Lessons from Working with 30+ Seed and Series A B2B Startups",
+      "type": "Article",
+      "url": "https://review.firstround.com/pricing-lessons-from-working-with-30-seed-and-series-a-b2b-startups/",
+      "author": "Gaffney",
+      "level": 2
+    },
+    {
+      "title": "The Price is Right: Essential Tips for Nailing Your Pricing Strategy",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-price-is-right-essential-tips-for-nailing-your-pricing-strategy/",
+      "author": "Patrick Campbell",
+      "level": 2
+    },
+    {
+      "title": "Don't Leave Money on the Table with This Crash Course in Pricing",
+      "type": "Article",
+      "url": "https://review.firstround.com/dont-leave-money-on-the-table-with-this-crash-course-in-pricing/",
+      "author": "Alex Rampell",
+      "level": 2
+    },
+    {
+      "title": "The Secret to a Great Planning Process - Lessons from Airbnb and Eventbrite",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-secret-to-a-great-planning-process-lessons-from-airbnb-and-eventbrite/",
+      "author": "Lenny Rachitsky and Nels Gilbreth",
+      "level": 2
+    },
+    {
+      "title": "Designing Your Sales Stack so that Customers Come to You",
+      "type": "Article",
+      "url": "https://review.firstround.com/designing-your-sales-stack-so-that-customers-come-to-you/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Here’s What You Can Really Expect When Pitching Your Seed-Stage Startup at a VC Partner Meeting",
+      "type": "Article",
+      "url": "https://review.firstround.com/heres-what-you-can-really-expect-when-pitching-your-seed-stage-startup-at-a-vc-partner-meeting/",
+      "author": "Liz Wessel",
+      "level": 2
+    },
+    {
+      "title": "Lecture 11: From Passion to Idea or Technology",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-11/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Lecture 12: What Makes a Business",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/15-390-new-enterprises-spring-2013/resources/lecture-12/",
+      "author": "MIT OpenCourseWare",
+      "level": 1
+    },
+    {
+      "title": "Vercel’s Path to Product-Market Fit — From Open-Source Project to Billion-Dollar Business",
+      "type": "Article",
+      "url": "https://review.firstround.com/vercels-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "OAuth 2.1 Flows | Supabase Docs",
+      "type": "Docs",
+      "url": "https://supabase.com/docs/guides/auth/oauth-server/oauth-flows",
+      "author": "Supabase",
+      "level": 3
+    },
+    {
+      "title": "Replit’s Path to Product-Market Fit — The $1 Billion Side Project",
+      "type": "Article",
+      "url": "https://review.firstround.com/replits-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "GitHub - aws-samples/aws-saas-factory-ref-solution-serverless-saas · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aws-samples/aws-saas-factory-ref-solution-serverless-saas",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "How Zapier Pulled Off Its One-and-Done Approach to Fundraising",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-zapier-pulled-off-its-one-and-done-approach-to-fundraising/",
+      "author": "Wade Foster",
+      "level": 2
+    },
+    {
+      "title": "Build Your User Base with These Human Behavior Hacks",
+      "type": "Article",
+      "url": "https://review.firstround.com/build-your-user-base-with-these-human-behavior-hacks/",
+      "author": "Cindy Alvarez",
+      "level": 2
+    },
+    {
+      "title": "A 3X Founder's Guide to Intellectual Honesty",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-uncomfortable-truth-a-3x-founders-guide-to-intellectual-honesty/",
+      "author": "Bob Moore",
+      "level": 2
+    },
+    {
+      "title": "The Story Behind Owner’s Pivots to a Billion-Dollar Business",
+      "type": "Article",
+      "url": "https://review.firstround.com/owners-path-to-product-market-fit/",
+      "author": "Adam Guild",
+      "level": 2
+    },
+    {
+      "title": "The First-Time Founder’s Guide to Learning Everything the Hard Way",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-first-time-founders-guide-to-learning-everything-the-hard-way/",
+      "author": "Steve El-Hage",
+      "level": 2
+    },
+    {
+      "title": "Drive Growth by Picking the Right Lane — A Customer Acquisition Playbook for Consumer Startups",
+      "type": "Article",
+      "url": "https://review.firstround.com/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups/",
+      "author": "Dan Hockenmaier and Lenny Rachitsky",
+      "level": 2
+    },
+    {
+      "title": "Webflow’s Path to Product-Market Fit — Lessons on Creating a Market with Rigorous Customer Empathy",
+      "type": "Article",
+      "url": "https://review.firstround.com/webflows-path-to-product-market-fit-lessons-on-creating-a-market-with-rigorous-customer-empathy/",
+      "author": "Bryant Chou",
+      "level": 2
+    },
+    {
+      "title": "Airtable's Path to Product-Market Fit — Building Horizontal Products",
+      "type": "Article",
+      "url": "https://review.firstround.com/airtables-path-to-product-market-fit-lessons-for-building-horizontal-products/",
+      "author": "Airtable",
+      "level": 2
+    },
+    {
+      "title": "X1's Path to Product-Market Fit — How the Consumer Credit Card Company Pulled off a Pandemic Pivot",
+      "type": "Article",
+      "url": "https://review.firstround.com/x1s-path-to-product-market-fit-how-the-consumer-credit-card-company-pulled-off-a-pandemic-pivot/",
+      "author": "X1",
+      "level": 2
+    },
+    {
+      "title": "WorkOS’ Path to Product-Market Fit — Why Your ‘Bad’ Idea Might Actually Be the Best One",
+      "type": "Article",
+      "url": "https://review.firstround.com/workos-path-to-product-market-fit/",
+      "author": "WorkOS",
+      "level": 2
+    },
+    {
+      "title": "Mastering the Art of the Outcome: How Guru Turned Customer Success Into a Company Cornerstone",
+      "type": "Article",
+      "url": "https://review.firstround.com/mastering-the-art-of-the-outcome-how-guru-turned-customer-success-into-a-company-cornerstone/",
+      "author": "Guru",
+      "level": 2
+    },
+    {
+      "title": "AppNexus' First Pitch — Before It Steered Around the Cloud to Win Big in AdTech",
+      "type": "Article",
+      "url": "https://review.firstround.com/appnexus-first-pitch-before-it-steered-around-the-cloud-to-win-big-in-adtech/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Kubecost’s Path to Product-Market Fit — How the Co-Founders Validated Their Idea with 100 Customer Conversations",
+      "type": "Article",
+      "url": "https://review.firstround.com/kubecosts-path-to-product-market-fit-how-the-co-founders-validated-their-idea-with-100-customer-conversations/",
+      "author": "Kubecost",
+      "level": 2
+    },
+    {
+      "title": "This 23-Year-Old Built and Sold His Startup While in School - Here’s How He Did It",
+      "type": "Article",
+      "url": "https://review.firstround.com/this-23-year-old-built-and-sold-his-startup-while-in-school-heres-what-made-the-difference/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "This Founder Built Startups in 2008, 2016 and 2018. Here’s What He’s Learned About Resiliency",
+      "type": "Article",
+      "url": "https://review.firstround.com/this-founder-built-startups-in-2008-2016-and-2018-heres-what-hes-learned-about-resiliency/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How to Win as a First-Time Founder, a Drew Houston Manifesto",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-win-as-a-first-time-founder-a-drew-houston-manifesto/",
+      "author": "Drew Houston",
+      "level": 2
+    },
+    {
+      "title": "8 Product Hurdles Every Founder Must Clear — This PM-Turned-Founder Shares His Playbooks",
+      "type": "Article",
+      "url": "https://review.firstround.com/8-product-hurdles-every-founder-must-clear-this-pm-turned-founder-shares-his-playbooks/",
+      "author": "Ryan Glasgow",
+      "level": 2
+    },
+    {
+      "title": "How to Build and Scale Onboarding",
+      "type": "Article",
+      "url": "https://review.firstround.com/superhuman-onboarding-playbook/",
+      "author": "Gaurav Vohra",
+      "level": 2
+    },
+    {
+      "title": "How to Scale Your Product from Figma's CPO",
+      "type": "Article",
+      "url": "https://review.firstround.com/lessons-in-product-scaling-and-storytelling-from-figmas-cpo/",
+      "author": "Yuhki Yamashita",
+      "level": 2
+    },
+    {
+      "title": "Test your Billing integration | Stripe Documentation",
+      "type": "Docs",
+      "url": "https://docs.stripe.com/billing/testing",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Using webhooks with subscriptions | Stripe Documentation",
+      "type": "Docs",
+      "url": "https://docs.stripe.com/billing/subscriptions/webhooks",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Subscription schedules | Stripe Documentation",
+      "type": "Docs",
+      "url": "https://docs.stripe.com/billing/subscriptions/subscription-schedules",
+      "author": "Stripe",
+      "level": 3
+    },
+    {
+      "title": "Auth Hooks | Supabase Docs",
+      "type": "Docs",
+      "url": "https://supabase.com/docs/guides/auth/auth-hooks",
+      "author": "Supabase",
+      "level": 3
+    },
+    {
+      "title": "To Learn a New Market, Start by Building Your Product — Tactics From a Twitter PM Turned Healthcare Founder",
+      "type": "Article",
+      "url": "https://review.firstround.com/to-learn-a-new-market-start-by-building-your-product/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Founder’s Guide to Building a V1 of Customer Success",
+      "type": "Article",
+      "url": "https://review.firstround.com/founders-guide-building-customer-success/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Guideline's Path to Product-Market Fit — The Early Decisions That Powered Its Acquisition by Gusto",
+      "type": "Article",
+      "url": "https://review.firstround.com/guidelines-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Applied Intuition’s Path to Product-Market Fit — The $15B Founder’s Formula for a Winning Company",
+      "type": "Article",
+      "url": "https://review.firstround.com/applied-intuitions-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Canva’s Path to Product-Market Fit — How a Two-Hour Founder Date Led To a $42B Design Platform",
+      "type": "Article",
+      "url": "https://review.firstround.com/canvas-path-to-product-market-fit-2/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "When Should You Stop Clinging to Product and Hire Your First PM? Advice From a Founder and CPO",
+      "type": "Article",
+      "url": "https://review.firstround.com/when-to-hire-your-first-pm/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Mercury’s Path to Product-Market Fit — Do the Hard Part First",
+      "type": "Article",
+      "url": "https://review.firstround.com/mercurys-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "21 Ways To Shore Up Your Customer Success Org",
+      "type": "Article",
+      "url": "https://review.firstround.com/21-ways-to-shore-up-your-customer-success-org/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Most Common Go-to-Market Questions This Expert Gets from Early Founders",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-most-common-go-to-market-questions-from-founders/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Startup’s Guide to Customer Advocacy: How to Get Closer to Your Champions",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-startups-guide-to-customer-advocacy-how-to-get-closer-to-your-champions/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Between Sales and Product: Building Out Self-Serve and Customer Experience at Notion & Dropbox",
+      "type": "Article",
+      "url": "https://review.firstround.com/between-sales-and-product--building-out-self-serve-and-customer-experience-at-notion-and-dropbox/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Linear’s Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/linears-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Clay’s Path to Product-Market Fit — A 7-Year 'Overnight Success'",
+      "type": "Article",
+      "url": "https://review.firstround.com/clays-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Finding Language/Market Fit: How to Make Customers Feel Like You’ve Read Their Minds",
+      "type": "Article",
+      "url": "https://review.firstround.com/finding-language-market-fit-how-to-make-customers-feel-like-youve-read-their-minds/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Organisations and hypergrowth",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/organizations-and-hypergrowth",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Starting your fundraising pitch deck",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/pitchdeck",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Pitching your early-stage startup",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/pitching",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Building your startup's finance team",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/building-your-finance-team",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Optimising customer sign-up and sign-in",
+      "type": "Article",
+      "url": "https://stripe.com/guides/atlas/optimize-your-customer-sign-up-and-sign-in-experience",
+      "author": "Stripe",
+      "level": 2
+    },
+    {
+      "title": "Investor Herd Dynamics",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/herd.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Convince Investors",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/convince.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "High Resolution Fundraising",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/hiresfund.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Be an Angel Investor",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/angelinvesting.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "A Fundraising Survival Guide",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/fundraising.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "The Hacker's Guide to Investors",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/guidetoinvestors.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Present to Investors",
+      "type": "Article",
+      "url": "https://www.paulgraham.com/investors.html",
+      "author": "Paul Graham",
+      "level": 2
+    },
+    {
+      "title": "How to Build for a Market That Doesn’t Exist Yet — Braze’s Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/brazes-path-to-pmf/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Growth at All Costs is Perilous — This is How to Scale Sales Sustainably",
+      "type": "Article",
+      "url": "https://review.firstround.com/growth-at-all-costs-is-perilous-this-is-how-to-scale-sales-sustainably/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Start Up on the Right Foot — Build a Customer Advisory Board",
+      "type": "Article",
+      "url": "https://review.firstround.com/start-up-on-the-right-foot-build-a-customer-advisory-board/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Here are the Scripts for Sales Success — Emails, Calls and Demos That Close Deals",
+      "type": "Article",
+      "url": "https://review.firstround.com/here-are-the-scripts-for-sales-success-emails-calls-and-demos-that-close-deals/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Anatomy of the Perfect Sales Hiring Process",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-anatomy-of-the-perfect-sales-hiring-process/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "To Build An Amazing Sales Team, Start Here First",
+      "type": "Article",
+      "url": "https://review.firstround.com/to-build-an-amazing-sales-team-start-here-first/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Looking to Scale Your Sales? Seven Bullets to Dodge",
+      "type": "Article",
+      "url": "https://review.firstround.com/looking-to-scale-your-sales-seven-bullets-to-dodge/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Inside Story of How This Startup Turned a 216-Word Pitch Email into a $2.6 Billion Acquisition",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-inside-story-of-how-this-startup-turned-a-216-word-pitch-email-into-a-2-6-billion-acquisition/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Gong's Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/gongs-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Step-by-Step Fundraising Tactics from the NYC Legend Who Raised $750M",
+      "type": "Article",
+      "url": "https://review.firstround.com/step-by-step-fundraising-tactics-from-the-nyc-legend-who-raised-750m/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "The Fundraising Wisdom That Helped Our Founders Raise $18B in Follow-On Capital",
+      "type": "Article",
+      "url": "https://review.firstround.com/the-fundraising-wisdom-that-helped-our-founders-raise-18b-in-follow-on-capital/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "You Aren't Getting the Most Out of Your Investors — This is How to Start",
+      "type": "Article",
+      "url": "https://review.firstround.com/you-arent-getting-the-most-out-of-your-investors-this-is-how-to-start/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How to Launch Your Startup Out of Stealth, from Figma's First Marketer",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-launch-your-startup-out-of-stealth/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "9 Essential Skills for Marketing You Need on Your Resume",
+      "type": "Article",
+      "url": "https://review.firstround.com/9-marketing-skills-startups-want-on-their-teams/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Why Startup Marketers Should Be Diagnosticians",
+      "type": "Article",
+      "url": "https://review.firstround.com/why-startup-marketers-should-be-diagnosticians-advice-from-stripe-and-openais-first-marketing-hire/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How Notion Does Marketing: A Deep-Dive Into its Community, Influencers & Growth Playbooks",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-notion-does-marketing-a-deep-dive-into-its-community-influencers-growth-playbooks/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Iconic Brand Without Breaking the Bank — This Founder's Formula for Early Marketing",
+      "type": "Article",
+      "url": "https://review.firstround.com/how-to-build-an-iconic-brand-without-breaking-the-bank/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "A Founder’s Framework for Understanding Performance vs. Brand Marketing for Your Startup",
+      "type": "Article",
+      "url": "https://review.firstround.com/a-founders-framework-for-understanding-performance-vs-brand-marketing/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "How Did Slack Grow So Fast? Inside the Epic Launch Strategy",
+      "type": "Article",
+      "url": "https://review.firstround.com/from-0-to-1b-slacks-founder-shares-their-epic-launch-strategy/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Drew Houston’s Morph from Hacker to Hyper-Growth CEO",
+      "type": "Article",
+      "url": "https://review.firstround.com/drew-houstons-morph-from-hacker-to-hyper-growth-ceo/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "dbt Labs' Path to Product-Market Fit",
+      "type": "Article",
+      "url": "https://review.firstround.com/dbt-labs-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "GOAT’s Path to Product-Market Fit — How a Fake Sneaker Sparked a $4B Idea",
+      "type": "Article",
+      "url": "https://review.firstround.com/goats-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Pilot’s Path to Product-Market Fit — Three-Peat Founders on Picking the Right Team and the Right Market",
+      "type": "Article",
+      "url": "https://review.firstround.com/pilots-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Shippo’s Path to Product-Market Fit — The Upside of Being Industry Outsiders",
+      "type": "Article",
+      "url": "https://review.firstround.com/shippos-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Live Tinted’s Path to Product Market Fit: How to Build a Loyal and Passionate Community Before You Even Have a Brand",
+      "type": "Article",
+      "url": "https://review.firstround.com/live-tinteds-path-to-product-market-fit-how-to-build-a-loyal-and-passionate-community-before-you-even-have-a-brand/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Productboard’s Path to Product-Market Fit — Building a Unicorn Company with Lean Startup Principles",
+      "type": "Article",
+      "url": "https://review.firstround.com/productboards-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Material Security’s Path to Product-Market Fit — Find Your Winning Idea by Selling Products That Don’t Exist Yet",
+      "type": "Article",
+      "url": "https://review.firstround.com/material-securitys-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Zūm’s Path to Product-Market Fit — How The Student Transportation Company Found Product-Market Fit Twice",
+      "type": "Article",
+      "url": "https://review.firstround.com/zums-path-to-product-market-fit/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Alma’s Path to Product-Market Fit — How to Pivot and Succeed as a Solo Non-Technical Founder",
+      "type": "Article",
+      "url": "https://review.firstround.com/almas-path-to-product-market-fit---8212--how-to-pivot-and-succeed-as-a-solo-non-technical-founder/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Binti’s Path to Product-Market Fit — Lessons in Immersive User Research",
+      "type": "Article",
+      "url": "https://review.firstround.com/bintis-path-to-product-market-fit---8212--lessons-in-immersive-user-research/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Maven's Path to Product-Market Fit — Lessons for Leveraging Community in the Early Days",
+      "type": "Article",
+      "url": "https://review.firstround.com/mavens-path-to-product-market-fit-lessons-for-leveraging-community-in-the-early-days/",
+      "author": "First Round Review",
+      "level": 2
+    },
+    {
+      "title": "Why old-school sales work still wins in the AI era",
+      "type": "Article",
+      "url": "https://review.firstround.com/why-old-school-sales-work-still-wins-in-the-ai-era-graham-moreno-head-of-gtm-parallel/",
+      "author": "First Round Review",
+      "level": 2
     }
   ]
 }

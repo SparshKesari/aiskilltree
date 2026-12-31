@@ -1866,6 +1866,1049 @@
       "type": "Article",
       "url": "https://dev.to/u11d/react-server-and-client-components-in-nextjs-understanding-the-difference-4bml",
       "author": "Paweł Sobolewski"
+    },
+    {
+      "title": "Build a React Budget Tracker App - Learn React & Context API with this Fun Project",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/react-budget-tracker-app",
+      "author": "Chris Blakely",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part1 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part1/a_more_complex_state_debugging_react_apps/",
+      "author": "University of Helsinki",
+      "level": 1
+    },
+    {
+      "title": "Fullstack part2 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part2/adding_styles_to_react_app/",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part3 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part3/saving_data_to_mongo_db/",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part4 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part4/structure_of_backend_application_introduction_to_testing/",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "How to build a drawing app with p5js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-drawing-app-with-p5js-9b8d16e9364a",
+      "author": "Florin Pop",
+      "level": 2
+    },
+    {
+      "title": "Mail - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/3/mail/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Network - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/4/network/",
+      "author": "Harvard CS50",
+      "level": 3
+    },
+    {
+      "title": "Thinking in React - React",
+      "type": "Course",
+      "url": "https://react.dev/learn/thinking-in-react",
+      "author": "React",
+      "level": 2
+    },
+    {
+      "title": "Tutorial - Flask Documentation (3.1.x)",
+      "type": "Course",
+      "url": "https://flask.palletsprojects.com/en/stable/tutorial/",
+      "author": "Pallets",
+      "level": 2
+    },
+    {
+      "title": "Web Development Project - How to Make a Landing Page with HTML, CSS, and JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-make-a-landing-page-with-html-css-and-javascript/",
+      "author": "Kolade Chris",
+      "level": 2
+    },
+    {
+      "title": "Writing Web Applications - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/articles/wiki/",
+      "author": "Go project",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Fundamental layout comprehension - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Fundamental_Layout_Comprehension",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Structuring a feedback form - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Forms_challenge",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Get Started with Apollo Server - Apollo GraphQL Docs",
+      "type": "Course",
+      "url": "https://www.apollographql.com/docs/apollo-server/getting-started",
+      "author": "Apollo GraphQL",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Accessing Data with JPA",
+      "type": "Course",
+      "url": "https://spring.io/guides/gs/accessing-data-jpa/",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Building a RESTful Web Service",
+      "type": "Course",
+      "url": "https://spring.io/guides/gs/rest-service/",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "Getting Started | Handling Form Submission",
+      "type": "Course",
+      "url": "https://spring.io/guides/gs/handling-form-submission/",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "How to Build a Quiz App Using React -with Tips and Starter Code",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-quiz-app-using-react",
+      "author": "Chris Blakely",
+      "level": 2
+    },
+    {
+      "title": "How to Build a TODO App from Scratch with React.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-todo-app-from-scratch-with-reactjs/",
+      "author": "Spruce Emmanuel",
+      "level": 2
+    },
+    {
+      "title": "Project: Admin Dashboard | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-admin-dashboard",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Library | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/library",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Restaurant Page | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/javascript-restaurant-page",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Sign-up Form | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/node-path-intermediate-html-and-css-sign-up-form",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Project: Todo List | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/javascript-todo-list",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Quickstart - Django REST framework",
+      "type": "Course",
+      "url": "https://www.django-rest-framework.org/tutorial/quickstart/",
+      "author": "Django REST framework",
+      "level": 2
+    },
+    {
+      "title": "Search - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/0/search/",
+      "author": "Harvard CS50",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Build a Next.js user management app | Supabase Docs",
+      "type": "Course",
+      "url": "https://supabase.com/docs/guides/getting-started/tutorials/with-nextjs",
+      "author": "Supabase",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a controller-based web API with ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-9.0",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a Minimal API with ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Developing a RESTful API with Go and Gin - The Go Programming Language",
+      "type": "Course",
+      "url": "https://go.dev/doc/tutorial/web-service-gin",
+      "author": "Go project",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Using Lambda with API Gateway - AWS Lambda",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/lambda/latest/dg/services-apigateway-tutorial.html",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "How to build a calculator with React Hooks and the React Context API",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/building-a-calculator-with-react-hooks-and-react-context-api-debcabbc5f54/",
+      "author": "Theran Brigowatz",
+      "level": 2
+    },
+    {
+      "title": "Fullstack part3 |",
+      "type": "Course",
+      "url": "https://fullstackopen.com/en/part3/node_js_and_express",
+      "author": "University of Helsinki",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Creepy-crawly splash page - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Splash_page",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Using Rails for API-only Applications - Ruby on Rails Guides",
+      "type": "Docs",
+      "url": "https://guides.rubyonrails.org/api_app.html",
+      "author": "Ruby on Rails",
+      "level": 2
+    },
+    {
+      "title": "Developing Your First Spring Boot Application :: Spring Boot",
+      "type": "Course",
+      "url": "https://docs.spring.io/spring-boot/tutorial/first-application/index.html",
+      "author": "Spring",
+      "level": 2
+    },
+    {
+      "title": "Controllers | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/controllers",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "Eloquent: Getting Started | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/docs/12.x/eloquent",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Image Carousel with React and Framer Motion",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-an-image-carousel-with-react-and-framer-motion",
+      "author": "Clinton Joy",
+      "level": 2
+    },
+    {
+      "title": "Testing | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/fundamentals/testing",
+      "author": "NestJS",
+      "level": 3
+    },
+    {
+      "title": "Validation | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/docs/12.x/validation",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "How to Create a Reusable Modal Component in React",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-react-reusable-modal-component/",
+      "author": "Grant Riordan",
+      "level": 2
+    },
+    {
+      "title": "GraphQL + TypeScript | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/graphql/quick-start",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to Validate Forms in React - A Step-By-Step Tutorial for Beginners",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-validate-forms-in-react",
+      "author": "Yazdun Fadali",
+      "level": 2
+    },
+    {
+      "title": "Gateways | NestJS - A progressive Node.js framework",
+      "type": "Docs",
+      "url": "https://docs.nestjs.com/websockets/gateways",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to Build a Snake Game using Phaser.js",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-a-snake-game-using-phaserjs/",
+      "author": "Manish Shivanandhan",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Accessible Custom Dropdown Select Element",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-build-an-accessible-custom-dropdown-select-element/",
+      "author": "Elizabeth Lola",
+      "level": 2
+    },
+    {
+      "title": "tokio-rs/mini-redis: Incomplete Redis client and server implementation using Tokio - for learning purposes only",
+      "type": "Repo",
+      "url": "https://github.com/tokio-rs/mini-redis",
+      "author": "Tokio",
+      "level": 3
+    },
+    {
+      "title": "Tutorial: Create a REST API with an HTTP non-proxy integration - Amazon API Gateway",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-create-api-step-by-step.html",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "Create an HTTP endpoint using Azure Functions in the portal | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-create-http-endpoint",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Hello Cloud Run with Python (FastAPI) | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-hello-fastapi",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "ORM Quick Start - SQLAlchemy 2.1 Documentation",
+      "type": "Course",
+      "url": "https://docs.sqlalchemy.org/en/21/orm/quickstart.html",
+      "author": "SQLAlchemy",
+      "level": 3
+    },
+    {
+      "title": "Secure an API by requiring API keys | Apigee | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/apigee/docs/api-platform/tutorials/secure-calls-your-api-through-api-key-validation",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Challenge: Sizing and decorating a content panel - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Size_decorate_content_panel",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Quickstart: build and create a Python job in Cloud Run | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/run/docs/quickstarts/jobs/build-create-python",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Project: CV Application | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/react-new-cv-application",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create a Node.js and Express app - Visual Studio (Windows) | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/visualstudio/javascript/tutorial-nodejs",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Quickstart: Deploy a Python (Flask) web app to Google Cloud with Cloud Run | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/run/docs/quickstarts/build-and-deploy/deploy-python-service",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Creating an API proxy from an OpenAPI Specification | Apigee | Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/apigee/docs/api-platform/tutorials/create-api-proxy-openapi-spec",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Challenge: Fixing blog page styles - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Fixing_blog_styles",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Typesetting a community school homepage - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Typesetting_a_homepage",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Project: Tic Tac Toe | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/javascript-tic-tac-toe",
+      "author": "The Odin Project",
+      "level": 2
+    },
+    {
+      "title": "Challenge: Structuring a planet data table - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Planet_data_table",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "How to build a project-management API in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/project-management-api",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to Create Tables Using the React-Data-Table-Component Library in React & TypeScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-tables-using-the-react-datatable-component-library",
+      "author": "Losalini Rokocakau",
+      "level": 2
+    },
+    {
+      "title": "How to Build an Admin Dashboard Sidebar with shadcn/ui and Base UI",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-an-admin-dashboard-sidebar-with-shadcn-ui-and-base-ui",
+      "author": "Vaibhav Gupta",
+      "level": 2
+    },
+    {
+      "title": "How to Build a High-Performance Tab Component in React",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/build-a-high-performance-tab-component/",
+      "author": "David Jaja",
+      "level": 2
+    },
+    {
+      "title": "Creating links",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Testing your application - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/getting-started-testing/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "How to create custom model fields | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-model-fields/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Controllers | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/controllers",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "Bigger Applications - Multiple Files - FastAPI",
+      "type": "Course",
+      "url": "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+      "author": "FastAPI",
+      "level": 2
+    },
+    {
+      "title": "Selectors",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/selectors",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "React.js: implement the drag and drop feature without using external libraries",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/reactjs-implement-drag-and-drop-feature-without-using-external-libraries-ad8994429f1a",
+      "author": "Rajesh Pillai",
+      "level": 2
+    },
+    {
+      "title": "How to Create A Color Picker Tool Using HTML, CSS, and JavaScript",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/create-color-picker-using-html-css-and-javascript/",
+      "author": "Fanny Nyayic",
+      "level": 1
+    },
+    {
+      "title": "HTML video and audio",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_video_and_audio",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "How to build an e-commerce backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/ecommerce-backend",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "SmallRye GraphQL - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/smallrye-graphql/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "How to create custom template tags and filters | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-template-tags/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Blade Templates | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/blade",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "Hello World extension  |  Get started  |  Chrome for Developers",
+      "type": "Course",
+      "url": "https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Styling a biography page - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Styling_a_bio_page",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "How to Create a Countdown Timer",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/how-to-create-a-countdown-timer/",
+      "author": "freeCodeCamp",
+      "level": 1
+    },
+    {
+      "title": "How to Draw with JavaScript on an HTML Canvas Element – Beginner's Guide",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/drawing-on-a-canvas-element-with-javascript/",
+      "author": "Hunor Márton Borbély",
+      "level": 1
+    },
+    {
+      "title": "1. Intro to Contexts — Phoenix v1.8.19",
+      "type": "Docs",
+      "url": "https://phoenix.hexdocs.pm/contexts.html",
+      "author": "Phoenix",
+      "level": 2
+    },
+    {
+      "title": "Basic HTML syntax",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "What's in the head? Web page metadata",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Headings and paragraphs",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Advanced text features",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Advanced_text_features",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Structuring documents",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "HTML images",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "HTML table accessibility",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Table_accessibility",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Forms and buttons in HTML",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_forms",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Debugging HTML",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Debugging_HTML",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Attribute selectors",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Attribute_selectors",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Pseudo-classes and pseudo-elements",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Pseudo_classes_and_elements",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Combinators",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Combinators",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Keyboard focus",
+      "type": "Course",
+      "url": "https://web.dev/learn/accessibility/focus",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "The box model",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Handling conflicts",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Handling_conflicts",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Backgrounds and borders",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Backgrounds_and_borders",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Overflowing content",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Overflow",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Images, media, and form elements",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Images_media_forms",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Advanced styling effects",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Advanced_styling_effects",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Cascade layers",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Cascade_layers",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "CSS text styling",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Styling lists",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_lists",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Styling links",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Styling_links",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Web fonts",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Positioning",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "CSS grid layout",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "Responsive web design",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design",
+      "author": "MDN",
+      "level": 2
+    },
+    {
+      "title": "The cascade",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/the-cascade",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "How to build a multi-tenant SaaS backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/multi-tenant-saas",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build a real-time chat backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/realtime-chat",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build a booking system in Node.js without double bookings | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/booking-system",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to send emails and run background jobs in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/background-jobs",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build a file upload service in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/file-uploads",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to accept payments with webhooks in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/payments-webhooks",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "How to build an AI chat backend in Node.js | NestJS - A progressive Node.js framework",
+      "type": "Course",
+      "url": "https://docs.nestjs.com/tutorials/ai-chat-backend",
+      "author": "NestJS",
+      "level": 2
+    },
+    {
+      "title": "Creating your first application - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/getting-started/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Your second Quarkus application - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/getting-started-dev-services/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using the REST Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/rest-client/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Writing JSON REST services - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/rest-json/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using OpenAPI and Swagger UI - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/openapi-swaggerui/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "SmallRye GraphQL Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/smallrye-graphql-client/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Getting started with WebSockets Next - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/websockets-next-tutorial/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with Quarkus Data Hibernate - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/quarkus-data-hibernate-getting-started/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Simplified Hibernate ORM with Panache - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/hibernate-orm-panache/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using transactions - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/transaction/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using the MongoDB Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/mongodb/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Simplified MongoDB with Panache - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/mongodb-panache/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using the Redis Client - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/redis/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Using OpenTelemetry Tracing - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/opentelemetry-tracing/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "SmallRye Fault Tolerance - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/smallrye-fault-tolerance/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Getting started with gRPC - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/grpc-getting-started/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Scheduling periodic tasks - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/scheduler/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "Sending emails using SMTP - Quarkus",
+      "type": "Docs",
+      "url": "https://quarkus.io/guides/mailer/",
+      "author": "Quarkus",
+      "level": 2
+    },
+    {
+      "title": "How to create database migrations | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/writing-migrations/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to write custom lookups | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-lookups/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to create CSV output | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/outputting-csv/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to manage static files (e.g. images, JavaScript, CSS) | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/static-files/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to configure and use logging | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/logging/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to manage error reporting | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/error-reporting/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to use Django’s CSRF protection | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/csrf/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "How to create custom django-admin commands | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/howto/custom-management-commands/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Service Container | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/container",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "Middleware | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/php/docs/12.x/middleware",
+      "author": "Laravel",
+      "level": 2
     }
   ]
 }

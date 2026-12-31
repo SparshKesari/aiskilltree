@@ -4,7 +4,7 @@
 
 Choose a skill, then select your level.
 
-- [Home Assistant & Smart Home AI](rb-101.md) · 918 resources
-- [MQTT, Zigbee, Matter & Edge Vision](rb-201.md) · 284 resources
-- [Robotics Perception & Simulation](rb-301.md) · 926 resources
-- [Robot Navigation & Manipulation](rb-401.md) · 863 resources
+- [Home Assistant & Smart Home AI](rb-101.md) · 948 resources
+- [MQTT, Zigbee, Matter & Edge Vision](rb-201.md) · 344 resources
+- [Robotics Perception & Simulation](rb-301.md) · 989 resources
+- [Robot Navigation & Manipulation](rb-401.md) · 923 resources

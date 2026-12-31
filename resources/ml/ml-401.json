@@ -1566,6 +1566,146 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/e6114e62fdb36d6d91ff43334e763a0e-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Hands-on: Advanced CLI in Galaxy / Advanced CLI in Galaxy / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/cli-advanced/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 2
+    },
+    {
+      "title": "Hands-on: Advanced Python / Advanced Python / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/python-advanced-np-pd/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 2
+    },
+    {
+      "title": "Hands-on: Advanced R in Galaxy / Advanced R in Galaxy / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/r-advanced/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 2
+    },
+    {
+      "title": "Hands-on: Advanced SQL / Advanced SQL / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/sql-advanced/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 2
+    },
+    {
+      "title": "Hands-on: Data Manipulation Olympics - SQL / Data Manipulation Olympics - SQL / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/data-manipulation-olympics-sql/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 1
+    },
+    {
+      "title": "Hands-on: Data manipulation with Pandas / Data manipulation with Pandas / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/gnmx-lecture6/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 2
+    },
+    {
+      "title": "Hands-on: dplyr & tidyverse for data processing / dplyr & tidyverse for data processing / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/r-dplyr/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 3
+    },
+    {
+      "title": "Hands-on: Python - Files & CSV / Python - Files & CSV / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/python-files/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 1
+    },
+    {
+      "title": "Getting Started with Snakemake",
+      "type": "Course",
+      "url": "https://carpentries-incubator.github.io/workflows-snakemake/",
+      "author": "The Carpentries Incubator",
+      "level": 2
+    },
+    {
+      "title": "Programming with Python: Summary and Setup",
+      "type": "Course",
+      "url": "https://swcarpentry.github.io/python-novice-inflammation/",
+      "author": "Software Carpentry",
+      "level": 1
+    },
+    {
+      "title": "Visualizing Data with Bokeh and Pandas | Programming Historian",
+      "type": "Course",
+      "url": "https://programminghistorian.org/en/lessons/visualizing-with-bokeh",
+      "author": "Programming Historian",
+      "level": 2
+    },
+    {
+      "title": "Cleaning Data with OpenRefine | Programming Historian",
+      "type": "Course",
+      "url": "https://programminghistorian.org/en/lessons/cleaning-data-with-openrefine",
+      "author": "Programming Historian",
+      "level": 2
+    },
+    {
+      "title": "Fetching and Parsing Data from the Web with OpenRefine | Programming Historian",
+      "type": "Course",
+      "url": "https://programminghistorian.org/en/lessons/fetch-and-parse-data-with-openrefine",
+      "author": "Programming Historian",
+      "level": 2
+    },
+    {
+      "title": "Web Mapping with Python and Leaflet | Programming Historian",
+      "type": "Course",
+      "url": "https://programminghistorian.org/en/lessons/mapping-with-python-leaflet",
+      "author": "Programming Historian",
+      "level": 2
+    },
+    {
+      "title": "Exploring and Analyzing Network Data with Python | Programming Historian",
+      "type": "Course",
+      "url": "https://programminghistorian.org/en/lessons/exploring-and-analyzing-network-data-with-python",
+      "author": "Programming Historian",
+      "level": 2
+    },
+    {
+      "title": "Introduction to Raster Data Processing in Open Source Python | Earth Data Science - Earth Lab",
+      "type": "Course",
+      "url": "https://earthdatascience.org/courses/use-data-open-source-python/intro-raster-data-python/raster-data-processing/",
+      "author": "Earth Lab CU Boulder",
+      "level": 2
+    },
+    {
+      "title": "Time Series Data in Python | Earth Data Science - Earth Lab",
+      "type": "Course",
+      "url": "https://earthdatascience.org/courses/use-data-open-source-python/use-time-series-data-in-python/",
+      "author": "Earth Lab CU Boulder",
+      "level": 2
+    },
+    {
+      "title": "Hands-on: R basics in Galaxy / R basics in Galaxy / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/r-basics/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 1
+    },
+    {
+      "title": "Hands-on: Introduction to Python / Introduction to Python / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/python-basics/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 1
+    },
+    {
+      "title": "Hands-on: Plotting in Python / Plotting in Python / Foundations of Data Science",
+      "type": "Course",
+      "url": "https://training.galaxyproject.org/training-material/topics/data-science/tutorials/python-plotting/tutorial.html",
+      "author": "Galaxy Training Network",
+      "level": 2
     }
   ]
 }

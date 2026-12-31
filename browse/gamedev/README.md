@@ -4,8 +4,8 @@
 
 Choose a skill, then select your level.
 
-- [AI Game Art, Sprites & 3D Assets](gd-101.md) · 147 resources
-- [AI Coding for Games & Mechanics](gd-201.md) · 136 resources
-- [Godot, Web & Roblox Games](gd-301.md) · 577 resources
-- [Unity & Unreal Engine with AI](gd-401.md) · 138 resources
-- [Publishing & Marketing Games](gd-501.md) · 90 resources
+- [AI Game Art, Sprites & 3D Assets](gd-101.md) · 154 resources
+- [AI Coding for Games & Mechanics](gd-201.md) · 139 resources
+- [Godot, Web & Roblox Games](gd-301.md) · 588 resources
+- [Unity & Unreal Engine with AI](gd-401.md) · 143 resources
+- [Publishing & Marketing Games](gd-501.md) · 109 resources

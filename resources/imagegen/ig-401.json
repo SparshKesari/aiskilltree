@@ -2387,6 +2387,594 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=xJLsDyOFnNo",
       "author": "Cindrebay School of Design"
+    },
+    {
+      "title": "ComfyUI Controlnets",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zlZuyxPYGpA",
+      "author": "Parametric",
+      "level": 2
+    },
+    {
+      "title": "ComfyUI Makes Interior Design 10x Faster | Workflow Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4YdWgrHSspQ",
+      "author": "architutors",
+      "level": 2
+    },
+    {
+      "title": "DCI-VTON",
+      "type": "Repo",
+      "url": "https://github.com/bcmi/DCI-VTON-Virtual-Try-On",
+      "author": "BCMI",
+      "level": 3
+    },
+    {
+      "title": "DM-VTON",
+      "type": "Repo",
+      "url": "https://github.com/KiseKloset/DM-VTON",
+      "author": "KiseKloset",
+      "level": 3
+    },
+    {
+      "title": "DressCode",
+      "type": "Repo",
+      "url": "https://github.com/IHe-KaiI/DressCode",
+      "author": "DressCode authors",
+      "level": 3
+    },
+    {
+      "title": "GarmageNet",
+      "type": "Repo",
+      "url": "https://github.com/Style3D/garmagenet-impl",
+      "author": "Style3D",
+      "level": 3
+    },
+    {
+      "title": "How to use STABLE DIFFUSION in Architectural and Interior Visualization",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9E0POrO1nq8",
+      "author": "render.camp",
+      "level": 2
+    },
+    {
+      "title": "LaDI-VTON",
+      "type": "Repo",
+      "url": "https://github.com/miccunifi/ladi-vton",
+      "author": "University of Modena and Reggio Emilia",
+      "level": 3
+    },
+    {
+      "title": "levihsu/OOTDiffusion",
+      "type": "Repo",
+      "url": "https://github.com/levihsu/OOTDiffusion",
+      "author": "Xiao-i Research",
+      "level": 3
+    },
+    {
+      "title": "Multimodal Garment Designer",
+      "type": "Repo",
+      "url": "https://github.com/aimagelab/multimodal-garment-designer",
+      "author": "AImageLab",
+      "level": 3
+    },
+    {
+      "title": "Sketch to Render Using Stable Diffusion - bimco Revit AI and Automation Training Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=LMhjNis0rBk",
+      "author": "bimco",
+      "level": 2
+    },
+    {
+      "title": "The Ultimate Object Swapping Workflow in ComfyUI | Interior Design AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=iYqIu81j_LE",
+      "author": "architutors",
+      "level": 2
+    },
+    {
+      "title": "yisol/IDM-VTON: [ECCV2024] IDM-VTON : Improving Diffusion Models for Authentic Virtual Try-on in the Wild",
+      "type": "Repo",
+      "url": "https://github.com/yisol/IDM-VTON",
+      "author": "IDM-VTON authors",
+      "level": 3
+    },
+    {
+      "title": "Adobe Firefly Ai for ARCHITECTS & Interior designers | Adobe Firefly Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8P1S7JMig9Q",
+      "author": "Archi Lab",
+      "level": 2
+    },
+    {
+      "title": "AI for Architectural Rendering | Stable Diffusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Jx4S8jZDVqo",
+      "author": "Darshan Shelar",
+      "level": 2
+    },
+    {
+      "title": "AI Room Makeover: Reskinning 3D Scans with ControlNet, Stable Diffusion & EbSynth",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=n1PlJwwKb1k",
+      "author": "Billyfx",
+      "level": 2
+    },
+    {
+      "title": "comfy-examples/virtual-try-on at main · Comfy-Org/comfy-examples",
+      "type": "Repo",
+      "url": "https://github.com/Comfy-Org/comfy-examples/tree/main/virtual-try-on",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "ComfyUI for Architects: Generate Renders in Minutes (Not Hours)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RAMs89SS6cM",
+      "author": "architutors",
+      "level": 2
+    },
+    {
+      "title": "Easy AI Renders for Architects | Sketchup + Veras Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OO9Md9O088I",
+      "author": "Dev Creates",
+      "level": 2
+    },
+    {
+      "title": "Floor Plan to Dream Home | The Complete AI Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bZsTGNxtVFk",
+      "author": "Planner 5D",
+      "level": 2
+    },
+    {
+      "title": "pzc163/Comfyui-CatVTON",
+      "type": "Repo",
+      "url": "https://github.com/pzc163/Comfyui-CatVTON",
+      "author": "pzc163",
+      "level": 3
+    },
+    {
+      "title": "Sewformer",
+      "type": "Repo",
+      "url": "https://github.com/sail-sg/sewformer",
+      "author": "Sail SG",
+      "level": 3
+    },
+    {
+      "title": "shadow2496/VITON-HD",
+      "type": "Repo",
+      "url": "https://github.com/shadow2496/VITON-HD",
+      "author": "VITON-HD authors",
+      "level": 3
+    },
+    {
+      "title": "Stable Diffusion + ControlNET in Architecture",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FJKJPSa0HC4",
+      "author": "ArchViz",
+      "level": 2
+    },
+    {
+      "title": "The Ultimate AI Visualization Workflow for Architects: Midjourney, Nano Banana Pro, and FLUX",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=uJN59t3SvGI",
+      "author": "ThinkParametric",
+      "level": 2
+    },
+    {
+      "title": "I Built a Fashion Brand with AI. From Logo to Runway",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QV7Ad02J0Pg",
+      "author": "Joshua Cleopas",
+      "level": 3
+    },
+    {
+      "title": "I Built a Virtual Try-On Machine for Config",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PSZ-Dz4PIuU",
+      "author": "Figma Weave",
+      "level": 3
+    },
+    {
+      "title": "Collart Fashion AI Tutorial: Quick & Easy Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q6D_PRQ83Bc",
+      "author": "Collart_Fashion",
+      "level": 3
+    },
+    {
+      "title": "How to Make Your AI Fashion Ads Look Real, Not Generic | Create Fashion Ads with AI | Virtual Model",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wpo3AhFPCIM",
+      "author": "Fotor",
+      "level": 2
+    },
+    {
+      "title": "I Tried the New AI Interior Design Workflow and This Happened",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=tHjo7io4Kxs",
+      "author": "Planner 5D",
+      "level": 2
+    },
+    {
+      "title": "Ai Rendering With SketchUp Diffusion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Nen6TIa2YvY",
+      "author": "Surviving Architecture",
+      "level": 2
+    },
+    {
+      "title": "Photoshop AI for Architects !!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=q6fVq5_a_2A",
+      "author": "The Revit Kid",
+      "level": 2
+    },
+    {
+      "title": "1/8 - VizMaker Free Mini Course - Interior - AI NanoBanana PRO, Flux and more",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=F8vdHC2HzMg",
+      "author": "VizMaker - AI Renderer",
+      "level": 2
+    },
+    {
+      "title": "Interior Designing Tutorial Using Comfy Ui",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=FTp3nKssj1Y",
+      "author": "Sau Verse | 100 Possibilities",
+      "level": 2
+    },
+    {
+      "title": "How to use AI in Architecture Design | Easy-to-follow Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=TYlOMq1zlas",
+      "author": "Skills Inside Out",
+      "level": 2
+    },
+    {
+      "title": "Planner 5D Review: Best AI Tool For Rendering 3D Interior Designs? (Complete Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=i3p6jX0cxpk",
+      "author": "Artificial Quotient",
+      "level": 2
+    },
+    {
+      "title": "AI Node Editor for Architects: Automate Veras Workflows",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=oXI1JV8STmw",
+      "author": "Chaos Veras",
+      "level": 2
+    },
+    {
+      "title": "AI Fashion Campaign (Full AI Workflow Breakdown) | Weavy Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rTr_Kb_UOVc",
+      "author": "Mr. Pynk",
+      "level": 2
+    },
+    {
+      "title": "How I made a Fashion Brand with AI in Minutes (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7b6M_wZfvxg",
+      "author": "GreymatterAI",
+      "level": 2
+    },
+    {
+      "title": "Twinmotion + Krea AI | Interior Render Tutorial 07 | Path Tracer",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RZtVnldq7Xs",
+      "author": "Vaf Estudio",
+      "level": 2
+    },
+    {
+      "title": "AI Architecture Rendering with Rendair Tutorial | Revit AI Rendering",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ly2DTgx3rKc",
+      "author": "Balkan Architect",
+      "level": 2
+    },
+    {
+      "title": "ComfyUI Interior Design Tutorial | Replace Sofa & Furniture Materials",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0GUIv1E1ZYE",
+      "author": "architutors",
+      "level": 2
+    },
+    {
+      "title": "Floor Plan to Render in 2 Minutes | Rendair Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jxfuPiyJ5pg",
+      "author": "RENDAIR",
+      "level": 2
+    },
+    {
+      "title": "AI Rendering Inside D5 Render 3.0 | Architecture Visualization Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SYr8hxtMy8s",
+      "author": "Surviving Architecture",
+      "level": 2
+    },
+    {
+      "title": "How to Use AI for Real-Time Architectural Rendering (Free & Easy!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YvuTgxgelpM",
+      "author": "LandSpace Architecture",
+      "level": 2
+    },
+    {
+      "title": "How to Bring Your Fashion Designs to Life with AI | From Sketch to Realistic Fashion",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2GvWU2LNN64",
+      "author": "Sew Smarter with Ruke",
+      "level": 2
+    },
+    {
+      "title": "Nanobanana in Architecture (Real AI Workflow Step by Step)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Xpx2259bgc",
+      "author": "Vojtek Morsztyn",
+      "level": 2
+    },
+    {
+      "title": "VizMaker - From Revit to AI Visuals in Minutes - 2026 Workflow",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=bp9p7vt3nl4",
+      "author": "VizMaker - AI Renderer",
+      "level": 2
+    },
+    {
+      "title": "FLUX.1 Kontext in ComfyUI: Pro and Max Image Editing - ComfyUI",
+      "type": "Docs",
+      "url": "https://docs.comfy.org/tutorials/partner-nodes/black-forest-labs/flux-1-kontext",
+      "author": "Comfy",
+      "level": 2
+    },
+    {
+      "title": "BoyuanJiang/FitDiT",
+      "type": "Repo",
+      "url": "https://github.com/BoyuanJiang/FitDiT",
+      "author": "FitDiT authors",
+      "level": 3
+    },
+    {
+      "title": "Flux AI ControlNet Webinar + Q&A",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=jzN0FvW9sWQ",
+      "author": "ThinkDiffusion",
+      "level": 2
+    },
+    {
+      "title": "AI in interior design: Jump-start ideation with Veras",
+      "type": "Article",
+      "url": "https://blog.chaos.com/ai-in-interior-design-jump-start-ideation-with-veras",
+      "author": "Chaos",
+      "level": 2
+    },
+    {
+      "title": "Using AI as a Design Tool in My Architecture Practice",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zhKb9l6LBSo",
+      "author": "30X40 Design Workshop",
+      "level": 2
+    },
+    {
+      "title": "Interior Design Reimagined – Virtual Staging with AI Explained",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=rXgC_cQsI4Y",
+      "author": "RENDAIR",
+      "level": 2
+    },
+    {
+      "title": "GitHub - zengjianhao/CAT-DM: [CVPR 2024] CAT-DM: Controllable Accelerated Virtual Try-on with Diffusion Model · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/zengjianhao/CAT-DM",
+      "author": "CAT-DM authors",
+      "level": 3
+    },
+    {
+      "title": "Designing a Calm Retreat 3D Model | Adobe Substance 3D",
+      "type": "Article",
+      "url": "https://www.adobe.com/products/substance3d/magazine/bring-the-outside-in-creating-a-calm-retreat.html",
+      "author": "Adobe",
+      "level": 3
+    },
+    {
+      "title": "GitHub - SHShim0513/SD-VITON: [AAAI 2024] Towards Squeezing-Averse Virtual Try-On via Sequential Deformation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/SHShim0513/SD-VITON",
+      "author": "SD-VITON authors",
+      "level": 3
+    },
+    {
+      "title": "VizMaker for Rhino: AI Rendering for Architectural Concepts",
+      "type": "Article",
+      "url": "https://www.vizmaker.com/blog/vizmaker-rhino-ai-rendering-plugin",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ShineChen1024/MagicClothing: Official implementation of Magic Clothing: Controllable Garment-Driven Image Synthesis · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ShineChen1024/MagicClothing",
+      "author": "Xiao-i Research",
+      "level": 3
+    },
+    {
+      "title": "Advanced References Use Cases – Runway",
+      "type": "Course",
+      "url": "https://help.runwayml.com/hc/en-us/articles/41170686463635-Advanced-References-Use-Cases",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Substance Painter Tutorial in Archviz | Adobe Substance 3D",
+      "type": "Article",
+      "url": "https://www.adobe.com/products/substance3d/magazine/substance-in-archviz-tutorial.html",
+      "author": "Adobe",
+      "level": 3
+    },
+    {
+      "title": "From Furniture Photos to 3D Assets for Interior Design",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/ai-3d-assets-interior-design-vizmaker",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "Add People to Archicad Interior Renders with VizMaker",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/add-people-archicad-interior-renders-ai",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "SketchUp Interior Client Presentations with VizMaker",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/sketchup-interior-client-presentation-vizmaker",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "HQ Urban Blocks by the Kilometer - Adobe Substance 3D",
+      "type": "Article",
+      "url": "https://www.adobe.com/products/substance3d/magazine/texture-urban-blocks-by-the-kilometer.html",
+      "author": "Adobe",
+      "level": 3
+    },
+    {
+      "title": "Create Realistic 3D Mock-ups with Adobe Stock and Dimension",
+      "type": "Article",
+      "url": "https://blog.adobe.com/en/publish/2020/02/05/create-realistic-3d-mock-ups-with-adobe-stock-and-dimension",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "AI Sketch-to-Render for Architects: Where Veras Works",
+      "type": "Article",
+      "url": "https://blog.chaos.com/ai-sketch-to-render-architecture-veras",
+      "author": "Chaos",
+      "level": 2
+    },
+    {
+      "title": "AI architecture prompts: the complete guide for architects",
+      "type": "Article",
+      "url": "https://blog.chaos.com/ai-architecture-prompts",
+      "author": "Chaos",
+      "level": 3
+    },
+    {
+      "title": "AI Interior Design: Furniture, Lighting and Finish Variations",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/ai-interior-design-iterations-vizmaker",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "AI Rendering Software for Architects: A VizMaker Workflow",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/ai-rendering-software-architects-vizmaker",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "VizMaker for SketchUp: AI Renders from Concept Models",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/vizmaker-sketchup-ai-rendering-plugin",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "VizMaker for 3ds Max: AI Rendering, Animation and 3D Assets",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/vizmaker-3ds-max-ai-rendering-plugin",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "Archicad Exterior Rendering with VizMaker: Camera to Image",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/archicad-exterior-rendering-vizmaker",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "VizMaker for Revit: AI Rendering for BIM Presentations",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/vizmaker-revit-ai-rendering-plugin",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "VizMaker for Unreal Engine: AI Architectural Visualization",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/vizmaker-unreal-engine-ai-rendering-plugin",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "SketchUp Floor Plan to AI Architectural Mockup in VizMaker",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/sketchup-floor-plan-architectural-mockup-ai",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "Archicad AI Rendering: The VizMaker Workflow",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/archicad-ai-rendering-vizmaker-workflow",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "Revit AI Rendering: Clean Viewport Workflow in VizMaker",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/revit-ai-rendering-clean-viewport-workflow",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "VizMaker for Blender: AI Rendering and Asset Workflows",
+      "type": "Docs",
+      "url": "https://www.vizmaker.com/blog/vizmaker-blender-ai-rendering-plugin",
+      "author": "VizMaker",
+      "level": 2
+    },
+    {
+      "title": "Complete guide: How to use AI in your archviz pipeline",
+      "type": "Article",
+      "url": "https://blog.chaos.com/guide-ai-archviz",
+      "author": "Chaos",
+      "level": 2
+    },
+    {
+      "title": "Modernizing archviz: How AI-powered features fit in the Corona workflow",
+      "type": "Article",
+      "url": "https://blog.chaos.com/corona-ai-archviz-workflow-efficiency",
+      "author": "Chaos",
+      "level": 2
+    },
+    {
+      "title": "How to use AI to generate architectural design variations",
+      "type": "Article",
+      "url": "https://blog.chaos.com/ai-architectural-design-variations",
+      "author": "Chaos",
+      "level": 2
+    },
+    {
+      "title": "AI-Enhanced Architectural Visualization Workflow Using Enscape and Veras",
+      "type": "Article",
+      "url": "https://blog.chaos.com/ai-architectural-visualization-workflow-enscape-veras",
+      "author": "Chaos",
+      "level": 2
+    },
+    {
+      "title": "How to master Veras AI: an architect’s prompt guide",
+      "type": "Article",
+      "url": "https://blog.chaos.com/how-to-master-veras-ai-architects-prompt-guide",
+      "author": "Chaos",
+      "level": 2
     }
   ]
 }

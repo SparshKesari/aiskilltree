@@ -1134,6 +1134,55 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=fre2TVb1CJM",
       "author": "SH AI Academy"
+    },
+    {
+      "title": "AI Risk Assessment for ML Engineers | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/security/ai-red-team/ai-risk-assessment/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Threat Modeling AI/ML Systems and Dependencies | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/security/engineering/threat-modeling-aiml",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Implement security by design | Cloud Architecture Center | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/architecture/framework/security/implement-security-by-design",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "AI Defense Capabilities for Enterprise AI Security | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/security/zero-trust/catalog-ai-defense-capabilities/catalog-ai-defense-capabilities",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Secure Developer AI Environments with Microsoft Purview - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/purview-ai-developer-apps/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Protect AI workloads with Microsoft Defender for Cloud - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/defender-for-cloud-ai-protect-workloads/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Generative AI security best practices  |  Security  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/docs/security/genai-security-bps",
+      "author": "Google Cloud",
+      "level": 2
     }
   ]
 }

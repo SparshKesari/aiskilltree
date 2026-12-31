@@ -1740,6 +1740,139 @@
       "type": "Paper",
       "url": "https://proceedings.mlr.press/v235/kong24c.html",
       "author": "Jungil Kong"
+    },
+    {
+      "title": "Streaming text to speech | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/streaming",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Text to Speech: Best practices",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech/best-practices",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "ElevenAPI quickstart | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/text-to-speech",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "How do audio tags work with Eleven v3 and v4? | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/help-center/product/core-capabilities/text-to-speech/how-do-audio-tags-work-with-eleven-v3-and-v4",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Text to Dialogue quickstart | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/text-to-dialogue",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Using pronunciation dictionaries | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/pronunciation-dictionaries",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "resemble-ai/chatterbox: SoTA open-source TTS",
+      "type": "Repo",
+      "url": "https://github.com/resemble-ai/chatterbox",
+      "author": "Resemble AI",
+      "level": 2
+    },
+    {
+      "title": "yl4579/StyleTTS2",
+      "type": "Repo",
+      "url": "https://github.com/yl4579/StyleTTS2",
+      "author": "StyleTTS 2 authors",
+      "level": 3
+    },
+    {
+      "title": "Text-to-Speech with Tacotron2 - Torchaudio 2.8.0 documentation",
+      "type": "Course",
+      "url": "https://docs.pytorch.org/audio/2.8/tutorials/tacotron2_pipeline_tutorial.html",
+      "author": "PyTorch",
+      "level": 3
+    },
+    {
+      "title": "MelGAN-based spectrogram inversion using feature matching",
+      "type": "Course",
+      "url": "https://keras.io/examples/audio/melgan_spectrogram_inversion/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "hexgrad/kokoro: https://hf.co/hexgrad/Kokoro-82M",
+      "type": "Repo",
+      "url": "https://github.com/hexgrad/kokoro",
+      "author": "Hexgrad",
+      "level": 2
+    },
+    {
+      "title": "Quickstart: Create audio from text by using client libraries | Cloud Text-to-Speech | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-client-libraries?hl=en",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "GitHub - remsky/Kokoro-FastAPI: Dockerized OpenAI-compatible wrapper for Kokoro-82M text-to-speech w/multiplatform CPU, AMD, NVIDIA GPU PyTorch; multi-speaker, clone-tuning, caption timestamps, SSML, websockets, optional readalong web UI · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/remsky/Kokoro-FastAPI",
+      "author": "remsky",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Plachtaa/VALL-E-X: An open source implementation of Microsoft's VALL-E X zero-shot TTS model. Demo is available in https://plachtaa.github.io/vallex/ · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Plachtaa/VALL-E-X",
+      "author": "Plachtaa",
+      "level": 2
+    },
+    {
+      "title": "GitHub - nari-labs/dia: A TTS model capable of generating ultra-realistic dialogue in one pass. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/nari-labs/Dia",
+      "author": "nari-labs",
+      "level": 2
+    },
+    {
+      "title": "Python example (HTML5 Client and Python Server) - Amazon Polly",
+      "type": "Repo",
+      "url": "https://docs.aws.amazon.com/en_en/polly/latest/dg/examples-python.html",
+      "author": "Amazon Web Services",
+      "level": 3
+    },
+    {
+      "title": "Quickstart: Synthesize speech with bidirectional streaming quickstart  |  Cloud Text-to-Speech  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/create-audio-text-streaming",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Create voice audio files  |  Cloud Text-to-Speech  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/text-to-speech/docs/create-audio",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "GitHub - thewh1teagle/kokoro-onnx: TTS with kokoro and onnx runtime · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/thewh1teagle/kokoro-onnx",
+      "author": "thewh1teagle",
+      "level": 2
     }
   ]
 }

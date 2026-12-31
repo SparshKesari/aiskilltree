@@ -13449,6 +13449,265 @@
       "type": "Paper",
       "url": "https://proceedings.mlr.press/v235/zimerman24a.html",
       "author": "Itamar Zimerman"
+    },
+    {
+      "title": "A full training loop · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/4",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Training a causal language model from scratch · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter7/6",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Behind the pipeline · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/2",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "CS336 Spring 2025 Assignment 1: Basics",
+      "type": "Repo",
+      "url": "https://github.com/stanford-cs336/assignment1-basics",
+      "author": "Stanford CS336",
+      "level": 3
+    },
+    {
+      "title": "Fine-tuning a model with the Trainer API · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/3",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Models · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/3",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Processing the data · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/2",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Tokenizers · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/4",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "rasbt/LLMs-from-scratch: Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "type": "Repo",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "author": "Sebastian Raschka",
+      "level": 3
+    },
+    {
+      "title": "Byte-Pair Encoding tokenization · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter6/5",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "karpathy/minbpe: Minimal, clean code for the Byte Pair Encoding (BPE) algorithm commonly used in LLM tokenization.",
+      "type": "Repo",
+      "url": "https://github.com/karpathy/minbpe",
+      "author": "Andrej Karpathy",
+      "level": 3
+    },
+    {
+      "title": "Text generation with a miniature GPT",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/text_generation_with_miniature_gpt/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "The Annotated Transformer",
+      "type": "Course",
+      "url": "https://nlp.seas.harvard.edu/2018/04/01/attention.html",
+      "author": "Harvard NLP",
+      "level": 3
+    },
+    {
+      "title": "Neural machine translation with a Transformer and Keras | Text | TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/text/tutorials/transformer",
+      "author": "TensorFlow",
+      "level": 3
+    },
+    {
+      "title": "Training a new tokenizer from an old one · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter6/2",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Named Entity Recognition using Transformers",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/ner_transformers/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "GPT text generation from scratch with KerasHub",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/text_generation_gpt/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "Fine-tuning a masked language model · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter7/3",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Classify text with BERT  |  Text  |  TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/text/tutorials/classify_text_with_bert",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "GitHub - dpressel/mint: MinT: Minimal Transformer Library and Tutorials · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/dpressel/mint",
+      "author": "MinT",
+      "level": 3
+    },
+    {
+      "title": "Handling multiple sequences · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter2/5",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Understanding Learning Curves · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter3/5",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Fast tokenizers’ special powers · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter6/3",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Text classification with Switch Transformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/text_classification_with_switch_transformer/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "Text classification with Transformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/text_classification_with_transformer/",
+      "author": "Keras",
+      "level": 3
+    },
+    {
+      "title": "GitHub - dabalp/tiny-transformer · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/dabalp/tiny-transformer",
+      "author": "Dabalp",
+      "level": 3
+    },
+    {
+      "title": "Summarization · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/chapter7/5",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "GitHub - steve-obrien/tiny-transformer-course: Build, train, and experiment with a tiny decoder-only Transformer from first principles. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/steve-obrien/tiny-transformer-course",
+      "author": "Steve O’Brien",
+      "level": 3
+    },
+    {
+      "title": "English-to-Spanish translation with a sequence-to-sequence Transformer",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/neural_machine_translation_with_transformer/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "Text Extraction with BERT",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/text_extraction_with_bert/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "Semantic Similarity with BERT",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/semantic_similarity_with_bert/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "Sentence embeddings using Siamese RoBERTa-networks",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/sentence_embeddings_with_sbert/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "End-to-end Masked Language Modeling with BERT",
+      "type": "Course",
+      "url": "https://keras.io/examples/nlp/masked_language_modeling/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "GPT2 Text Generation with KerasHub",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/gpt2_text_generation_with_keras_hub/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "Music Generation with Transformer Models",
+      "type": "Course",
+      "url": "https://keras.io/examples/generative/midi_generation_with_transformer/",
+      "author": "Keras",
+      "level": 2
+    },
+    {
+      "title": "Solve GLUE tasks using BERT on TPU  |  Text  |  TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/text/tutorials/bert_glue",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Uncertainty-aware Deep Language Learning with BERT-SNGP  |  Text  |  TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/text/tutorials/uncertainty_quantification_with_sngp_bert",
+      "author": "TensorFlow",
+      "level": 2
     }
   ]
 }

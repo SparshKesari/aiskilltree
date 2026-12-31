@@ -882,6 +882,55 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=IdpPXCk5qrs",
       "author": "Mikkel Lassalle"
+    },
+    {
+      "title": "GAME ASSET BEGINNER TUTORIAL - Blender to Unity",
+      "type": "Course",
+      "url": "https://www.lmhpoly.com/tutorials/game-asset-beginner-tutorial-blender-to-unity",
+      "author": "LMH Poly",
+      "level": 1
+    },
+    {
+      "title": "Making Simple Game Assets | Easy | Blender 2.8",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fEXDylc0Rgg",
+      "author": "Grant Abbitt (Gabbitt)",
+      "level": 2
+    },
+    {
+      "title": "Texturing your First Game Asset in Substance Painter [BEGINNER TUTORIAL]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hLfKU4yrlFM",
+      "author": "Stylized Station",
+      "level": 2
+    },
+    {
+      "title": "Low Poly Stylized Tree | Game Asset | Blender 3D",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zByF9-Ck1eM",
+      "author": "Easy Tutorials for Blender3D",
+      "level": 2
+    },
+    {
+      "title": "Easy Low Poly Game Asset in Blender – Rusty Locker for Beginners (Part 1)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OApg8OtuOQs",
+      "author": "Grant Abbitt (Gabbitt)",
+      "level": 2
+    },
+    {
+      "title": "Pixel Art Tileset Tutorial (Top Down Pixel Art)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=gij7lpQv-qo",
+      "author": "Saultoons",
+      "level": 2
+    },
+    {
+      "title": "Lighting with 2D normal maps · GDQuest",
+      "type": "Docs",
+      "url": "https://gdquest.com/tutorial/godot/2d/lighting-with-normal-maps/",
+      "author": "GDQuest",
+      "level": 2
     }
   ]
 }

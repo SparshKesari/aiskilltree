@@ -3592,6 +3592,958 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=vnXoIDw6tXU",
       "author": "Challenge Innovate Grow: Teacher & Learner Centre"
+    },
+    {
+      "title": "1.14 In-Class Activity: AI Tool Autopsy - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/1-14-in-class-activity-ai-tool-autopsy/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "10.14 In-Class Activity: Read the Fine Print - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/10-14-in-class-activity-read-the-fine-print/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "11.14 In-Class Activity: AI Governance Committee - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/11-14-in-class-activity-ai-governance-committee/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "2.14 In-Class Activity: Inside the Machine: A Human Language Model - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/2-14-in-class-activity-inside-the-machine-a-human-language-model/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "4.14 In-Class Activity: Design the Study - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/4-14-in-class-activity-design-the-study/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "5.14 In-Class Activity: The Use-Case Pitch - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/5-14-in-class-activity-the-use-case-pitch/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "6.14 In-Class Activity: Prompt, Check, Improve - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/6-14-in-class-activity-prompt-check-improve/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "7.14 In-Class Activity: Verify Before You Share - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/7-14-in-class-activity-verify-before-you-share/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "8.14 In-Class Activity: Redesign the Assignment - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/8-14-in-class-activity-redesign-the-assignment/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "9.14 In-Class Activity: Equity Audit Walkthrough - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/9-14-in-class-activity-equity-audit-walkthrough/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "chinasatokolo/BeyondAIHype",
+      "type": "Repo",
+      "url": "https://github.com/chinasatokolo/BeyondAIHype",
+      "author": "Chinasa T. Okolo",
+      "level": 2
+    },
+    {
+      "title": "How can AI help a community prepare for a flood? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-a-community-prepare-for-a-flood/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can I audit the algorithms behind everyday social media filters? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-i-audit-the-algorithms-behind-everyday-social-media-filters/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can I build my own chatbot? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-i-build-my-own-chatbot/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How do algorithms reflect bias in everyday search results? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-do-algorithms-reflect-bias-in-everyday-search-results/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Lateral Reading Relay | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/lateral-reading-relay.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "Seminar on a Machine's Answer | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/seminar-on-a-machines-answer.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "TeachAI | Featured User Guides | AI Guidance for Schools Toolkit",
+      "type": "Docs",
+      "url": "https://www.teachai.org/teachai-featured-user-guides-ai-guidance-for-schools-toolkit",
+      "author": "TeachAI",
+      "level": 1
+    },
+    {
+      "title": "The AI Critic Tank | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/ai-critic-tank.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "The Prompt Ladder | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/the-prompt-ladder.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "Thinking AI Can't Fake | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/thinking-ai-cant-fake.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "Tool Tryout Lab | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/tool-tryout-lab.html",
+      "author": "ELE Activity Bank",
+      "level": 3
+    },
+    {
+      "title": "Verify the Bot | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/verify-the-bot-workshop.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "1.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/1-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "12.14 In-Class Activity: Futures Studio - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/12-14-in-class-activity-futures-studio/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "3.14 In-Class Activity: The AI Hype Timeline - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/3-14-in-class-activity-the-ai-hype-timeline/",
+      "author": "Roger Batchelor",
+      "level": 2
+    },
+    {
+      "title": "Can AI help save indigenous languages? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-save-indigenous-languages/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Can AI help us communicate with whales? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-us-communicate-with-whales/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Can AI help with recovery after a natural disaster? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-with-recovery-after-a-natural-disaster/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Can AI help with storytelling? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/can-ai-help-with-storytelling/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Composing System Prompts - CUNY AI Lab",
+      "type": "Course",
+      "url": "https://cuny-ai-lab.github.io/system-prompting/",
+      "author": "CUNY AI Lab",
+      "level": 3
+    },
+    {
+      "title": "How can AI help combat climate change? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-combat-climate-change/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can AI help in detecting natural disasters? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-in-detecting-natural-disasters/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How can we mitigate bias in AI design? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-we-mitigate-bias-in-ai-design/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How efficient is the human brain compared to AI? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/is-ai-more-efficient-than-the-human-brain/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How is AI advancing renewable energy innovation and deployment? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-is-ai-advancing-renewable-energy-innovation-and-deployment/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Manage AI thoughtfully, developed in partnership with ISTE+ASCD",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-ai-thoughtfully/",
+      "author": "Microsoft Learn, ISTE+ASCD",
+      "level": 1
+    },
+    {
+      "title": "Teach@CUNY Summer Institute 2026 | AI Literacy Basics",
+      "type": "Course",
+      "url": "https://cuny-ai-lab.github.io/ai-literacy-basics/",
+      "author": "CUNY AI Lab",
+      "level": 2
+    },
+    {
+      "title": "Two Drafts of Feedback | ELE Activity Bank",
+      "type": "Course",
+      "url": "https://mglearn.github.io/eles/activities/two-drafts-of-feedback.html",
+      "author": "ELE Activity Bank",
+      "level": 2
+    },
+    {
+      "title": "What are the environmental costs of AI chatbots? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/what-are-the-environmental-costs-of-ai-chatbots/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "What are the ethics of AI in music? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/what-are-the-ethics-of-ai-in-music/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "What is AI-generated misinformation? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/what-is-ai-generated-misinformation/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Will AI do more harm or good for the planet? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/will-ai-do-more-harm-or-good-for-the-planet/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "Signed GenAI Contract for Lab Learning - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/thavarajah-signed-genai-contract/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "AI-Resistant Lab Report Activity - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/thavarajah-lab-report/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "\"Beat the Machines\": Using AI to Develop Case Assignments and Simulate Work Experience - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/seward-beat-the-machines/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "0.4 Decision Trees Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/04-decision-trees-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "Multimodal Literacy Autobiography with AI Reflection | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/multimodal-literacy-autobiography-ai-reflection",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "1.1 Introduction to Supervised Machine Learning Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/11-introduction-to-supervised-machine-learning-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "2.3 AI Generated Art Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/23-ai-generated-art-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "2.4 Generate a Story Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/24-generate-story-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "How can AI help us become better writers? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-can-ai-help-us-become-better-writers/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "2.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/2-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "Tracing AI’s Journey - From Turing to Today",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/tracing-ais-journey-from-turing-to-today/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "3.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/3-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "Prompting for Ideas: Using AI to Brainstorm and Outline",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/prompting-for-ideas-using-ai-to-brainstorm-and-outline/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Creating an Essay Outline with a Chatbot | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/creating-essay-outline-chatbot",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "4.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/4-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "Exploring Star Data with AI",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/exploring-star-data-with-ai/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "5.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/5-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "6.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/6-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "0.5 Investigating Bias Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/05-investigating-bias-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "7.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/7-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "1.2 Neural Networks Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/12-neural-networks-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "8.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/8-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "1.3 Classifying AI vs. Generating AI Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/13-classifying-ai-vs-generating-ai-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "9.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/9-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "3.3 Spread of Misinformation Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/33-spread-of-misinformation-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "10.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/10-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "11.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/11-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "12.12 Simulation - Artificial Intelligence and Education - Foundations, Practice, and Critical Perspectives",
+      "type": "Course",
+      "url": "https://ecampusontario.pressbooks.pub/aiandeducation/chapter/12-12-simulation/",
+      "author": "Roger Batchelor",
+      "level": 3
+    },
+    {
+      "title": "What is the global significance of foundation models? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/foundation-models-and-global-development/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "How does bias in AI affect the Global South? | Stanford CRAFT",
+      "type": "Course",
+      "url": "https://craft.stanford.edu/resource/how-does-bias-in-ai-affect-the-global-south/",
+      "author": "Stanford CRAFT",
+      "level": 2
+    },
+    {
+      "title": "AI Around Us - Exploring Everyday Examples",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/ai-around-us-exploring-everyday-examples/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "AI in Daily Life - Helpful or Risky?",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/ai-in-daily-life-helpful-or-risky/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Behind the Numbers: How Data Shapes AI Decisions",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/behind-the-numbers-how-data-shapes-ai-decisions/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Beyond the Numbers: The Ethics of AI Decisions",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/beyond-the-numbers-the-ethics-of-ai-decisions/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Social Media, You and A.I.",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/social-media-you-and-ai/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "0.2 Algorithms as Opinions Lesson | Everyday AI",
+      "type": "Course",
+      "url": "https://everyday-ai.org/resources/02-algorithms-as-opinions-lesson",
+      "author": "Everyday AI / MIT STEP Lab",
+      "level": 2
+    },
+    {
+      "title": "Revising with AI: Strengthening Your Narrative",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/revising-with-ai-strengthening-your-narrative/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "You Be the AI - Sorting Emails and Analyzing Patterns",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/you-be-the-ai-sorting-emails-and-analyzing-patterns/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Designing AI Personas to Communicate Toxicant Exposure in Indigenous Communities - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/kaur-cogniti-ai-personas/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "A Personal Framework for Sensible & Ethical AI Use - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/mackay-personal-framework/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "GenAI Lecture Summary Evaluation | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/genai-lecture-summary-evaluation",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Baseline and Endline AI Reflection | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/baseline-and-endline-ai-reflection",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Examining AI Use in Reading and Writing | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/examining-ai-use-reading-and-writing",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Modify Existing Content in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/modify-existing-content-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Can AI Be Fair? Ethics, Bias, and Building Trust",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/can-ai-be-fair-ethics-bias-and-building-trust/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Work Efficiently with Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/work-efficiently-microsoft-copilot",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Earth Under Observation: Exploring AI, Satellites, and Land Cover",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/earth-under-observation-exploring-ai-satellites-and-land-cover/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Work with Images - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/work-with-images",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Deforestation and Machine Learning",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/deforestation-and-machine-learning/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Create unit plans in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-unit-plan-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Understanding AI in Renewable Energy Systems",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/understanding-ai-in-renewable-energy-systems/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "Set Student AI Guidelines for Learners in Teams Assignments - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/set-ai-guidelines-learners-teams-assignments",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Launching Into Stars & AI Prompting",
+      "type": "Course",
+      "url": "https://weteachcs.org/catalogue/advancing-ai-literacy-lessons/launching-into-stars-ai-prompting/",
+      "author": "WeTeachCS",
+      "level": 2
+    },
+    {
+      "title": "AI-Integrated Concept Map Activity - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/thavarajah-genai-concept-map/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "Using AI to Explain Course Concepts | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/using-ai-explain-course-concepts",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Create Rubrics with AI in Microsoft Teams Assignments - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/create-rubrics-ai-microsoft-teams-assignments",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Critical Reading and GenAI \"Ticket Out the Door\" - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/styles-ticket-out-the-door/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "Using AI to Design and Verify Structural Components | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/using-ai-design-and-verify-structural-components",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Build an AI Prompt Blueprint - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/build-ai-prompt-blueprint",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Spot the Error: Using AI for Critical Reading & Reasoning - Centre for Teaching Support & Innovation",
+      "type": "Article",
+      "url": "https://teaching.utoronto.ca/teaching-uoft-genai/at-u-of-t/moghaddam-spot-error-critical-reading/",
+      "author": "University of Toronto",
+      "level": 2
+    },
+    {
+      "title": "Using AI to Design a Bridge Monitoring System | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/using-ai-design-bridge-monitoring-system",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Use the AI Literacy Framework to Clarify Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/understand-ai-literacy-framework/use-ai-literacy-framework-clarify-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "The Politics of AI Knowledge | Center for Teaching & Learning",
+      "type": "Article",
+      "url": "https://teaching.berkeley.edu/teaching-strategies/teaching-innovation-showcase/politics-ai-knowledge",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Build a Reflective AI Practice Over Time - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reflective-ai-practice-over-time/build-reflective-ai-practice-over-time",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "AI Tools for Educators and Accessibility - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-educators-explore-potential-artificial-intelligence/ai-tools-educators-accessibility",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Unlock Learners' Full Potential with Learning Accelerators - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/unlock-learners-full-potential-learning-accelerators",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Build AI Literacy and Digital Citizenship with Minecraft Education's AI Foundations - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/build-ai-literacy-digital-citizenship-minecraft-educations-ai-foundations",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Get Started with AI tools in School - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/embark-ai-journey-free-ai-tools-microsoft-education/get-started-ai-tools-school",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Build an Accurate Mental Model of AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/build-accurate-mental-model-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Keep Responsibility Visible in AI-supported Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/keep-responsibility-visible-ai-supported-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Apply Judgment to AI Use - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/know-where-leverage-ai-classroom/apply-judgment-ai-use",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Explore Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/explore-copilot-chat",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use Styles and Features - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/use-styles-features",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Design Prompts for Learning - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/design-prompts-learning",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Evaluate Responses - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/enhance-teaching-learning-microsoft-copilot/evaluate-responses",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create Lesson Plans in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-lesson-plans-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create a Lesson Plan for Minecraft Education - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-lesson-plan-minecraft-education",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create Flashcards in Teach - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/create-instructional-materials-teach-microsoft-365-copilot/create-flashcards-teach",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Why Educator-guided AI Use Matters - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/why-educator-guided-ai-use-matters",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Summarize Assignments Rubric Feedback with Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/summarize-teams-assignments-rubric-feedback-copilot",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Best Practices for Responsible AI Use - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/guide-assessment-copilot-microsoft-teams/best-practices-responsible-ai-use",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Prompt Blueprint - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/prompt-blueprint",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Teach Prompt Literacy - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/teach-prompt-literacy",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use Shared Language to Support Better AI Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/prompt-with-purpose/use-shared-language-support-better-ai-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Understand the AI Literacy Framework - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/understand-ai-literacy-framework/understand-ai-literacy-framework",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use Reflection to Learn from AI Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reflective-ai-practice-over-time/use-reflection-learn-from-ai-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Share Reflection-Based Decisions - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reflective-ai-practice-over-time/share-reflection-based-decisions",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Use AI-Powered Image Generation Capabilities Effectively - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-educators-explore-potential-artificial-intelligence/use-ai-powered-image-generation-capabilities-effectively",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Learners as Users of AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/learners-users-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Considerations when Working with AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/considerations-working-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Create with AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/create-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Coding and AI - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/coding-ai",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Learners as Changemakers - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/equip-support-learners-ai-tools-microsoft/learners-changemakers",
+      "author": "Microsoft Learn",
+      "level": 2
     }
   ]
 }

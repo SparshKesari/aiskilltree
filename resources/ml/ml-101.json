@@ -658,6 +658,335 @@
       "type": "Article",
       "url": "https://dev.to/sharon_m/window-functions-in-postgresql-using-dbeaver-doj",
       "author": "Sharon M."
+    },
+    {
+      "title": "End-to-end: From raw data to a shared Power BI app - Power BI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/tutorial-end-to-end-power-bi",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Aggregating and Grouping Data",
+      "type": "Course",
+      "url": "https://datacarpentry.github.io/sql-ecology-lesson/02-sql-aggregation.html",
+      "author": "Data Carpentry",
+      "level": 2
+    },
+    {
+      "title": "Formatting data tables in Spreadsheets",
+      "type": "Course",
+      "url": "https://datacarpentry.github.io/spreadsheet-ecology-lesson/01-format-data.html",
+      "author": "Data Carpentry",
+      "level": 1
+    },
+    {
+      "title": "Functions and Tables - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/08/functions-and-tables/",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Sampling and Empirical Distributions - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/10/sampling-and-empirical-distributions/index.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "SQL Part 1 - Basic Queries - Database Systems",
+      "type": "Docs",
+      "url": "https://cs186berkeley.net/notes/note1/",
+      "author": "UC Berkeley",
+      "level": 1
+    },
+    {
+      "title": "SQL Part 2 - Joins & Subqueries - Database Systems",
+      "type": "Docs",
+      "url": "https://cs186berkeley.net/notes/note2/",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Tables - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/06/tables/",
+      "author": "UC Berkeley",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Get started creating in the Power BI service",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/service-get-started",
+      "author": "Microsoft Learn",
+      "level": 1
+    },
+    {
+      "title": "Visualization - Computational and Inferential Thinking",
+      "type": "Course",
+      "url": "https://inferentialthinking.com/chapters/07/visualization/",
+      "author": "UC Berkeley",
+      "level": 1
+    },
+    {
+      "title": "Learn DAX basics in Power BI Desktop - Power BI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "1 Data visualization - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/data-visualize.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "3 Data transformation - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/data-transform.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "5 Data tidying - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/data-tidy.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "19 Joins - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/joins.html",
+      "author": "R for Data Science",
+      "level": 1
+    },
+    {
+      "title": "20 Spreadsheets - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/spreadsheets.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "21 Databases - R for Data Science (2e)",
+      "type": "Course",
+      "url": "https://r4ds.hadley.nz/databases.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "How do I create plots in pandas? - pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/04_plotting.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "How to handle time series data with ease - pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/09_timeseries.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "How to combine data from multiple tables - pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/08_combine_dataframes.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "7  Data import – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/data-import.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "The seaborn.objects interface",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/objects_interface.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "How do I select a subset of a DataFrame?",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/03_subset_data.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "9  Layers – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/layers.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "Visualizing distributions of data",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/distributions.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "How to calculate summary statistics — pandas 3.1.2 documentation",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/06_calculate_statistics.html",
+      "author": "pandas",
+      "level": 1
+    },
+    {
+      "title": "What kind of data does pandas handle?",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/01_table_oriented.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How do I read and write tabular data?",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/02_read_write.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How to create new columns derived from existing columns",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/05_add_columns.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How to reshape the layout of tables",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/07_reshape_table_layout.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "How to manipulate textual data",
+      "type": "Docs",
+      "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/10_text_data.html",
+      "author": "pandas",
+      "level": 2
+    },
+    {
+      "title": "14  Strings – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/strings.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "15  Regular expressions – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/regexps.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "25  Functions – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/functions.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "26  Iteration – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/iteration.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "28  Quarto – R for Data Science (2e)",
+      "type": "Docs",
+      "url": "https://r4ds.hadley.nz/quarto.html",
+      "author": "R for Data Science",
+      "level": 2
+    },
+    {
+      "title": "An introduction to seaborn",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/introduction.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Overview of seaborn plotting functions",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/function_overview.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Data structures accepted by seaborn",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/data_structure.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Properties of Mark objects",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/properties.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Visualizing statistical relationships",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/relational.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Visualizing categorical data",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/categorical.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Statistical estimation and error bars",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/error_bars.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Estimating regression fits",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/regression.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Building structured multi-plot grids",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/axis_grids.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Controlling figure aesthetics",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/aesthetics.html",
+      "author": "seaborn",
+      "level": 2
+    },
+    {
+      "title": "Choosing color palettes",
+      "type": "Docs",
+      "url": "https://seaborn.pydata.org/tutorial/color_palettes.html",
+      "author": "seaborn",
+      "level": 2
     }
   ]
 }

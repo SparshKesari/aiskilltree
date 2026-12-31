@@ -4,8 +4,8 @@
 
 Choose a skill, then select your level.
 
-- [AI Music Creation (Suno & Udio)](au-101.md) · 287 resources
-- [Mixing, Mastering & Releasing](au-201.md) · 182 resources
-- [Voiceover & Text-to-Speech (ElevenLabs)](au-301.md) · 290 resources
-- [Dubbing, Lip Sync & Talking Avatars](au-401.md) · 133 resources
-- [AI Podcasting & Audio Content](au-501.md) · 579 resources
+- [AI Music Creation (Suno & Udio)](au-101.md) · 310 resources
+- [Mixing, Mastering & Releasing](au-201.md) · 217 resources
+- [Voiceover & Text-to-Speech (ElevenLabs)](au-301.md) · 309 resources
+- [Dubbing, Lip Sync & Talking Avatars](au-401.md) · 158 resources
+- [AI Podcasting & Audio Content](au-501.md) · 610 resources

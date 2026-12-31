@@ -2407,6 +2407,482 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=JNA63SXXXpU",
       "author": "AI Unboxed"
+    },
+    {
+      "title": "Full Midjourney Course",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=NMsbdzOEH0c",
+      "author": "Brig Tutorials",
+      "level": 2
+    },
+    {
+      "title": "How to Create Consistent Characters in Midjourney! (Full Guide) ✨",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Z7_ta3RHijQ",
+      "author": "AI Foundations",
+      "level": 3
+    },
+    {
+      "title": "Visual Prompt Engineering | ROSE",
+      "type": "Course",
+      "url": "https://guildoftherose.org/workshops/visual-prompt-engineering",
+      "author": "ROSE",
+      "level": 2
+    },
+    {
+      "title": "--CREF: Create a Midjourney Consistent Character! (Full tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w_3erk8twN0",
+      "author": "Wade McMaster - Creator Impact",
+      "level": 2
+    },
+    {
+      "title": "Character Consistency SOLVED in Midjourney 5.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=HMtIQfIhsk4",
+      "author": "Snowball AI",
+      "level": 3
+    },
+    {
+      "title": "Consistent Character Control in Midjourney (Including Multiple Characters)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2GDjxYwXorQ",
+      "author": "Glibatree",
+      "level": 2
+    },
+    {
+      "title": "Edit specific objects in images | Firefly",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/edit-specific-objects-in-images.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Edit text in images, preserving visual composition | Firefly",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/edit-text-in-images.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "EVERY Midjourney Parameter You Need to Know | Complete Guide | Tips & Tricks | Free Cheat Sheet",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6Ze2dhwK3tM",
+      "author": "Woollyfern",
+      "level": 2
+    },
+    {
+      "title": "How to Create Cinematic Prompts in Midjourney - The Ultimate Formula",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=doeMSB96JOA",
+      "author": "Theoretically Media",
+      "level": 2
+    },
+    {
+      "title": "How to Create Consistent Characters in Midjourney V6!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Vi5KQUZSKkM",
+      "author": "Tao Prompts",
+      "level": 2
+    },
+    {
+      "title": "How to Use Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=1_RBiBc-dJ4",
+      "author": "That Office Guy",
+      "level": 2
+    },
+    {
+      "title": "How to use Reference Images & Image Weights --iw MidJourney AI command [AI Art Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-AtYypAdV-I",
+      "author": "cyankatana",
+      "level": 2
+    },
+    {
+      "title": "Humanitariansai/Midjourney-Prompt-Patterns: Midjourney Prompt Patterns",
+      "type": "Repo",
+      "url": "https://github.com/Humanitariansai/Midjourney-Prompt-Patterns",
+      "author": "Humanitariansai",
+      "level": 1
+    },
+    {
+      "title": "Master Midjourney Styles: Prompting, SREF Codes, Moodboards & Style Consistency",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=mNq5HqjrToM",
+      "author": "AI Creative Tools - Practical AI",
+      "level": 2
+    },
+    {
+      "title": "Midjourney - How to Create Consistent Characters with a Reference Image",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=pWG1oW0Qlk4",
+      "author": "Photo Blue",
+      "level": 2
+    },
+    {
+      "title": "Midjourney AI Product Photography | Photoshop Generative Fill AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=KRB0OG_n0xY",
+      "author": "Stancy Nova Photography",
+      "level": 3
+    },
+    {
+      "title": "Midjourney Architectural Design (Interior / Exterior)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=sbdAc25X26M",
+      "author": "SynthArch",
+      "level": 3
+    },
+    {
+      "title": "Midjourney COMPOSITION Prompts Phrases & Tips (for Image Layouts)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=10ADJQ4h5LY",
+      "author": "Wade McMaster - Creator Impact",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Image Editing is Finally here - Vary Region Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BDDRkh7hfhk",
+      "author": "Howfinity",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Logo Design: Prompts & Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eTgkOXV-MLg",
+      "author": "Wade McMaster - Creator Impact",
+      "level": 1
+    },
+    {
+      "title": "Prompt Basics - Midjourney",
+      "type": "Course",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics",
+      "author": "Midjourney",
+      "level": 1
+    },
+    {
+      "title": "The COMPLETE Midjourney Guide for Landscape Architects and Urban Designers (Become a PRO!)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=0pBzPphkPj8",
+      "author": "Design It Green",
+      "level": 1
+    },
+    {
+      "title": "A Story Creator's Guide to Midjourney AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=AKa0w8IC1Y0",
+      "author": "Evan Ezquer | AI Filmmaker",
+      "level": 3
+    },
+    {
+      "title": "MIdjourney Watercolor Prompt",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9QqP1ITx750",
+      "author": "TrevorsTake",
+      "level": 2
+    },
+    {
+      "title": "5 steps to generate consistent brand images with Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2RD3FP5iWJY",
+      "author": "How I AI",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Beginner Guide - Full Beginners Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6VYb_Usho90",
+      "author": "P A N T E R",
+      "level": 1
+    },
+    {
+      "title": "Design and Mockup Posters to Sell with Midjourney and ChatGPT!! [ AI Tutorial ]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=YCxljECe0I8",
+      "author": "Jam Design",
+      "level": 2
+    },
+    {
+      "title": "How to Character Design in Midjourney AI [Prompt Crafting Tutorial] - Ep.2",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Xs1IS6sO3MI",
+      "author": "cyankatana",
+      "level": 2
+    },
+    {
+      "title": "How to Create Seamless Patterns in Midjourney! (Full Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_7u3k6KM5gw",
+      "author": "AI Foundations",
+      "level": 1
+    },
+    {
+      "title": "Using Midjourney for Fashion Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=6s5A1njCm3U",
+      "author": "Brig Tutorials",
+      "level": 1
+    },
+    {
+      "title": "How To Make INSANE Cover Art IN MINUTES! (Midjourney V4)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=WA3SZ5ZfuLU",
+      "author": "Sarah2ill",
+      "level": 1
+    },
+    {
+      "title": "Design Posters in Midjourney (Perfect for Print on demand)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=SCF_JIK6Nd0",
+      "author": "AI Samson",
+      "level": 2
+    },
+    {
+      "title": "How to Create Realistic Images in Midjourney",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=3s0Oubupl78",
+      "author": "That Office Guy",
+      "level": 2
+    },
+    {
+      "title": "How to Use Midjourney for Icon Design",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EE6Btg_VwuM",
+      "author": "Brig Tutorials",
+      "level": 2
+    },
+    {
+      "title": "Exploring Fashion, Colors & Styling in Midjourney! - Ai Photography Prompt Guide",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=zg3opvRjm6A",
+      "author": "Tao Prompts",
+      "level": 2
+    },
+    {
+      "title": "Midjourney MOODBOARD Deep Dive | Better than SREF? | Complete Guide & Advanced Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=h_LU6cN7JpI",
+      "author": "Woollyfern",
+      "level": 2
+    },
+    {
+      "title": "Creating Stunning Isometrics with Midjourney for Architecture and Design - Steal my prompt!",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=8IWu4ER5MkI",
+      "author": "Danny Loza",
+      "level": 2
+    },
+    {
+      "title": "Level Up Your Prompts in Midjourney V6! - Generate Better Ai Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=B1hOFU-Wzf8",
+      "author": "Tao Prompts",
+      "level": 1
+    },
+    {
+      "title": "A developer's guide to Imagen 3 on Vertex AI | Google Cloud Blog",
+      "type": "Course",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/a-developers-guide-to-imagen-3-on-vertex-ai?hl=en",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Gen-4 Image Prompting Guide - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/35694045317139-Gen-4-Image-Prompting-Guide",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Create useful visuals with ChatGPT-and a cheat sheet to get started - Blog | OpenAI Academy",
+      "type": "Article",
+      "url": "https://academy.openai.com/public/clubs/government/blogs/create-useful-visuals-with-chatgpt-and-a-cheat-sheet-to-get-started",
+      "author": "OpenAI Academy",
+      "level": 1
+    },
+    {
+      "title": "Creating with Gen-4 Image References - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/40042718905875",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Creating with Gen-4 Image - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/37053594806419",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Insert objects into an image using inpaint | Generative AI on Vertex AI | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-insert-objects",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Image generation | OpenAI API",
+      "type": "Docs",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Remove objects from an image using inpaint | Generative AI on Vertex AI | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-remove-objects",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Replace the background of an image | Generative AI on Vertex AI | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-product-image",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Style Reference - Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32180011136653-Style-Reference",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Midjourney v5.1 Prompt Tutorial - Photography Style",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=w46nfvD_su0",
+      "author": "Alie Jules",
+      "level": 1
+    },
+    {
+      "title": "Introduction · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/diffusion-course/en/unit3/2",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "How to Make COMICS in Midjourney | And Fix Them When They Go Wrong | V8.1 Tips",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=fDcqA1gTLAo",
+      "author": "Woollyfern",
+      "level": 2
+    },
+    {
+      "title": "Midjourney Multi Prompts Tutorial - Advanced Technique - Beginner Friendly - Prompts Shared",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=EZh-nzHNb44",
+      "author": "Alie Jules",
+      "level": 3
+    },
+    {
+      "title": "Multi-Prompts & Weights – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32658968492557",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Image Evals for Image Generation and Editing Use Cases",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/evals/imagegen_evals/readme",
+      "author": "OpenAI",
+      "level": 3
+    },
+    {
+      "title": "Generate Images Using Canvas Inpainting",
+      "type": "Docs",
+      "url": "https://docs.leonardo.ai/docs/generate-images-using-canvas-inpainting",
+      "author": "Leonardo AI",
+      "level": 2
+    },
+    {
+      "title": "Personalization – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32433330574221",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Creating images - Resource | OpenAI Academy",
+      "type": "Docs",
+      "url": "https://academy.openai.com/public/clubs/work-users-ynjqu/resources/creating-images",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Getting Started Guide – Midjourney",
+      "type": "Course",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide/",
+      "author": "Midjourney",
+      "level": 1
+    },
+    {
+      "title": "Edit images with Gemini  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/multimodal/gemini-edit-images",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Rotate objects and adjust field of view | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/edit-images/rotate-objects-to-view-new-angles.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Learning-Prompt/docs/midjourney-learning-path.md at main · thinkingjimmy/Learning-Prompt · GitHub",
+      "type": "Docs",
+      "url": "https://github.com/thinkingjimmy/Learning-Prompt/blob/main/docs/midjourney-learning-path.md",
+      "author": "thinkingjimmy",
+      "level": 1
+    },
+    {
+      "title": "Modifying Your Creations – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329329805581",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Edit Model – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/48495453462797",
+      "author": "Midjourney",
+      "level": 2
+    },
+    {
+      "title": "Creating on Web – Midjourney",
+      "type": "Docs",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33390732264589",
+      "author": "Midjourney",
+      "level": 1
+    },
+    {
+      "title": "Expand the content of an image using outpaint  |  Generative AI on Vertex AI  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/edit-outpainting",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "FLUX.1 Fill [pro] - Black Forest Labs",
+      "type": "Docs",
+      "url": "https://docs.bfl.ai/flux_1_fill",
+      "author": "Black Forest Labs",
+      "level": 2
+    },
+    {
+      "title": "Studio | Ideogram Docs",
+      "type": "Docs",
+      "url": "https://docs.ideogram.ai/edit/studio",
+      "author": "Ideogram",
+      "level": 2
     }
   ]
 }

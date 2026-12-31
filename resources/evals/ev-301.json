@@ -870,6 +870,111 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/d52ae52af3e3fcf1266fb1f282fd7206-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Fairness Indicators on TF-Hub Text Embeddings | Responsible AI Toolkit | TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_on_TF_Hub_Text_Embeddings",
+      "author": "TensorFlow",
+      "level": 3
+    },
+    {
+      "title": "Tutorial - Addressing Bias and Fairness in Machine Learning: A Practical Guide and Hands-on Tutorial | Dealing with Bias and Fairness in Building Data Science/ML/AI Systems",
+      "type": "Course",
+      "url": "https://dssg.github.io/fairness_tutorial/",
+      "author": "Data Science for Social Good",
+      "level": 3
+    },
+    {
+      "title": "NIST AI RMF Playbook: Govern",
+      "type": "Docs",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/govern/",
+      "author": "NIST",
+      "level": 2
+    },
+    {
+      "title": "Performing a Fairness Assessment",
+      "type": "Docs",
+      "url": "https://fairlearn.org/main/user_guide/assessment/perform_fairness_assessment.html",
+      "author": "Fairlearn contributors",
+      "level": 2
+    },
+    {
+      "title": "FaceSSD Fairness Indicators Example Colab | Responsible AI Toolkit | TensorFlow",
+      "type": "Course",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Facessd_Fairness_Indicators_Example_Colab",
+      "author": "TensorFlow",
+      "level": 3
+    },
+    {
+      "title": "Quick start: Evaluate a machine learning model | IBM watsonx.ai and watsonx.governance 2.3.x | IBM Documentation",
+      "type": "Course",
+      "url": "https://www.ibm.com/docs/en/watsonx/w-and-w/2.3.x?topic=ai-evaluate-machine-learning-model",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "Tutorial to the fairness R package",
+      "type": "Docs",
+      "url": "https://cran.r-project.org/web/packages/fairness/vignettes/fairness.html",
+      "author": "CRAN",
+      "level": 2
+    },
+    {
+      "title": "Assess AI Systems and Make Data-Driven Decisions with Azure Machine Learning Responsible AI Dashboard - Azure Machine Learning | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/train-model-debug-with-responsible-ai-dashboard-azure-machine-learning/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Implement Differential Privacy with TensorFlow Privacy  |  Responsible AI Toolkit",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/privacy/tutorials/classification_privacy",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Pandas DataFrame to Fairness Indicators Case Study  |  Responsible AI Toolkit  |  TensorFlow",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_Pandas_Case_Study",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Mitigations — Fairlearn 0.13.0 documentation",
+      "type": "Docs",
+      "url": "https://fairlearn.org/v0.13/user_guide/mitigation/index.html",
+      "author": "Fairlearn",
+      "level": 2
+    },
+    {
+      "title": "Measure\n\n\n      \n  \n  - AIRC",
+      "type": "Docs",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/measure/",
+      "author": "NIST",
+      "level": 3
+    },
+    {
+      "title": "Introduction to Fairness Indicators  |  Responsible AI Toolkit  |  TensorFlow",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_Example_Colab",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "TensorFlow Constrained Optimization Example Using CelebA Dataset  |  Responsible AI Toolkit",
+      "type": "Docs",
+      "url": "https://www.tensorflow.org/responsible_ai/fairness_indicators/tutorials/Fairness_Indicators_TFCO_CelebA_Case_Study",
+      "author": "TensorFlow",
+      "level": 2
+    },
+    {
+      "title": "Manage\n\n\n      \n  \n  - AIRC",
+      "type": "Docs",
+      "url": "https://airc.nist.gov/airmf-resources/playbook/manage/",
+      "author": "NIST",
+      "level": 2
     }
   ]
 }

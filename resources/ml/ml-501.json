@@ -29485,6 +29485,237 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/72462f451057f9e782af2c3c04c5a4b0-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "A Closer Look at Few-shot Classification Again",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/luo23e.html",
+      "author": "Proceedings of Machine Learning Research",
+      "level": 3
+    },
+    {
+      "title": "Bigger, Better, Faster: Human-level Atari with human-level efficiency",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/schwarzer23a.html",
+      "author": "Proceedings of Machine Learning Research",
+      "level": 4
+    },
+    {
+      "title": "Large Language Models Can Be Easily Distracted by Irrelevant Context",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/shi23a.html",
+      "author": "Proceedings of Machine Learning Research",
+      "level": 3
+    },
+    {
+      "title": "Measuring the Impact of Programming Language Distribution",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/orlanski23a.html",
+      "author": "Proceedings of Machine Learning Research",
+      "level": 3
+    },
+    {
+      "title": "On Pitfalls of Test-Time Adaptation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/zhao23d.html",
+      "author": "Proceedings of Machine Learning Research",
+      "level": 3
+    },
+    {
+      "title": "Graphically Structured Diffusion Models",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/weilbach23a.html",
+      "author": "PMLR",
+      "level": 4
+    },
+    {
+      "title": "Does a Neural Network Really Encode Symbolic Concepts?",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v202/li23at.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/huang24y.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Craftax: A Lightning-Fast Benchmark for Open-Ended Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/matthews24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/saad-falcon24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Improving Computational Complexity in Statistical Models with Local Curvature Information",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/akbarian24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Repoformer: Selective Retrieval for Repository-Level Code Completion",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/wu24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "tinyBenchmarks: evaluating LLMs with fewer examples",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/maia-polo24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Residual Quantization with Implicit Neural Codebooks",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/huijben24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Adaptively Perturbed Mirror Descent for Learning in Games",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/abe24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Bayesian Uncertainty for Gradient Aggregation in Multi-Task Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/achituve24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "AttnLRP: Attention-Aware Layer-Wise Relevance Propagation for Transformers",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/achtibat24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "A Unified Framework for Learning with Nonlinear Model Classes from Arbitrary Linear Samples",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/adcock24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "BeigeMaps: Behavioral Eigenmaps for Reinforcement Learning from Images",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/adhikary24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Discovering Bias in Latent Space: An Unsupervised Debiasing Approach",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/adila24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Optimal Coresets for Low-Dimensional Geometric Median",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/afshani24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "REST: Efficient and Accelerated EEG Seizure Analysis through Residual State Updates",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/afzal24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Learning to Play Atari in a World of Tokens",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/agarwal24b.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Improved Differentially Private and Lazy Online Convex Optimization: Lower Regret without Smoothness Requirements",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/agarwal24d.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "The Non-linear $F$-Design and Applications to Interactive Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/agarwal24e.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "ACPO: A Policy Optimization Algorithm for Average MDPs with Constraints",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/agnihotri24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Policy Evaluation for Variance in Average Reward Reinforcement Learning",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/agrawal24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Unmasking Vulnerabilities: Cardinality Sketches under Adaptive Inputs",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ahmadian24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "How to Escape Sharp Minima with Random Perturbations",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ahn24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Understanding Adam Optimizer via Online Learning of Updates: Adam is FTRL in Disguise",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ahn24b.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Not all distributional shifts are equal: Fine-grained robust conformal inference",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/ai24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Triple Changes Estimator for Targeted Policies",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/akbari24a.html",
+      "author": "PMLR",
+      "level": 3
+    },
+    {
+      "title": "Learning Mixtures of Gaussian Processes through Random Projection",
+      "type": "Paper",
+      "url": "https://proceedings.mlr.press/v235/akeweje24a.html",
+      "author": "PMLR",
+      "level": 3
     }
   ]
 }

@@ -1074,6 +1074,76 @@
       "type": "Article",
       "url": "https://dev.to/behruamm/how-i-built-a-magic-move-animation-engine-for-excalidraw-from-scratch-published-4lmp",
       "author": "Behram"
+    },
+    {
+      "title": "Animations | web.dev",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/animations",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "ScrollTrigger",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/Plugins/ScrollTrigger/",
+      "author": "GSAP",
+      "level": 2
+    },
+    {
+      "title": "Timeline | GSAP | Docs & Learning",
+      "type": "Docs",
+      "url": "https://gsap.com/docs/v3/GSAP/Timeline/",
+      "author": "GreenSock",
+      "level": 2
+    },
+    {
+      "title": "Using the Web Animations API",
+      "type": "Docs",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API/Using_the_Web_Animations_API",
+      "author": "MDN contributors",
+      "level": 2
+    },
+    {
+      "title": "Building a Scrollable and Draggable Timeline with GSAP | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2022/01/03/building-a-scrollable-and-draggable-timeline-with-gsap/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "How to Animate WebGL Shaders with GSAP: Ripples, Reveals, and Dynamic Blur Effects | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2025/10/08/how-to-animate-webgl-shaders-with-gsap-ripples-reveals-and-dynamic-blur-effects/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "Creating Scroll-Driven SVG Map Animations with GSAP | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2026/05/21/creating-scroll-driven-svg-map-animations-with-gsap/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "Made With Gsap: Building a Fun Gravity-Based Mouse Trail | Codrops",
+      "type": "Course",
+      "url": "https://tympanus.net/codrops/2026/05/20/made-with-gsap-building-a-fun-gravity-based-mouse-trail/",
+      "author": "Codrops",
+      "level": 3
+    },
+    {
+      "title": "Transitions  |  web.dev",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/transitions",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "View transitions for single page applications  |  web.dev",
+      "type": "Course",
+      "url": "https://web.dev/learn/css/view-transitions-spas",
+      "author": "Google",
+      "level": 2
     }
   ]
 }

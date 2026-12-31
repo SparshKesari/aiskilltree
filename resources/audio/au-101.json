@@ -1722,6 +1722,167 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=eFNGHfGfItw",
       "author": "ChillPanic"
+    },
+    {
+      "title": "Create Music with Your Own Audio | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10754328-create-music-with-your-own-audio",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Can I replace a section of a song?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/3271873",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "Create a Song with Your Own Lyrics | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10716221-create-a-song-with-your-own-lyrics",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Extend Your Song | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10732568-extend-your-song",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "How do I get stems?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/13925185",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "Remixing Your Music | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/10694179-remixing-your-music",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Styles | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/11003046-styles",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "How to Use: Audio Uploads",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/6141569",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "Sessions: Udio's timeline editing view | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/11649525-sessions-udio-s-timeline-editing-view",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "Level up your creations with 'guidance tags' | Udio Help Center",
+      "type": "Docs",
+      "url": "https://help.udio.com/en/articles/11166249-level-up-your-creations-with-guidance-tags",
+      "author": "Udio",
+      "level": 2
+    },
+    {
+      "title": "What is a Cover?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/2872257",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "What are Personas?",
+      "type": "Docs",
+      "url": "https://help.suno.com/en/articles/3484161-what-are-personas",
+      "author": "Suno",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ouic/musicgen_InspireMusic: InspireMusic: A Unified Framework for Music, Song, Audio Generation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ouic/musicgen_InspireMusic",
+      "author": "ouic",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ACE-Music/ACE-Step-1.5: The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ACE-Music/ACE-Step-1.5",
+      "author": "ACE-Music",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Stability-AI/stable-audio-2-demo · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-2-demo",
+      "author": "Stability-AI",
+      "level": 2
+    },
+    {
+      "title": "GitHub - 302ai/302_music_generator: 🎼🤖 302 AI Music Generator 🚀✨ · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/302ai/302_music_generator",
+      "author": "302ai",
+      "level": 2
+    },
+    {
+      "title": "GitHub - aws-samples/inference-audiocraft-musicgen-on-amazon-sagemaker: Deploy Audiocraft Musicgen on Amazon SageMaker using SageMaker Endpoints for Async Inference. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/aws-samples/inference-audiocraft-musicgen-on-amazon-sagemaker",
+      "author": "aws-samples",
+      "level": 2
+    },
+    {
+      "title": "GitHub - Stability-AI/stable-audio-open-demo · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-open-demo",
+      "author": "Stability-AI",
+      "level": 2
+    },
+    {
+      "title": "GitHub - sakemin/musicgen-remixer: process breakdown of MusicGen Remixer, by calling separate Replicate API calls and processing the outputs of the API calls. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sakemin/musicgen-remixer",
+      "author": "sakemin",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gabotechs/MusicGPT: Generate music based on natural language prompts using LLMs running locally · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gabotechs/MusicGPT",
+      "author": "gabotechs",
+      "level": 2
+    },
+    {
+      "title": "GitHub - BluEyeNick/Simple-MusicGen-Colab: Making a simplified MusicGen Colab project. it only requires to run one cell and should handle most errors. it uses forms so its very simple to use. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/BluEyeNick/Simple-MusicGen-Colab",
+      "author": "BluEyeNick",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gaetano-signorelli/Diffusion-Music-Composer: A diffusion model trained to generate musical pieces using the MIDI format. It introduces a pitch encoding based on frequencies, a multi-instruments-oriented model and a lightweight music-adapted version of the U-Net. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gaetano-signorelli/Diffusion-Music-Composer",
+      "author": "gaetano-signorelli",
+      "level": 2
+    },
+    {
+      "title": "GitHub - YatingMusic/MusiConGen · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/YatingMusic/MusiConGen",
+      "author": "YatingMusic",
+      "level": 2
     }
   ]
 }

@@ -7149,6 +7149,510 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=OTLxMmrMyYo",
       "author": "Tube Wealth"
+    },
+    {
+      "title": "Automate video creation in n8n with the official Shotstack node - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/n8n-video-automation/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Automated video editing with Shotstack Workflows using Webhooks - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automated-video-creation-webhooks/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Automatically turn images into a slideshow video using Node.js - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/turn-images-into-slideshow-video-nodejs/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Batch edit videos of different sizes and lengths with Python - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/batch-edit-videos-different-sizes-python/",
+      "author": "Shotstack",
+      "level": 3
+    },
+    {
+      "title": "binitutor/PythonVideoProcessing-MoviePy",
+      "type": "Repo",
+      "url": "https://github.com/binitutor/PythonVideoProcessing-MoviePy",
+      "author": "binitutor",
+      "level": 2
+    },
+    {
+      "title": "Create tutorial videos from documentation URLs with Claude, Google TTS, Remotion and YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/12515-create-tutorial-videos-from-documentation-urls-with-claude-google-tts-remotion-and-youtube/",
+      "author": "Oneclick AI Squad",
+      "level": 3
+    },
+    {
+      "title": "Generate YouTube Shorts using an API - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/generate-youtube-shorts-api/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Quick presentation - MoviePy documentation",
+      "type": "Course",
+      "url": "https://zulko.github.io/moviepy/getting_started/quick_presentation.html",
+      "author": "MoviePy",
+      "level": 2
+    },
+    {
+      "title": "Render your first video with the Shotstack API - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/render-your-first-video-shotstack-api/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Sample API Requests | YouTube Analytics and Reporting APIs | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/youtube/analytics/sample-requests",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Sample API Requests | YouTube Data API | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/youtube/data/sample_requests",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "YouTube Analytics Service | Apps Script | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/apps-script/advanced/youtube-analytics",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Quick Start Guide | OBS",
+      "type": "Course",
+      "url": "https://obsproject.com/kb/Quick-Start-Guide",
+      "author": "OBS Project",
+      "level": 1
+    },
+    {
+      "title": "Try basic editing techniques in Premiere Pro | Premiere",
+      "type": "Course",
+      "url": "https://helpx.adobe.com/ee/premiere-pro/how-to/edit-videos.html",
+      "author": "Adobe",
+      "level": 1
+    },
+    {
+      "title": "Build a video clipping pipeline with the Shotstack API - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/video-clipping-api-pipeline/",
+      "author": "Shotstack",
+      "level": 3
+    },
+    {
+      "title": "How to Automate Video Creation with n8n - Creatomate",
+      "type": "Course",
+      "url": "https://creatomate.com/blog/how-to-automate-video-creation-with-n8n",
+      "author": "Creatomate",
+      "level": 2
+    },
+    {
+      "title": "Open captions vs closed captions: how to make both in Python - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/open-captions-vs-closed-captions/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Build an AI video summarizer app using ChatGPT - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ai-video-summarizer-chatgpt-api/",
+      "author": "Shotstack",
+      "level": 3
+    },
+    {
+      "title": "Create faceless YouTube shorts with Zvid, ElevenLabs and OpenRouter | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/19628-create-faceless-youtube-shorts-with-zvid-elevenlabs-and-openrouter/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Generate daily YouTube Shorts with OpenAI, Seedance 2.5 via Yir | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/24698-generate-daily-youtube-shorts-with-openai-seedance-25-via-yir/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Automate video creation from voice input with HeyGen, GPT-5 & social publishing | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/7772-automate-video-creation-from-voice-input-with-heygen-gpt-5-and-social-publishing/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Generate SRT and VTT subtitles using an API - Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/generate-srt-vtt-subtitles-api/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Generate short-form social videos with Claude, ElevenLabs, Creatomate and Google Drive | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/15832-generate-short-form-social-videos-with-claude-elevenlabs-creatomate-and-google-drive/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Generate short-form clips from YouTube videos with GPT-4o, Grok & Airtable | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/11645-generate-short-form-clips-from-youtube-videos-with-gpt-4o-grok-and-airtable/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Generate YouTube Shorts with Veo 3.1 and GenMagic, review by email, publish to YouTube | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/22281-generate-youtube-shorts-with-veo-31-and-genmagic-review-by-email-publish-to-youtube/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Create faceless YouTube Shorts with OpenAI and Orshot for YouTube | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/20025-create-faceless-youtube-shorts-with-openai-and-orshot-for-youtube/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Generate YouTube shorts from prompts with OpenAI, ElevenLabs and Pexels | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/16419-generate-youtube-shorts-from-prompts-with-openai-elevenlabs-and-pexels/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "ansumanYm/Youtube-channel-Analysis-Dashboard",
+      "type": "Course",
+      "url": "https://github.com/ansumanYm/Youtube-channel-Analysis-Dashboard",
+      "author": "ansumanYm",
+      "level": 2
+    },
+    {
+      "title": "Build a Make scenario for video automation with Shotstack — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/make-scenario-video-automation/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to Use FFMpeg to Add Subtitles to Videos | Cloudinary",
+      "type": "Course",
+      "url": "https://cloudinary.com/guides/video-effects/ffmpeg-subtitles",
+      "author": "Cloudinary",
+      "level": 2
+    },
+    {
+      "title": "Dub a video into 29 languages automatically with n8n — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/dub-video-n8n/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Create faceless videos with Gemini, ElevenLabs, Leonardo AI & Shotstack | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/6014-create-faceless-videos-with-gemini-elevenlabs-leonardo-ai-and-shotstack/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Standard Recording Output Guide | OBS",
+      "type": "Course",
+      "url": "https://obsproject.com/kb/standard-recording-output-guide",
+      "author": "OBS Project",
+      "level": 1
+    },
+    {
+      "title": "Create daily AI news YouTube Shorts with Groq, VoiceRSS, Pexels and Shotstack | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/16201-create-daily-ai-news-youtube-shorts-with-groq-voicerss-pexels-and-shotstack/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "How to make AI product videos from Google Sheets with n8n — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/ai-product-video-n8n/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Trim a video using the Edit API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/trim-video-api/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Resumable Uploads  |  YouTube Data API  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/youtube/data/guides/using_resumable_upload_protocol",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Search for exact moments in videos with Azure AI Video Indexer | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/azure-video-indexer/video-indexer-search",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Create faceless vertical Shorts with OpenAI Sora 2, PostWire, and Sheets | n8n workflow template",
+      "type": "Repo",
+      "url": "https://n8n.io/workflows/20581-create-faceless-vertical-shorts-with-openai-sora-2-postwire-and-sheets/",
+      "author": "n8n community",
+      "level": 2
+    },
+    {
+      "title": "Create & publish affiliate product videos with Sora-2, GPT & YouTube | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10372-create-and-publish-affiliate-product-videos-with-sora-2-gpt-and-youtube/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "How to make year in review videos for every customer with n8n — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/year-in-review-video-n8n/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to make an animated map video with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/animated-map-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to create a video collage with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/create-video-collage-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Text animation for video with Python: typewriter effect and more — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/text-animation-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to make faceless videos with AI and n8n — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/faceless-videos-n8n/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to remove silence from a video with Python and FFmpeg — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/remove-silence-from-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to make real estate videos with n8n — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/real-estate-video-n8n/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to add a freeze frame to a video with Python (and FFmpeg) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/freeze-frame-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to loop a video with Python (and FFmpeg) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/loop-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to blur or pixelate a video with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/blur-pixelate-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to split a video into parts with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/split-video-into-parts-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to reverse a video with Python (and FFmpeg) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/reverse-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Automate After Effects templates with Lottie and the Shotstack API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/automate-after-effects-templates/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to flip or mirror a video with Python (and FFmpeg) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/flip-mirror-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to convert MP3 to MP4 with Python (audio plus an image) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/convert-mp3-to-mp4-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to make a lyric video with Python (karaoke style) — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/make-lyric-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to add cinematic bars to a video with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/add-cinematic-bars-to-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to create a boomerang video with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/create-boomerang-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to make rolling credits for a video with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/rolling-credits-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to add an animated progress bar to a video in Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/add-progress-bar-to-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Create a bar chart race video from a CSV with Python — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/bar-chart-race-csv-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to speed ramp a video with Python and the Shotstack API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/speed-ramp-video-python/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Automate audio ducking with Python and the Shotstack API — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/audio-ducking-api/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "How to use ffprobe to read video metadata — Shotstack",
+      "type": "Course",
+      "url": "https://shotstack.io/learn/how-to-use-ffprobe/",
+      "author": "Shotstack",
+      "level": 2
+    },
+    {
+      "title": "Generate faceless short videos from Google Sheets with OpenAI and Rendley | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/20878-generate-faceless-short-videos-from-google-sheets-with-openai-and-rendley/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Create daily faceless YouTube Shorts with Groq, SamAutomation and Google Sheets | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/16358-create-daily-faceless-youtube-shorts-with-groq-samautomation-and-google-sheets/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Generate AI videos with OpenAI Sora 2 & Google Veo 3.1 via parallel processing | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/10350-generate-ai-videos-with-openai-sora-2-and-google-veo-31-via-parallel-processing/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Fully automated AI video generation & multi-platform publishing | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/3442-fully-automated-ai-video-generation-and-multi-platform-publishing/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Create and schedule Veo 3.1 social videos with OpenAI, fal.ai and PostSyncer | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/24730-create-and-schedule-veo-31-social-videos-with-openai-falai-and-postsyncer/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Turn long videos into social shorts with RenderIO and OpenAI | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/15132-turn-long-videos-into-social-shorts-with-renderio-and-openai/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Generate faceless video scripts from a topic with Gemini or Claude Haiku | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/17408-generate-faceless-video-scripts-from-a-topic-with-gemini-or-claude-haiku/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Turn ideas into movies with DeepSeek, RunwayML, ElevenLabs & Creatomate | n8n workflow template",
+      "type": "Course",
+      "url": "https://n8n.io/workflows/8222-turn-ideas-into-movies-with-deepseek-runwayml-elevenlabs-and-creatomate/",
+      "author": "n8n",
+      "level": 2
     }
   ]
 }

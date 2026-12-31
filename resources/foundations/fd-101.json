@@ -1858,6 +1858,153 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=PKFBwzcOjvk",
       "author": "Simplilearn"
+    },
+    {
+      "title": "Lecture 0 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/0/",
+      "author": "Harvard CS50",
+      "level": 1
+    },
+    {
+      "title": "Lecture 4 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/4/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Lecture 4: Search: Depth-First, Hill Climbing, Beam",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-4-search-depth-first-hill-climbing-beam/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Lecture 5: Search: Optimal, Branch and Bound, A*",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-5-search-optimal-branch-and-bound-a/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Practical Deep Learning for Coders - 1: Getting started",
+      "type": "Course",
+      "url": "https://course.fast.ai/Lessons/lesson1",
+      "author": "fast.ai",
+      "level": 2
+    },
+    {
+      "title": "AI fluency: Explore responsible AI",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/responsible-ai/",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Introduction to Large Language Models",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/llm/index",
+      "author": "Google for Developers",
+      "level": 3
+    },
+    {
+      "title": "Lecture 6: Search: Games, Minimax, and Alpha-Beta",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-6-search-games-minimax-and-alpha-beta/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Lecture 8: Constraints: Search, Domain Reduction",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/lecture-8-constraints-search-domain-reduction/",
+      "author": "MIT OpenCourseWare",
+      "level": 2
+    },
+    {
+      "title": "Lecture 1 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/1/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "1.4 Informed Search | Introduction to Artificial Intelligence",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/informed.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Lecture 2 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/2/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "What is Machine Learning?",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/intro-to-ml/what-is-ml",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "A First Neural Network",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/DPE/tp-il-neural-net-intro-first",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Lecture 5 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/5/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "Lecture 6 - CS50's Introduction to Artificial Intelligence with Python",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/ai/notes/6/",
+      "author": "Harvard University",
+      "level": 2
+    },
+    {
+      "title": "4.2 Solving Markov Decision Processes | Introduction to Artificial Intelligence",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/solve.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Embeddings: Interactive exercises  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/embeddings/interactive-exercises",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "5.1 Reinforcement Learning | Introduction to Artificial Intelligence",
+      "type": "Course",
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html",
+      "author": "UC Berkeley",
+      "level": 2
+    },
+    {
+      "title": "Datasets, generalization, and overfitting  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/overfitting",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Classification  |  Machine Learning  |  Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/machine-learning/crash-course/classification",
+      "author": "Google",
+      "level": 2
     }
   ]
 }

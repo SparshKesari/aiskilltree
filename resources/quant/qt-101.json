@@ -1986,6 +1986,279 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=8V8BfF0dJzo",
       "author": "Jian Ouyang"
+    },
+    {
+      "title": "10. LLN and CLT - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/lln_clt.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "2 Time series graphics - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/graphics.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "2. Long-Run Growth - A First Course in Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/long_run_growth.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "Pandas for Panel Data",
+      "type": "Course",
+      "url": "https://python.quantecon.org/pandas_panel.html",
+      "author": "Thomas J. Sargent and John Stachurski, QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "Price Level Histories",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/inflation_history.html",
+      "author": "Thomas J. Sargent and John Stachurski, QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "52. Finite Markov Chains - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/finite_markov.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "6. Probability Distributions - A First Course in Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/prob_dist.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "4 Time series features - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/features.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "59. A First Look at the Kalman Filter - Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/kalman.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "3 Time series decomposition - Forecasting: Principles and Practice",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/decomposition.html",
+      "author": "Rob J Hyndman, George Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "29. Likelihood Ratio Processes and Bayesian Learning — Intermediate Quantitative Economics with Python",
+      "type": "Course",
+      "url": "https://python.quantecon.org/likelihood_bayes.html",
+      "author": "QuantEcon",
+      "level": 3
+    },
+    {
+      "title": "6 Judgmental forecasts",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/judgmental.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "10 Dynamic regression models",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/dynamic-regression.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "11 Forecasting hierarchical and grouped time series",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/hierarchical-forecasting.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "13 Some practical forecasting issues",
+      "type": "Course",
+      "url": "https://otexts.com/fpp3/practical.html",
+      "author": "Hyndman and Athanasopoulos",
+      "level": 2
+    },
+    {
+      "title": "5. Singular Value Decomposition (SVD) #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/svd_intro.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "12. Multivariate Hypergeometric Distribution #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/multi_hyper.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "13. Multivariate Normal Distribution #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/multivariate_normal.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "19. Posterior Distributions for AR(1) Parameters #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/ar1_bayes.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "20. Forecasting an AR(1) Process #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/ar1_turningpts.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "41. Approximation Errors in Time Series Models #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/approximation_errors.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "50. Von Neumann Growth Model (and a Generalization) #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/von_neumann_model.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "51. Pareto Distributions and Aggregate Production Functions #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/houthakker_aggregation.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "58. Wealth Distribution Dynamics #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/wealth_dynamics.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "60. Another Look at the Kalman Filter #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/kalman_2.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "61. The Kalman Filter and Vector Autoregressions #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/kalman_filter_var.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "62. Vector Autoregressions for Subsets of Variables #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/var_subsets.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "67. Job Search III: Search with Separation and Markov Wages #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/mccall_model_with_sep_markov.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "130. Optimal Growth Under Uncertainty and Tobin’s q #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/optimal_growth_uncertainty.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "132. Markov Perfect Equilibrium #",
+      "type": "Course",
+      "url": "https://python.quantecon.org/markov_perf.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "7. Observed Distributions #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/observed_distributions.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "8. Fitting Distributions to Data #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/fitting_distributions.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "9. Bivariate Distributions #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/bivariate_dist.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "11. Heavy-Tailed Distributions #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/heavy_tails.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "12. Simple Linear Regression Model #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/simple_linear_regression.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "27. The Solow-Swan Growth Model #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/solow.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "40. Markov Chains: Basic Concepts #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/markov_chains_I.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "41. Markov Chains: Irreducibility and Ergodicity #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/markov_chains_II.html",
+      "author": "QuantEcon",
+      "level": 2
+    },
+    {
+      "title": "42. Univariate Time Series with Matrix Algebra #",
+      "type": "Course",
+      "url": "https://intro.quantecon.org/time_series_with_matrices.html",
+      "author": "QuantEcon",
+      "level": 2
     }
   ]
 }

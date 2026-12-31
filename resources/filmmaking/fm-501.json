@@ -3113,6 +3113,167 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/edbeca7811f9365c924c72a8a9bce83a-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "hpcaitech/Open-Sora: Open-Sora: Democratizing Efficient Video Production for All",
+      "type": "Repo",
+      "url": "https://github.com/hpcaitech/Open-Sora",
+      "author": "github.com",
+      "level": 3
+    },
+    {
+      "title": "Stability-AI/stable-audio-tools: Generative models for conditional audio generation",
+      "type": "Repo",
+      "url": "https://github.com/Stability-AI/stable-audio-tools",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "zai-org/CogVideo: text and image to video generation: CogVideoX (2024) and CogVideo (ICLR 2023)",
+      "type": "Repo",
+      "url": "https://github.com/zai-org/CogVideo",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "AILab-CVC/VideoCrafter: VideoCrafter2: Overcoming Data Limitations for High-Quality Video Diffusion Models",
+      "type": "Repo",
+      "url": "https://github.com/AILab-CVC/VideoCrafter",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "huggingface/parler-tts: Inference and training library for high-quality TTS models.",
+      "type": "Repo",
+      "url": "https://github.com/huggingface/parler-tts",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "jy0205/Pyramid-Flow: [ICLR 2025] Pyramidal Flow Matching for Efficient Video Generative Modeling",
+      "type": "Repo",
+      "url": "https://github.com/jy0205/Pyramid-Flow",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "LTX-Video · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/ltx_video",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "rhymes-ai/Allegro",
+      "type": "Repo",
+      "url": "https://github.com/rhymes-ai/Allegro",
+      "author": "Project authors",
+      "level": 3
+    },
+    {
+      "title": "SkyworkAI/SkyReels-V2: SkyReels-V2: Infinite-length Film Generative model",
+      "type": "Repo",
+      "url": "https://github.com/SkyworkAI/SkyReels-V2",
+      "author": "Skywork AI",
+      "level": 2
+    },
+    {
+      "title": "declare-lab/tango: A family of diffusion models for text-to-audio generation.",
+      "type": "Repo",
+      "url": "https://github.com/declare-lab/tango",
+      "author": "Declare Lab",
+      "level": 2
+    },
+    {
+      "title": "Lightricks/LTX-2: Official Python inference and LoRA trainer package for the LTX-2 audio-video generative model.",
+      "type": "Repo",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "author": "Lightricks",
+      "level": 2
+    },
+    {
+      "title": "Text-to-Video Generation with AnimateDiff · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/animatediff",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Tencent-Hunyuan/HunyuanVideo-Avatar",
+      "type": "Repo",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar",
+      "author": "Tencent",
+      "level": 2
+    },
+    {
+      "title": "lllyasviel/FramePack: Lets make video diffusion practical!",
+      "type": "Repo",
+      "url": "https://github.com/lllyasviel/FramePack",
+      "author": "FramePack",
+      "level": 2
+    },
+    {
+      "title": "stepfun-ai/Step-Video-T2V",
+      "type": "Repo",
+      "url": "https://github.com/stepfun-ai/Step-Video-T2V",
+      "author": "StepFun",
+      "level": 2
+    },
+    {
+      "title": "haoheliu/AudioLDM2: Text-to-Audio/Music Generation",
+      "type": "Repo",
+      "url": "https://github.com/haoheliu/audioldm2",
+      "author": "Haohe Liu et al.",
+      "level": 2
+    },
+    {
+      "title": "GitHub - SonyResearch/MMAudio: [CVPR 2025] Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/SonyResearch/MMAudio",
+      "author": "Sony Research",
+      "level": 2
+    },
+    {
+      "title": "GitHub - open-mmlab/FoleyCrafter: [IJCV 2026] FoleyCrafter: Bring Silent Videos to Life with Lifelike and Synchronized Sounds. AI拟音大师，给你的无声视频添加生动而且同步的音效  😝 · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/open-mmlab/FoleyCrafter",
+      "author": "OpenMMLab",
+      "level": 2
+    },
+    {
+      "title": "audiocraft/docs/AUDIOGEN.md at main · facebookresearch/audiocraft · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/facebookresearch/audiocraft/blob/main/docs/AUDIOGEN.md",
+      "author": "Meta",
+      "level": 2
+    },
+    {
+      "title": "HunyuanVideo-1.5",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/hunyuan_video15",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Mochi 1 Preview",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/mochi",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Sana-Video",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/sana_video",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Wan-Animate-2",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/diffusers/en/api/pipelines/wan_animate_2",
+      "author": "Hugging Face",
+      "level": 2
     }
   ]
 }

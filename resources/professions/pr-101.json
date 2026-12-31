@@ -10283,6 +10283,692 @@
       "type": "Paper",
       "url": "https://proceedings.mlr.press/v235/chien24a.html",
       "author": "Isabel Chien"
+    },
+    {
+      "title": "Final Project - Technical Artifact + Field Guide",
+      "type": "Course",
+      "url": "https://clinicalai.guide/projects/final.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Homework 2 - Exploratory Data Analysis & Clinical Data",
+      "type": "Course",
+      "url": "https://clinicalai.guide/homeworks/hw2-eda/hw2-eda.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Homework 4 - Clinical ML Consultant",
+      "type": "Course",
+      "url": "https://clinicalai.guide/homeworks/hw4-ml/hw4-ml.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Homework 5 - Deep Learning for Medical Image Classification",
+      "type": "Course",
+      "url": "https://clinicalai.guide/homeworks/hw5-dl/hw5-dl.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Lecture 12: Machine Learning for Pathology",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-12-machine-learning-for-pathology/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 13: Machine Learning for Mammography",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-13-machine-learning-for-mammography/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 15: Causal Inference, Part 2",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-15-causal-inference-part-2/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 17: Reinforcement Learning, Part 2",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-17-reinforcement-learning-part-2/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 24: Robustness to Dataset Shift",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-24-robustness-to-dataset-shift/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 25: Interpretability",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-25-interpretability/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 3: Deep Dive Into Clinical Data",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-3-deep-dive-into-clinical-data/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 5: Risk Stratification, Part 2",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-5-risk-stratification-part-2/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 8: Natural Language Processing (NLP), Part 2",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-8-natural-language-processing-nlp-part-2/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Midterm Project",
+      "type": "Course",
+      "url": "https://clinicalai.guide/projects/midterm.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "3 Programming Fundamentals - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/02-programming.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "4 Statistics for Medical AI - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/03-statistics.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "5 Exploratory Data Analysis for Clinical AI - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/03b-eda-clinical-data.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "6 Classical Machine Learning - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/04-classical-ml.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "7 Deep Neural Networks & Backprop - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/05-deep-neural-networks.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "8 Convolutional Architectures for Medical Imaging - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/06-cnns-medical-imaging.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "9 Generative Models - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/07-generative-models.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Homework 3 - DICOM & Medical Imaging Fundamentals",
+      "type": "Course",
+      "url": "https://clinicalai.guide/homeworks/hw3-dicom/hw3-dicom.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Homework 6 - Clinical NLP & Large Language Models",
+      "type": "Course",
+      "url": "https://clinicalai.guide/homeworks/hw6-nlp/hw6-nlp.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Lecture 1: What Makes Healthcare Unique?",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-1-what-makes-healthcare-unique/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 2: Overview of Clinical Care",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-2-overview-of-clinical-care/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 4: Risk Stratification, Part 1",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-4-risk-stratification-part-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 6: Physiological Time-Series",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-6-physiological-time-series/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "LorenzoTarricone/Machine_Learning_For_Healthcare",
+      "type": "Repo",
+      "url": "https://github.com/LorenzoTarricone/Machine_Learning_For_Healthcare",
+      "author": "ETH Zurich",
+      "level": 3
+    },
+    {
+      "title": "MMIV-ML/ELMED219-2025: Artificial intelligence and computational medicine (ELMED219) - course material 2025",
+      "type": "Repo",
+      "url": "https://github.com/MMIV-ML/ELMED219-2025",
+      "author": "University of Bergen",
+      "level": 3
+    },
+    {
+      "title": "arvidl/medAI-hands-on",
+      "type": "Repo",
+      "url": "https://github.com/arvidl/medAI-hands-on",
+      "author": "Arvid Lundervold",
+      "level": 3
+    },
+    {
+      "title": "Preparing Data for Predictive Modelling | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_6",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "Prediction Modeling Methodology | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_8",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "Synthesis of Recommendations, Open Problems and the Study of BPs | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_18",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "10 Sequence Models & Transformers - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/08-sequence-transformers.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "11 Large Language Models in Medicine - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/09-llms-medicine.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "12 Prompt Engineering - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/10-prompt-engineering.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "15 Multimodal Pipelines - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/13-multimodal-pipelines.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Data Sources | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_1",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "19 Privacy & Federated Learning - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/17-privacy-federated.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Data at Scale | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_2",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "21 Regulation & Ethics - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/19-regulation-ethics.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Standards in Healthcare Data | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_3",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "Extracting Features from Time Series | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_7",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "Diving Deeper into Models | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_9",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "20 Fairness, Bias & Health Equity - The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/18-fairness-bias-equity.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Lecture 7: Natural Language Processing (NLP), Part 1",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-7-natural-language-processing-nlp-part-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "MPHY0041/tutorials/registration/readme.md at main · YipengHu/MPHY0041",
+      "type": "Course",
+      "url": "https://github.com/YipengHu/MPHY0041/blob/main/tutorials/registration/readme.md",
+      "author": "University College London",
+      "level": 3
+    },
+    {
+      "title": "Lecture 9: Translating Technology Into the Clinic",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-9-translating-technology-into-the-clinic/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 10: Application of Machine Learning to Cardiac Imaging",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-10-application-of-machine-learning-to-cardiac-imaging/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 11: Differential Diagnosis",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-11-differential-diagnosis/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 14: Causal Inference, Part 1",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-14-causal-inference-part-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 16: Reinforcement Learning, Part 1",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-16-reinforcement-learning-part-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "Lecture 18: Disease Progression Modeling and Subtyping, Part 1",
+      "type": "Video",
+      "url": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/lecture-18-disease-progression-modeling-and-subtyping-part-1/",
+      "author": "MIT OpenCourseWare",
+      "level": 3
+    },
+    {
+      "title": "MPHY0041/tutorials/classification/readme.md at main · YipengHu/MPHY0041",
+      "type": "Course",
+      "url": "https://github.com/YipengHu/MPHY0041/blob/main/tutorials/classification/readme.md",
+      "author": "University College London",
+      "level": 3
+    },
+    {
+      "title": "MPHY0041/tutorials/segmentation/readme.md at main · YipengHu/MPHY0041",
+      "type": "Course",
+      "url": "https://github.com/YipengHu/MPHY0041/blob/main/tutorials/segmentation/readme.md",
+      "author": "University College London",
+      "level": 3
+    },
+    {
+      "title": "MPHY0041/tutorials/synthesis/readme.md at main · YipengHu/MPHY0041",
+      "type": "Course",
+      "url": "https://github.com/YipengHu/MPHY0041/blob/main/tutorials/synthesis/readme.md",
+      "author": "University College London",
+      "level": 3
+    },
+    {
+      "title": "[1901.07031] CheXpert: A Large Chest Radiograph Dataset with Uncertainty Labels and Expert Comparison",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1901.07031",
+      "author": "Stanford University",
+      "level": 3
+    },
+    {
+      "title": "[1703.07771] Multitask learning and benchmarking with clinical time series data",
+      "type": "Paper",
+      "url": "https://arxiv.org/abs/1703.07771",
+      "author": "University of Southern California",
+      "level": 3
+    },
+    {
+      "title": "Hands-On Medical Image Classification: Best Practices & Common Pitfalls - RISE Tutorials",
+      "type": "Course",
+      "url": "https://tutorial.rise-miccai.org/tutorial-rise-classification",
+      "author": "RISE-MICCAI",
+      "level": 3
+    },
+    {
+      "title": "2  Framing AI & Machine Learning Problems – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/01b-framing-ai-ml.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Reporting Standards and Critical Appraisal of Prediction Models | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_10",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "Foundations and Properties of AI/ML Systems | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_2",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Multiple Instance Learning for Histopathology: An Introduction to torchmil - RISE Tutorials",
+      "type": "Course",
+      "url": "https://tutorial.rise-miccai.org/tutorial-torchmil",
+      "author": "RISE-MICCAI",
+      "level": 3
+    },
+    {
+      "title": "22  Writing the Field Guide – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/20-writing-field-guide.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "Clinical Decision Support Systems | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-99713-1_11",
+      "author": "Springer / Maastricht University",
+      "level": 3
+    },
+    {
+      "title": "An Appraisal and Operating Characteristics of Major ML Methods Applicable in Healthcare and Health Science | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_3",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Chapter 1: Dataset Preparation - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch01-dataset-preparation/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Multi-Modal Explainability (XAI) for Medical Imaging with Captum - RISE Tutorials",
+      "type": "Course",
+      "url": "https://tutorial.rise-miccai.org/multi-modal-xai-tutorial",
+      "author": "RISE-MICCAI",
+      "level": 3
+    },
+    {
+      "title": "1  History of AI in Medicine – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/01-history.html",
+      "author": "University of Pennsylvania",
+      "level": 2
+    },
+    {
+      "title": "Foundations of Causal ML | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_4",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Chapter 2: Data Transformation & Augmentation - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch02-augmentation/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Brain Tumor Segmentation with U-Net Using the BraTS Dataset: A Beginner’s Tutorial - RISE Tutorials",
+      "type": "Course",
+      "url": "https://tutorial.rise-miccai.org/brats19-segmentation-tutorial",
+      "author": "RISE-MICCAI",
+      "level": 3
+    },
+    {
+      "title": "Principles of Rigorous Development and of Appraisal of ML and AI Methods and Systems | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_5",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Chapter 5: Training, Validation & Hyperparameter Tuning - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch05-training-tuning/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "13  Imaging Case Studies – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/11-imaging-case-studies.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "14  Text & EHR NLP Applications – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/12-text-ehr-nlp.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "16  AI Ops & Deployment – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/14-ai-ops-deployment.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "18  Interpretability & Uncertainty – The Clinical AI Field Guide",
+      "type": "Course",
+      "url": "https://book.clinicalai.guide/chapters/16-interpretability-uncertainty.html",
+      "author": "University of Pennsylvania",
+      "level": 3
+    },
+    {
+      "title": "The Development Process and Lifecycle of Clinical Grade and Other Safety and Performance-Sensitive AI/ML Models | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_6",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Data Design in Biomedical AI/ML | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_7",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Data Preparation, Transforms, Quality, and Management | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_8",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Evaluation | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_9",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Overfitting, Underfitting and General Model Overconfidence and Under-Performance Pitfalls and Best Practices in Machine Learning and AI | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_10",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "From “Human versus Machine” to “Human with Machine” | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_11",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Characterizing, Diagnosing and Managing the Risk of Error of ML & AI Models in Clinical and Organizational Application | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_13",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Considerations for Specialized Health AI & ML Modelling and Applications: NLP | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_14",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Considerations for Specialized Health AI & ML Modelling and Applications: Imaging—Through the Perspective of Dermatology | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_15",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Reporting Standards, Certification/Accreditation, and Reproducibility | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_17",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Artificial Intelligence (AI) and Machine Learning (ML) for Healthcare and Health Sciences: The Need for Best Practices Enabling Trust in AI and ML | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_1",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Lessons Learned from Historical Failures, Limitations and Successes of AI/ML in Healthcare and the Health Sciences. Enduring Problems, and the Role of Best Practices | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_12",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Regulatory Aspects and Ethical Legal Societal Implications (ELSI) | Springer Nature Link",
+      "type": "Course",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-031-39355-6_16",
+      "author": "Springer / University of Minnesota",
+      "level": 3
+    },
+    {
+      "title": "Chapter 3: CNN Architectures & Transfer Learning - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch03-cnn-transfer/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Chapter 4: Vision Transformers - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch04-vision-transformers/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Chapter 6: Evaluation & Clinical Metrics - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch06-evaluation/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Chapter 7: Explainability with GradCAM - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch07-gradcam/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Chapter 9: PCam Challenge - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch09-pcam-challenge/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Chapter 10: Build Your Own CNN - Clinical AI Curriculum",
+      "type": "Course",
+      "url": "https://timothy22000.github.io/clinical-ai-curriculum/chapters/ch10-build-your-own-cnn/",
+      "author": "Clinical AI Curriculum",
+      "level": 3
+    },
+    {
+      "title": "Retina classification using Convolutional Neural Networks - RISE Tutorials",
+      "type": "Course",
+      "url": "https://tutorial.rise-miccai.org/retina-classification-using-cnn",
+      "author": "RISE-MICCAI",
+      "level": 3
     }
   ]
 }

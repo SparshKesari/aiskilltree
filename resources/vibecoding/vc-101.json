@@ -2190,6 +2190,706 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=udqQ14C1d3Q",
       "author": "Matt Upham | Tech + Coding"
+    },
+    {
+      "title": "Bolt QuickStart guide - Bolt",
+      "type": "Course",
+      "url": "https://support.bolt.new/get-started/quickstart",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Create an app - Streamlit Docs",
+      "type": "Course",
+      "url": "https://docs.streamlit.io/get-started/tutorials/create-an-app",
+      "author": "Streamlit",
+      "level": 2
+    },
+    {
+      "title": "Create your first Android app | Android Developers",
+      "type": "Course",
+      "url": "https://developer.android.com/codelabs/basic-android-kotlin-compose-first-app",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "How to build a real product with Lovable - Lovable Documentation",
+      "type": "Course",
+      "url": "https://docs.lovable.dev/tips-tricks/from-idea-to-app",
+      "author": "Lovable",
+      "level": 1
+    },
+    {
+      "title": "Quick start - Lovable Documentation",
+      "type": "Course",
+      "url": "https://docs.lovable.dev/introduction/getting-started",
+      "author": "Lovable",
+      "level": 1
+    },
+    {
+      "title": "Tutorial: Tic-Tac-Toe - React",
+      "type": "Course",
+      "url": "https://react.dev/learn/tutorial-tic-tac-toe",
+      "author": "React",
+      "level": 1
+    },
+    {
+      "title": "Add a database - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/build/add-database",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Add and manage a built-in database in your Bolt project - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/bolt-cloud/database",
+      "author": "Bolt",
+      "level": 1
+    },
+    {
+      "title": "Build a Landing Page With AI in Under an Hour | Bolt",
+      "type": "Article",
+      "url": "https://bolt.new/blog/build-a-landing-page-with-ai-in-under-an-hour",
+      "author": "Bolt",
+      "level": 1
+    },
+    {
+      "title": "Build and publish from a template - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/build/build-and-publish-from-template",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build your first app - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/your-first-app",
+      "author": "Replit",
+      "level": 1
+    },
+    {
+      "title": "Calculate a custom tip | Android Developers",
+      "type": "Course",
+      "url": "https://developer.android.com/codelabs/basic-android-kotlin-compose-calculate-tip",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Image gallery - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Image_gallery",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Silly story generator - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Silly_story_generator",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Challenge: Structuring a page of content - Learn web development | MDN",
+      "type": "Course",
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_a_page_of_content",
+      "author": "MDN",
+      "level": 1
+    },
+    {
+      "title": "Commerce - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/2/commerce/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with Rails - Ruby on Rails Guides",
+      "type": "Course",
+      "url": "https://guides.rubyonrails.org/getting_started.html",
+      "author": "Ruby on Rails",
+      "level": 2
+    },
+    {
+      "title": "Git Basics",
+      "type": "Docs",
+      "url": "https://www.theodinproject.com/lessons/git-basics",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "GitHub for version control - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/integrations/git",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "How to build an app prototype in Bolt.new (no code)",
+      "type": "Article",
+      "url": "https://bolt.new/blog/how-to-build-app-prototype",
+      "author": "Bolt",
+      "level": 1
+    },
+    {
+      "title": "Pong - CS50's Introduction to Game Development",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/games/2018/projects/0/pong/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Project: Calculator | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-calculator",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Etch-a-Sketch | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-etch-a-sketch",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Recipes",
+      "type": "Docs",
+      "url": "https://www.theodinproject.com/lessons/foundations-recipes",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Start your first mobile app - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/mobile-first-app",
+      "author": "Replit",
+      "level": 1
+    },
+    {
+      "title": "Supabase for databases - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/integrations/supabase",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Get started with Razor Pages in ASP.NET Core | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/razor-pages/razor-pages-start",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Use Replit’s AI Agent to build apps in minutes without code | Ben's Bites",
+      "type": "Course",
+      "url": "https://catalog.bensbites.com/tutorial/use-replit-s-ai-agent-to-build-apps-in-minutes-without-code/",
+      "author": "Ben's Bites",
+      "level": 1
+    },
+    {
+      "title": "Wiki - CS50's Web Programming with Python and JavaScript",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/web/projects/1/wiki/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Writing your first Django app, part 1 | Django documentation | Django",
+      "type": "Course",
+      "url": "https://docs.djangoproject.com/en/5.2/intro/tutorial01/",
+      "author": "Django Software Foundation",
+      "level": 2
+    },
+    {
+      "title": "Test and verify your app - Lovable Documentation",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/testing",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Building an app - Base44 Support Documentation",
+      "type": "Course",
+      "url": "https://docs.base44.com/Getting-Started/Quick-start-guide",
+      "author": "Base44",
+      "level": 2
+    },
+    {
+      "title": "Bolt Rebuilds: macOS-style portfolio website",
+      "type": "Article",
+      "url": "https://bolt.new/blog/how-to-create-a-macos-style-porfolio-website",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "C$50 Finance - CS50x 2025",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/x/2025/psets/9/finance/",
+      "author": "Harvard CS50",
+      "level": 2
+    },
+    {
+      "title": "Project: Rock Paper Scissors | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-rock-paper-scissors",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Bolt Rebuilds: How to add assets to your project",
+      "type": "Article",
+      "url": "https://bolt.new/blog/how-to-add-assets-to-your-bolt-website",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Project: Landing Page | The Odin Project",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/foundations-landing-page",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Quickstart | v0 Docs",
+      "type": "Course",
+      "url": "https://v0.app/docs/quickstart",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Replit Auth - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/features/auth-and-identity/authentication",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a Blazor todo list app | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/blazor/tutorials/build-a-blazor-app",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Homepage - CS50x 2025",
+      "type": "Course",
+      "url": "https://cs50.harvard.edu/x/2025/psets/8/homepage/",
+      "author": "Harvard CS50",
+      "level": 1
+    },
+    {
+      "title": "Full-stack apps | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/full-stack-apps",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Database - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/features/data-and-storage/sql-database",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Bolt x Notion: How to use Notion as a CMS in Bolt",
+      "type": "Article",
+      "url": "https://bolt.new/blog/bolt-notion-integration",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Your first Angular app • Angular",
+      "type": "Course",
+      "url": "https://angular.dev/tutorials/first-app",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Introduction · HonKit",
+      "type": "Course",
+      "url": "https://tutorial.djangogirls.org/en/",
+      "author": "Django Girls",
+      "level": 2
+    },
+    {
+      "title": "Get started with ASP.NET Core MVC | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "PRD design | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/prd-design",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Add integrations - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/add-integrations",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Prompting best practices - Lovable Documentation",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/prompting/prompting-one",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Starting from your first prompt - Base44 Support Documentation",
+      "type": "Docs",
+      "url": "https://docs.base44.com/Getting-Started/starting-from-your-first-prompt",
+      "author": "Base44",
+      "level": 2
+    },
+    {
+      "title": "How to deploy a web app without an engineer",
+      "type": "Docs",
+      "url": "https://bolt.new/blog/how-to-deploy-a-web-app-without-an-engineer",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Development and production databases - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/features/data-and-storage/development-and-production",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "How to Use Plan Mode in Bolt.new (Guide)",
+      "type": "Article",
+      "url": "https://bolt.new/blog/bolt-new-plan-mode",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Text Prompting | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/text-prompting",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Import from GitHub | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/git-import",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Figma | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/figma",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Databases | v0 Docs",
+      "type": "Docs",
+      "url": "https://v0.app/docs/databases",
+      "author": "v0",
+      "level": 2
+    },
+    {
+      "title": "Plan a change in Plan mode - Lovable Documentation",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/plan-mode",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Publish your app - Replit",
+      "type": "Docs",
+      "url": "https://docs.replit.com/build/publish-your-app",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Check your project's security - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/building/security",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Plan before building with Plan Mode - Bolt",
+      "type": "Docs",
+      "url": "https://support.bolt.new/prompting/plan-mode",
+      "author": "Bolt",
+      "level": 2
+    },
+    {
+      "title": "Work with Lovable in the project chat",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/projects/chat",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Project: Micro-Reddit",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-micro-reddit",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Build a Simple Weather App With Vanilla JavaScript | Envato Tuts+",
+      "type": "Course",
+      "url": "https://webdesign.tutsplus.com/tutorials/build-a-simple-weather-app-with-vanilla-javascript--cms-33893",
+      "author": "webdesign.tutsplus.com",
+      "level": 2
+    },
+    {
+      "title": "Full-Stack Redux Tutorial",
+      "type": "Course",
+      "url": "https://teropa.info/blog/2015/09/10/full-stack-redux-tutorial.html",
+      "author": "teropa.info",
+      "level": 2
+    },
+    {
+      "title": "Programming Projects for Advanced Beginners #1: ASCII art | Robert Heaton",
+      "type": "Course",
+      "url": "https://robertheaton.com/2018/06/12/programming-projects-for-advanced-beginners-ascii-art/",
+      "author": "robertheaton.com",
+      "level": 2
+    },
+    {
+      "title": "Laravel CRUD Demo With Resource Controller Tutorial | Code Wall",
+      "type": "Course",
+      "url": "https://www.codewall.co.uk/laravel-crud-demo-with-resource-controller-tutorial/",
+      "author": "codewall.co.uk",
+      "level": 2
+    },
+    {
+      "title": "Build a Match 3 Arcade Game With Gemini and Antigravity  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/gemini-match3-golang",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Building iOS Apps with Xamarin and Visual Studio | Kodeco",
+      "type": "Course",
+      "url": "https://www.raywenderlich.com/134049/building-ios-apps-with-xamarin-and-visual-studio",
+      "author": "kodeco.com",
+      "level": 2
+    },
+    {
+      "title": "How to build Chrome extensions with React + Parcel",
+      "type": "Course",
+      "url": "https://medium.freecodecamp.org/building-chrome-extensions-in-react-parcel-79d0240dd58f",
+      "author": "freecodecamp.org",
+      "level": 2
+    },
+    {
+      "title": "Flask by Example (Learning Path) – Real Python",
+      "type": "Course",
+      "url": "https://realpython.com/blog/python/rethink-flask-a-simple-todo-list-powered-by-flask-and-rethinkdb/",
+      "author": "realpython.com",
+      "level": 2
+    },
+    {
+      "title": "Python Web Applications with Flask | Pythonspot",
+      "type": "Course",
+      "url": "https://pythonspot.com/flask-web-app-with-python/",
+      "author": "pythonspot.com",
+      "level": 2
+    },
+    {
+      "title": "Programming Projects for Advanced Beginners #4: Photomosaics | Robert Heaton",
+      "type": "Course",
+      "url": "https://robertheaton.com/2018/11/03/programming-project-4-photomosaics/",
+      "author": "robertheaton.com",
+      "level": 2
+    },
+    {
+      "title": "Add payments to your app",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/payments",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Create a dashboard from data - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/dashboard",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Supercharge your development workflow with Gemini Code Assist  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-code-assist-sdlc",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "GitHub - skills/create-applications-with-the-copilot-cli: Use GitHub Copilot CLI to manage issues and build a Node.js calculator application. · GitHub",
+      "type": "Course",
+      "url": "https://github.com/skills/create-applications-with-the-copilot-cli",
+      "author": "GitHub",
+      "level": 2
+    },
+    {
+      "title": "Project: Mastermind",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-mastermind",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Hangman",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-hangman",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Connect Four",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-connect-four",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Store App",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-store-app",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Private Events",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-private-events",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Flight Booker",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-flight-booker",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Project: Odin Book",
+      "type": "Course",
+      "url": "https://www.theodinproject.com/lessons/ruby-on-rails-odin-book",
+      "author": "The Odin Project",
+      "level": 1
+    },
+    {
+      "title": "Vue.js Application Tutorial | Matthias Hager",
+      "type": "Course",
+      "url": "https://matthiashager.com/complete-vuejs-application-tutorial/",
+      "author": "matthiashager.com",
+      "level": 2
+    },
+    {
+      "title": "hecto: Build Your Own Text Editor in Rust",
+      "type": "Course",
+      "url": "https://www.flenker.blog/hecto/",
+      "author": "philippflenker.com",
+      "level": 2
+    },
+    {
+      "title": "Build secrets",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/build-secrets",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Where your Lovable app runs: compare hosting options",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/hosting-options",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Debug and improve your app",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/prompting/prompting-debugging",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Discuss your app in Chat mode",
+      "type": "Docs",
+      "url": "https://docs.lovable.dev/features/chat-mode",
+      "author": "Lovable",
+      "level": 2
+    },
+    {
+      "title": "Prototype a product idea - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/prototype-an-idea",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Launch a landing page - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/landing-page",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a Shopify storefront - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/ecommerce-store",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a mobile app - Replit",
+      "type": "Course",
+      "url": "https://docs.replit.com/build/mobile-app",
+      "author": "Replit",
+      "level": 2
+    },
+    {
+      "title": "Build a User-Authenticated AI Application with Custom Instructions on Google AI Studio & Cloud Run  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/cloud-run-ai-challenge?hl=en",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Launch your to-do web app with AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-to-do-web-app-with-ai",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Launch your portfolio website with AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-portfolio-website-with-ai",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Launch your web-based video game with AI  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/cloud-run/launch-your-web-based-video-game-with-ai",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Vibe-code a kids game with Gemini and publish with Firebase!  |  Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/gemini-games-firebase",
+      "author": "Google",
+      "level": 2
     }
   ]
 }

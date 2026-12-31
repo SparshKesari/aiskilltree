@@ -5745,6 +5745,426 @@
       "type": "Paper",
       "url": "https://proceedings.mlr.press/v205/graf23a.html",
       "author": "Christian Graf"
+    },
+    {
+      "title": "Ch. 4 - Geometric Pose Estimation",
+      "type": "Docs",
+      "url": "https://manipulation.csail.mit.edu/pose.html",
+      "author": "Russ Tedrake",
+      "level": 3
+    },
+    {
+      "title": "Ch. 5 - Bin Picking",
+      "type": "Docs",
+      "url": "https://manipulation.csail.mit.edu/clutter.html",
+      "author": "Russ Tedrake",
+      "level": 3
+    },
+    {
+      "title": "Ch. 6 - Motion Planning",
+      "type": "Docs",
+      "url": "https://manipulation.csail.mit.edu/trajectories.html",
+      "author": "Russ Tedrake",
+      "level": 3
+    },
+    {
+      "title": "Ch. 8 - Manipulator Control",
+      "type": "Docs",
+      "url": "https://manipulation.csail.mit.edu/force.html",
+      "author": "Russ Tedrake",
+      "level": 3
+    },
+    {
+      "title": "pset3_pick_and_place",
+      "type": "Course",
+      "url": "https://manipulation.csail.mit.edu/Fall2020/pset3/pset3_pick_and_place.html",
+      "author": "MIT CSAIL",
+      "level": 3
+    },
+    {
+      "title": "Writing a New Controller Plugin - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_controller_plugin/writing_new_controller_plugin/",
+      "author": "Nav2",
+      "level": 4
+    },
+    {
+      "title": "Writing a New Planner Plugin - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_planner_plugin/writing_new_planner_plugin/",
+      "author": "Nav2",
+      "level": 4
+    },
+    {
+      "title": "Ch. 3 - Basic Pick and Place",
+      "type": "Docs",
+      "url": "https://manipulation.csail.mit.edu/pick.html",
+      "author": "Russ Tedrake",
+      "level": 3
+    },
+    {
+      "title": "Motion Planning Pipeline",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/motion_planning_pipeline/motion_planning_pipeline_tutorial.html",
+      "author": "MoveIt Project",
+      "level": 3
+    },
+    {
+      "title": "MoveIt Quickstart in RViz - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/tutorials/quickstart_in_rviz/quickstart_in_rviz_tutorial.html",
+      "author": "MoveIt",
+      "level": 2
+    },
+    {
+      "title": "Nav2 Quickstart",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/lyrical/getting_started/quickstart/quickstart/",
+      "author": "Nav2 Project",
+      "level": 2
+    },
+    {
+      "title": "Planning Around Objects - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/tutorials/planning_around_objects/planning_around_objects.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Writing a New Behavior Tree Plugin",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/jazzy/tutorials/plugin_tutorials/writing_new_bt_plugin/",
+      "author": "Nav2 Project",
+      "level": 3
+    },
+    {
+      "title": "Navigating using GPS Localization - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_gps/navigation2_with_gps/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Navigating with Keepout Zones - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_keepout_filter/navigation2_with_keepout_filter/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Move Group C++ Interface - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/move_group_interface/move_group_interface_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Motion Planning API - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/motion_planning_api/motion_planning_api_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "OMPL Planner - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/ompl_interface/ompl_interface_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Realtime Servo - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/realtime_servo/realtime_servo_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Planning Scene ROS API - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/planning_scene_ros_api/planning_scene_ros_api_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Hybrid Planning - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/hybrid_planning/hybrid_planning_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Robot Model and Robot State - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/robot_model_and_robot_state/robot_model_and_robot_state_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "MoveIt Grasps - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/moveit_grasps/moveit_grasps_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Subframes - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/subframes/subframes_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Navigating while Mapping (SLAM) - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Time Parameterization - MoveIt Documentation: Rolling documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/time_parameterization/time_parameterization_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "MoveIt Setup Assistant — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/setup_assistant/setup_assistant_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Navigating with Semantic Segmentation (SAM3, AMD Strix Halo) - Nav2 Docs",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_sam3_semantic_segmentation/navigation2_with_sam3_semantic_segmentation/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Motion Planning Python API — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/motion_planning_python_api/motion_planning_python_api_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Navigating with Vector Objects - Nav2 Docs",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_vector_objects/navigation2_with_vector_objects/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "MoveItCpp Tutorial — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/moveit_cpp/moveitcpp_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Using the Nav2 Route Tool - Nav2 Docs",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/route_server_tools/navigation2_route_tool/navigation2_route_tool/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Low Level Controllers — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/controller_configuration/controller_configuration_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Visualizing Collisions — MoveIt Documentation: Rolling  documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/visualizing_collisions/visualizing_collisions_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Planning For Differential-Drive Mobile Base and an Arm — MoveIt Documentation: Rolling  documentation",
+      "type": "Course",
+      "url": "https://moveit.picknik.ai/main/doc/examples/mobile_base_arm/mobile_base_arm_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Planning Scene — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/planning_scene/planning_scene_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Planning Scene Monitor — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/planning_scene_monitor/planning_scene_monitor_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Creating MoveIt Plugins — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/creating_moveit_plugins/plugin_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Planning with Approximated Constraint Manifolds — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/planning_with_approximated_constraint_manifolds/planning_with_approximated_constraint_manifolds_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "MoveIt Deep Grasps — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/moveit_deep_grasps/moveit_deep_grasps_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Using Bullet for Collision Checking — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/bullet_collision_checker/bullet_collision_checker.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Jupyter Notebook Prototyping — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/jupyter_notebook_prototyping/jupyter_notebook_prototyping_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "URDF and SRDF — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/urdf_srdf/urdf_srdf_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "IKFast Kinematics Solver — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/ikfast/ikfast_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Kinematics Configuration — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/kinematics_configuration/kinematics_configuration_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "TrajOpt Planner — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/trajopt_planner/trajopt_planner_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Planning Adapter Tutorials — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/planning_adapters/planning_adapters_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Dual Arms with MoveIt — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/examples/dual_arms/dual_arms_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Kinematics Cost Functions — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/kinematics_cost_function/kinematics_cost_function_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "MoveIt Configuration — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/moveit_configuration/moveit_configuration_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Launch Files in MoveIt — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/moveit_launch_files/moveit_launch_files_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Using CHOMP Planner — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/chomp_planner/chomp_planner_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Running Multiple Planning Pipelines in Parallel with MoveItCpp — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/parallel_planning/parallel_planning_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "How To Command Simulated Isaac Robot — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/isaac_panda/isaac_panda_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "pick_ik Kinematics Solver — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/pick_ik/pick_ik_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "TRAC-IK Kinematics Solver — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/trac_ik/trac_ik_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "How to benchmark your planning pipeline — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/benchmarking/benchmarking_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Fuzzy-Matching Trajectory Cache - Quickstart Guide — MoveIt Documentation: Rolling  documentation",
+      "type": "Docs",
+      "url": "https://moveit.picknik.ai/main/doc/how_to_guides/trajectory_cache/trajectory_cache_tutorial.html",
+      "author": "MoveIt",
+      "level": 3
+    },
+    {
+      "title": "Using an External Costmap Plugin (STVL) - Nav2 Docs",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_stvl/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Navigating with Zone Parameter Overrides - Nav2 Docs",
+      "type": "Docs",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_zone_parameter_filter/",
+      "author": "Nav2",
+      "level": 3
     }
   ]
 }

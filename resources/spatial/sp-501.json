@@ -930,6 +930,48 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=pPRJnD9UVSo",
       "author": "VFX Kitchen."
+    },
+    {
+      "title": "Add-on Tutorial",
+      "type": "Docs",
+      "url": "https://docs.blender.org/manual/en/latest/advanced/scripting/addon_tutorial.html",
+      "author": "Blender Foundation",
+      "level": 2
+    },
+    {
+      "title": "Quickstart - Blender Python API",
+      "type": "Course",
+      "url": "https://docs.blender.org/api/current/info_quickstart.html",
+      "author": "Blender Foundation",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with Scripting in Python",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=wWTAQP7-ZUQ",
+      "author": "Blender",
+      "level": 2
+    },
+    {
+      "title": "lorenzo-stacchio/Blender-Python-Tutorial",
+      "type": "Repo",
+      "url": "https://github.com/lorenzo-stacchio/Blender-Python-Tutorial",
+      "author": "Lorenzo Stacchio",
+      "level": 2
+    },
+    {
+      "title": "Automate Scene Creation with Python in Blender 3D | Beginner Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=flP4csFnIOc",
+      "author": "Tom mc donald",
+      "level": 1
+    },
+    {
+      "title": "Python + Blender = EASY Auto-Image/Video (Intro to Blender Scripting)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=suvTObn0Roc",
+      "author": "PageKey",
+      "level": 2
     }
   ]
 }

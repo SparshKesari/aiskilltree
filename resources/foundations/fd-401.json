@@ -2334,6 +2334,167 @@
       "type": "Article",
       "url": "https://dev.to/restofstack/i-stopped-using-claude-code-as-a-giant-prompt-and-started-using-it-as-project-ops-ec9",
       "author": "Mary Olowu"
+    },
+    {
+      "title": "Calc Guide 26.2 - Chapter 10, Using Pivot Tables",
+      "type": "Docs",
+      "url": "https://books.libreoffice.org/en/CG262/CG26210-PivotTables.html",
+      "author": "LibreOffice",
+      "level": 2
+    },
+    {
+      "title": "Writer Guide 26.2 - Chapter 14, Mail Merge",
+      "type": "Docs",
+      "url": "https://books.libreoffice.org/en/WG262/WG26214-MailMerge.html",
+      "author": "LibreOffice",
+      "level": 2
+    },
+    {
+      "title": "Work smarter with Copilot across your Microsoft 365 apps",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/copilot-office-applications/",
+      "author": "Microsoft Learn",
+      "level": 1
+    },
+    {
+      "title": "Create & use pivot tables - Computer - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/1272900",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Create a PivotTable to analyze worksheet data | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Manage email messages by using rules in Outlook | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/outlook/mail/manage-email-messages-by-using-rules-in-outlook",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "Use mail merge to personalize letters | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/word/use-mail-merge-to-personalize-letters",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "Create a mail merge with Gmail & Google Sheets | Apps Script | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/apps-script/samples/automations/mail-merge",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Manage Email Efficiently With Microsoft Outlook And Copilot Chat - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/manage-email-efficiently/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Using Google Workspace with Gemini - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/15146419?hl=en",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Draft and refine business content using Microsoft Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/draft-refine-business-content/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Empower Your Workforce with Microsoft Copilot: Communications - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-microsoft-365-copilot-communications-use-case/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Use generative AI at work - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/14628736",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Get data insights with Copilot in Excel | Microsoft Support",
+      "type": "Docs",
+      "url": "https://support.microsoft.com/en-us/excel/copilot/data-insights-with-copilot-in-excel",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Tips to analyze data - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/9283139",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Empower Your Workforce with Microsoft Copilot: Marketing - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-copilot-marketing/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Set up your project plan - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/9310268",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Run end-to-end work in Microsoft Copilot - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/run-end-to-end-work-copilot/",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Analyze data - Google Workspace Learning Center",
+      "type": "Docs",
+      "url": "https://support.google.com/a/users/answer/9330962",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Create an in-cell dropdown list - Computer - Google Docs Editors Help",
+      "type": "Docs",
+      "url": "https://support.google.com/docs/answer/186103",
+      "author": "Google",
+      "level": 1
+    },
+    {
+      "title": "Generate & send PDFs from Google Sheets  |  Apps Script  |  Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/apps-script/samples/automations/generate-pdfs",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Empower Your Workforce with Microsoft Copilot: Operations - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/empower-workforce-copilot-operations/",
+      "author": "Microsoft",
+      "level": 3
+    },
+    {
+      "title": "Get More Done with Copilot Cowork - Training | Microsoft Learn",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/delegate-work-copilot-cowork/",
+      "author": "Microsoft",
+      "level": 1
     }
   ]
 }

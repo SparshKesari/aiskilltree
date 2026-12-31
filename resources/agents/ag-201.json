@@ -3996,6 +3996,258 @@
       "type": "Article",
       "url": "https://dev.to/gde/an-mi300x-over-mcp-what-the-matrix-cores-execute-and-what-they-dont-1me9",
       "author": "xbill"
+    },
+    {
+      "title": "drueber/mcp-workshop",
+      "type": "Repo",
+      "url": "https://github.com/drueber/mcp-workshop",
+      "author": "drueber",
+      "level": 2
+    },
+    {
+      "title": "First steps",
+      "type": "Docs",
+      "url": "https://py.sdk.modelcontextprotocol.io/get-started/first-steps/",
+      "author": "MCP Python SDK",
+      "level": 2
+    },
+    {
+      "title": "Get started with MCP in Python · MCP Python SDK",
+      "type": "Course",
+      "url": "https://py.sdk.modelcontextprotocol.io/get-started/",
+      "author": "Model Context Protocol",
+      "level": 2
+    },
+    {
+      "title": "openai-agents-python/docs/mcp.md at main · openai/openai-agents-python",
+      "type": "Repo",
+      "url": "https://github.com/openai/openai-agents-python/blob/main/docs/mcp.md",
+      "author": "OpenAI",
+      "level": 3
+    },
+    {
+      "title": "typescript-sdk/docs/get-started/first-server.md at main · modelcontextprotocol/typescript-sdk",
+      "type": "Course",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/blob/main/docs/get-started/first-server.md",
+      "author": "Model Context Protocol",
+      "level": 2
+    },
+    {
+      "title": "Using and building MCP servers",
+      "type": "Course",
+      "url": "https://pamelafox.github.io/github-copilot-mcp-tutorial/",
+      "author": "Pamela Fox",
+      "level": 2
+    },
+    {
+      "title": "Webhook-triggered AI agent - Help Center",
+      "type": "Course",
+      "url": "https://help.make.com/webhook-triggered-ai-agent",
+      "author": "Make",
+      "level": 2
+    },
+    {
+      "title": "temporal-community/durable-ai-agents-workshop: Building Durable AI Agents with Python and Temporal for Instruqt",
+      "type": "Repo",
+      "url": "https://github.com/temporal-community/durable-ai-agents-workshop",
+      "author": "Temporal Community",
+      "level": 3
+    },
+    {
+      "title": "modelcontextprotocol/example-remote-server",
+      "type": "Repo",
+      "url": "https://github.com/modelcontextprotocol/example-remote-server",
+      "author": "MCP",
+      "level": 3
+    },
+    {
+      "title": "Build your first MCP server in Python",
+      "type": "Course",
+      "url": "https://pamelafox.github.io/pycon2026-mcp-tutorial/",
+      "author": "Pamela Fox",
+      "level": 3
+    },
+    {
+      "title": "Build a semantic search engine with LangChain - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/knowledge-base",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "cory-nava/sample-n8n-workflows: A place to put my sample n8n workflows",
+      "type": "Repo",
+      "url": "https://github.com/cory-nava/sample-n8n-workflows",
+      "author": "Cory Nava",
+      "level": 3
+    },
+    {
+      "title": "GlobalAICommunity/mcp-workshop",
+      "type": "Repo",
+      "url": "https://github.com/GlobalAICommunity/mcp-workshop",
+      "author": "Global AI Community",
+      "level": 3
+    },
+    {
+      "title": "i-ayush-7/n8n-Full-Course",
+      "type": "Repo",
+      "url": "https://github.com/i-ayush-7/n8n-Full-Course",
+      "author": "i-ayush-7",
+      "level": 2
+    },
+    {
+      "title": "Build a SQL agent - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/sql-agent",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "The observability agent | Claude Cookbook",
+      "type": "Course",
+      "url": "https://platform.claude.com/cookbook/claude-agent-sdk-02-the-observability-agent",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Build custom MCP servers | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/build-custom-mcp-servers",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "GitHub - tylerprogramming/n8n-full-beginner-course · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/tylerprogramming/n8n-full-beginner-course",
+      "author": "Tyler Programming",
+      "level": 2
+    },
+    {
+      "title": "Connect to local MCP servers - Model Context Protocol",
+      "type": "Course",
+      "url": "https://modelcontextprotocol.io/docs/2026-07-28/develop/connect-local-servers",
+      "author": "Model Context Protocol",
+      "level": 2
+    },
+    {
+      "title": "Model Context Protocol (MCP) - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/mcp",
+      "author": "LangChain",
+      "level": 2
+    },
+    {
+      "title": "GitHub - LinkedInLearning/build-ai-agents-and-automate-workflows-with-n8n-5437042: This is a code repository for the LinkedIn Learning course Build AI Agents and Automate Workflows with n8n [ASI] · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/LinkedInLearning/build-ai-agents-and-automate-workflows-with-n8n-5437042",
+      "author": "LinkedIn Learning",
+      "level": 2
+    },
+    {
+      "title": "Build a personal assistant with subagents - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents-personal-assistant",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "Build customer support with handoffs - Docs by LangChain",
+      "type": "Course",
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/handoffs-customer-support",
+      "author": "LangChain",
+      "level": 3
+    },
+    {
+      "title": "quickstart-resources/weather-server-python/README.md at main · modelcontextprotocol/quickstart-resources · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/modelcontextprotocol/quickstart-resources/blob/main/weather-server-python/README.md",
+      "author": "MCP",
+      "level": 3
+    },
+    {
+      "title": "samples-python/langgraph_plugin/README.md at main · temporalio/samples-python · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/temporalio/samples-python/blob/main/langgraph_plugin/README.md",
+      "author": "Temporal",
+      "level": 3
+    },
+    {
+      "title": "Creating a JavaScript action - GitHub Docs",
+      "type": "Course",
+      "url": "https://docs.github.com/en/actions/tutorials/create-actions/create-a-javascript-action",
+      "author": "GitHub",
+      "level": 3
+    },
+    {
+      "title": "Call APIs | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/call-apis",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Human-in-the-loop for tools | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/human-in-the-loop-for-tools",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Set a human fallback for AI workflows | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/set-a-human-fallback-for-ai-workflows",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Use AI for parameters | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/ai-examples/use-ai-for-parameters",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Build a Slack bot with the Agents API",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/agents_api/apps/slack_bot/readme/",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "MCP client connection examples | Connect | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-client-examples",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Loop | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/flow-logic/loop",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Convert to sub-workflows | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/flow-logic/convert-to-sub-workflows",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Handle errors gracefully | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Run quick evaluations | Build | n8n Docs",
+      "type": "Course",
+      "url": "https://docs.n8n.io/build/integrate-ai/test-and-improve-ai-workflows/run-quick-evaluations",
+      "author": "n8n",
+      "level": 3
     }
   ]
 }

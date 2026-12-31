@@ -7490,6 +7490,419 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=uQDGzsVdA0s",
       "author": "YJ Lab"
+    },
+    {
+      "title": "ControlNet and T2I-Adapter Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/controlnet",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Inpaint Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/inpaint",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Noisy Latent Composition Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/noisy_latent_composition",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Acly/comfyui-inpaint-nodes",
+      "type": "Repo",
+      "url": "https://github.com/Acly/comfyui-inpaint-nodes",
+      "author": "Acly",
+      "level": 3
+    },
+    {
+      "title": "cubiq/ComfyUI_IPAdapter_plus",
+      "type": "Repo",
+      "url": "https://github.com/cubiq/ComfyUI_IPAdapter_plus",
+      "author": "Matteo Cubi",
+      "level": 3
+    },
+    {
+      "title": "Fannovel16/comfyui_controlnet_aux: ComfyUI's ControlNet Auxiliary Preprocessors",
+      "type": "Repo",
+      "url": "https://github.com/Fannovel16/comfyui_controlnet_aux",
+      "author": "Fannovel16",
+      "level": 3
+    },
+    {
+      "title": "GLIGEN Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/gligen",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Kosinkadink/ComfyUI-AnimateDiff-Evolved: Improved AnimateDiff for ComfyUI and Advanced Sampling Support",
+      "type": "Repo",
+      "url": "https://github.com/Kosinkadink/ComfyUI-AnimateDiff-Evolved",
+      "author": "Kosinkadink",
+      "level": 3
+    },
+    {
+      "title": "LCM Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/lcm",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "ltdrdata/ComfyUI-Impact-Pack",
+      "type": "Repo",
+      "url": "https://github.com/ltdrdata/ComfyUI-Impact-Pack",
+      "author": "Dr.Lt.Data",
+      "level": 3
+    },
+    {
+      "title": "Model Merging Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/model_merging",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "SD3 Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/sd3",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "SDXL Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/sdxl",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "ssitu/ComfyUI_UltimateSDUpscale: ComfyUI nodes for the Ultimate Stable Diffusion Upscale script by Coyote-A.",
+      "type": "Repo",
+      "url": "https://github.com/ssitu/ComfyUI_UltimateSDUpscale",
+      "author": "ssitu",
+      "level": 3
+    },
+    {
+      "title": "Textual Inversion Embeddings Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/textual_inversion_embeddings",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "unCLIP Model Examples | ComfyUI_examples",
+      "type": "Course",
+      "url": "https://comfyanonymous.github.io/ComfyUI_examples/unclip",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Kosinkadink/ComfyUI-Advanced-ControlNet: ControlNet scheduling and masking nodes with sliding context support",
+      "type": "Repo",
+      "url": "https://github.com/Kosinkadink/ComfyUI-Advanced-ControlNet",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "ComfyUI Tutorial for Beginners: Image-to-Video, Motion Control & Upscaling (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yuw8F4E4-7Y",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Acly/comfyui-tooling-nodes",
+      "type": "Repo",
+      "url": "https://github.com/Acly/comfyui-tooling-nodes",
+      "author": "Acly",
+      "level": 3
+    },
+    {
+      "title": "Best ComfyUI Upscaler Workflow | SDXL vs FLUX for Sharp AI Images",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=noyrZnIPhe8",
+      "author": "Vladimir Chopine [GeekatPlay]",
+      "level": 3
+    },
+    {
+      "title": "Create AUDIO REACTIVE VIDEO from Images | ComfyUI Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=O2s6NseXlMc",
+      "author": "Yvann Barbot",
+      "level": 3
+    },
+    {
+      "title": "ComfyUI: Face Detailer (Workflow Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_uaO7VOv3FA",
+      "author": "ControlAltAI",
+      "level": 3
+    },
+    {
+      "title": "Kosinkadink/ComfyUI-VideoHelperSuite: Nodes related to video workflows",
+      "type": "Repo",
+      "url": "https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "ComfyUI Tutorial for Beginners: Inpainting, Outpainting & Upscaling (2026)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=hFCuhcm37uY",
+      "author": "ComfyUI",
+      "level": 3
+    },
+    {
+      "title": "Fannovel16/ComfyUI-Frame-Interpolation: A custom node set for Video Frame Interpolation in ComfyUI.",
+      "type": "Repo",
+      "url": "https://github.com/Fannovel16/ComfyUI-Frame-Interpolation",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "nullquant/ComfyUI-BrushNet: ComfyUI BrushNet nodes",
+      "type": "Repo",
+      "url": "https://github.com/nullquant/ComfyUI-BrushNet",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "Flux Regional Prompting in ComfyUI with Conditioning Masks",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=ol7Kkn3cbvU",
+      "author": "Creative Exploration /w Purz",
+      "level": 3
+    },
+    {
+      "title": "kijai/ComfyUI-WanVideoWrapper",
+      "type": "Repo",
+      "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "kijai/ComfyUI-KJNodes: Various custom nodes for ComfyUI",
+      "type": "Repo",
+      "url": "https://github.com/kijai/ComfyUI-KJNodes",
+      "author": "kijai",
+      "level": 2
+    },
+    {
+      "title": "cubiq/ComfyUI_InstantID",
+      "type": "Repo",
+      "url": "https://github.com/cubiq/ComfyUI_InstantID",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "storyicon/comfyui_segment_anything",
+      "type": "Repo",
+      "url": "https://github.com/storyicon/comfyui_segment_anything",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "kijai/ComfyUI-Florence2: Inference Microsoft Florence2 VLM",
+      "type": "Repo",
+      "url": "https://github.com/kijai/ComfyUI-Florence2",
+      "author": "GitHub authors",
+      "level": 3
+    },
+    {
+      "title": "Hunyuan3D 2.0 and 2.1 in ComfyUI: Image to 3D Mesh Workflows - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/3d/hunyuan3D-2",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan2.1 Fun Control in ComfyUI: Video From Canny, Depth and Pose - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/fun-control",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "HiDream-I1 in ComfyUI: Text-to-Image Workflows - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/hidream/hidream-i1",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Ideogram 4.6 open weights in ComfyUI: text to image and edit - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/ideogram/ideogram-4-6",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Hunyuan Video in ComfyUI: Text-to-Video and Image-to-Video - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/hunyuan/hunyuan-video",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "TRELLIS.2 in ComfyUI: Image to 3D Models With PBR Textures - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/3d/trellis2",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "HiDream-E1 and E1.1 in ComfyUI: Instruct Image Editing - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/hidream/hidream-e1",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan Animate 2: Motion Transfer - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-animate-2",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan Dancer: Music to Dance Video Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-dancer",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Depth T2I Adapter in ComfyUI: Depth-Map Image Control - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/controlnet/depth-t2i-adapter",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Qwen-Image-Edit in ComfyUI: Text and Semantic Image Editing - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Frame Interpolation in ComfyUI: FILM and RIFE Workflows - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/frame-interpolation",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "BiRefNet v2 in ComfyUI: background removal for hair and wires - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/remove-background-birefnet-v2",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "SAM 3.1 in ComfyUI: Segment Anything in Images and Videos - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/video-segment-sam3",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Video Upscaling in ComfyUI: Models and Use Cases - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/video-upscale",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "VOID: Video Inpainting in ComfyUI - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/void-video-inpainting",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan2.1 Fun Camera in ComfyUI: Camera-Motion Video Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/fun-camera",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan2.1 FLF2V in ComfyUI: First and Last Frame Video Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-flf",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan2.1 InfiniteTalk in ComfyUI: Audio-Driven Lip Sync - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-infinitetalk",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan-Move in ComfyUI: Motion Control From Point Trajectories - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan-move",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Pixal3D in ComfyUI: Single-Image to PBR 3D Models - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/3d/pixal3d",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "FLUX.1 Krea Dev in ComfyUI: Text-to-Image Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/flux/flux1-krea-dev",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "PiD in ComfyUI: 4x Latent Upscale Without VAE Decode - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/nvidia/pid-latent-upscale",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "OmniGen2 in ComfyUI: Text-to-Image and Instruction Editing - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/omnigen/omnigen2",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Qwen-Image-Layered in ComfyUI: Image Layer Decomposition - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-layered",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Depth Anything 3 in ComfyUI: Depth, Pose, and 3D Reconstruction - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/utility/depth-anything-3",
+      "author": "Comfy Org",
+      "level": 3
+    },
+    {
+      "title": "Wan2.2-S2V in ComfyUI: Audio-Driven Video Generation - ComfyUI",
+      "type": "Course",
+      "url": "https://docs.comfy.org/tutorials/video/wan/wan2-2-s2v",
+      "author": "Comfy Org",
+      "level": 3
     }
   ]
 }

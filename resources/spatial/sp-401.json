@@ -882,6 +882,132 @@
       "type": "Article",
       "url": "https://dev.to/up_min_sparcs/dancing-pixels-building-an-immersive-audio-reactive-3d-web-experience-with-react-three-fiber-2ln6",
       "author": "Von Jorge"
+    },
+    {
+      "title": "Optimize Lots of Objects",
+      "type": "Docs",
+      "url": "https://threejs.org/manual/pages/optimize-lots-of-objects.html",
+      "author": "Three.js contributors",
+      "level": 3
+    },
+    {
+      "title": "Shadows",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/shadows.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Picking",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/picking.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Three.js Raycasting Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=QATefHrO4kg",
+      "author": "Dan Greenheck",
+      "level": 2
+    },
+    {
+      "title": "Loading a .GLTF File",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/load-gltf.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Creating a scene",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/creating-a-scene.html",
+      "author": "three.js",
+      "level": 1
+    },
+    {
+      "title": "Responsive Design",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/responsive.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "Multiple Canvases Multiple Scenes",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/multiple-scenes.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 Rendering to a Texture",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-render-to-texture.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "Post Processing",
+      "type": "Course",
+      "url": "https://threejs.org/manual/pages/post-processing.html",
+      "author": "three.js",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D Perspective",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-perspective.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Cameras",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-camera.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Directional Lighting",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-lighting-directional.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Point Lighting",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-lighting-point.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D - Spot Lighting",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-lighting-spot.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 - Scene Graph",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-scene-graph.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 3D Geometry - Lathe",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-3d-geometry-lathe.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
+    },
+    {
+      "title": "WebGL2 Load Obj",
+      "type": "Course",
+      "url": "https://webgl2fundamentals.org/webgl/lessons/webgl-load-obj.html",
+      "author": "WebGL2 Fundamentals",
+      "level": 2
     }
   ]
 }

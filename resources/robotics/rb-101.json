@@ -5746,6 +5746,216 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=UvrSZH1upx4",
       "author": "Smart Home Australia"
+    },
+    {
+      "title": "BME280 Environment - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/bme280_environment/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "ESP32 Water Leak Detector (with notification) - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/leak-detector-m5stickc/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Getting Started with ESPHome - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/guides/getting_started_hassio/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Infostripe - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/infostrip/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Introduction to dashboards - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/onboarding_dashboard/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Non-Invasive Power Meter - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/power_meter/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Sonoff Fish Pond Pump - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/sonoff-fishpond-pump/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Time & Temperature on OLED Display - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/display_time_temp_oled/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Add your first integration - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/integration/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Create your first automation - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/automation/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Set up presence detection with your phone - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/getting-started/presence-detection/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "Simple Garage Door - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/garage-door/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "patrickcollins12/esphome-fan-controller: ESPHome Fan Controller",
+      "type": "Repo",
+      "url": "https://github.com/patrickcollins12/esphome-fan-controller",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "chatziko/audioengine-a5-controller: Embedded controller for Audioengine A5+",
+      "type": "Repo",
+      "url": "https://github.com/chatziko/audioengine-a5-controller/",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Actions, Triggers, Conditions - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/automations/actions/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Get notified when a device needs a new battery - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/docs/templating/tutorial-battery-alerts/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "rmooreID/Home-Assistant-Appliance-Monitor",
+      "type": "Repo",
+      "url": "https://github.com/rmooreID/Home-Assistant-Appliance-Monitor/",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Tutorial: Show the average home temperature on your dashboard - Home Assistant",
+      "type": "Course",
+      "url": "https://www.home-assistant.io/docs/templating/tutorial-average-temperature/",
+      "author": "Home Assistant",
+      "level": 2
+    },
+    {
+      "title": "bruxy70/Home-Assistant-ESPHome-Weather-Station",
+      "type": "Repo",
+      "url": "https://github.com/bruxy70/Home-Assistant-ESPHome-Weather-Station",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "bruxy70/Irrigation-with-display: Garden irrigation based on Sonoff 4ch, with built-in Nextion display",
+      "type": "Repo",
+      "url": "https://github.com/bruxy70/Irrigation-with-display",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "ingbenna/AZ-Touch_esphome_thermostat: Little thermostat based on AZ-Touch hardware and esphome",
+      "type": "Repo",
+      "url": "https://github.com/ingbenna/AZ-Touch_esphome_thermostat/",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Overview | Integrating Home Assistant with Adafruit IO | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/integrating-adafruit-io-with-home-assistant/overview",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Overview | PyPortal MQTT Sensor Node/Control Pad for Home Assistant | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/pyportal-mqtt-sensor-node-control-pad-home-assistant/overview",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Templates - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/automations/templates/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "LVGL: Tips and Tricks - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/lvgl/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gio-dot/Washing-Machine-Sonoff-Pow-R2-Esphome · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/Gio-dot/Washing-Machine-Sonoff-Pow-R2-Esphome",
+      "author": "Авторы проекта",
+      "level": 2
+    },
+    {
+      "title": "Setting up RMT Devices",
+      "type": "Course",
+      "url": "https://esphome.io/guides/setting_up_rmt_devices/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "YAML Configuration in ESPHome",
+      "type": "Course",
+      "url": "https://esphome.io/guides/yaml/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Lambda Magic - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/lambda_magic/",
+      "author": "ESPHome",
+      "level": 2
+    },
+    {
+      "title": "Remote sensor with Mitsubishi CN105 heatpump - ESPHome - Smart Home Made Simple",
+      "type": "Course",
+      "url": "https://esphome.io/cookbook/mitsubishi_cn105_remote_temp/",
+      "author": "ESPHome",
+      "level": 2
     }
   ]
 }

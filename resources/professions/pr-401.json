@@ -9575,6 +9575,594 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=Di64ORk0oxg",
       "author": "Reforge"
+    },
+    {
+      "title": "AI Product Discovery: Real PM Workflows to Copy in 2026 | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/ai-workflows-for-product-discovery/",
+      "author": "Productboard",
+      "level": 3
+    },
+    {
+      "title": "Product Discovery Diary - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/product-discovery-diary/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Product Discovery With Live-Data Prototypes - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/product-discovery-with-live-data-prototypes/",
+      "author": "SVPG",
+      "level": 3
+    },
+    {
+      "title": "10 Tips to Nail a Product Roadmap Presentation | Atlassian",
+      "type": "Docs",
+      "url": "https://www.atlassian.com/agile/product-management/tips-for-presenting-product-roadmaps",
+      "author": "Atlassian",
+      "level": 2
+    },
+    {
+      "title": "Analyzing User Interviews: Practical Tips for Clear Insights",
+      "type": "Course",
+      "url": "https://www.aha.io/roadmapping/guide/how-to-analyze-user-interviews",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Build product roadmaps",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-product-roadmaps/",
+      "author": "Microsoft Learn",
+      "level": 2
+    },
+    {
+      "title": "Continuous Product Discovery: Bring Customer Insights Into Every Stage of Development",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/what-is-continuous-product-discovery",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Customer Interviews: Get the Most From Discovery Chats",
+      "type": "Course",
+      "url": "https://www.aha.io/roadmapping/guide/how-to-prepare-for-customer-interviews",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Customer Research Guide: How To Lead Effective User Interviews",
+      "type": "Course",
+      "url": "https://www.aha.io/roadmapping/guide/how-to-lead-effective-user-interviews",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Definition: What is Product Strategy? | Productboard",
+      "type": "Docs",
+      "url": "https://www.productboard.com/glossary/product-strategy/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Discovery Sprints - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/discovery-sprints/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Discovery When Working Remotely - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/discovery-when-working-remotely/",
+      "author": "SVPG",
+      "level": 3
+    },
+    {
+      "title": "Evaluation best practices | OpenAI API",
+      "type": "Docs",
+      "url": "https://platform.openai.com/docs/guides/evaluation-best-practices",
+      "author": "OpenAI",
+      "level": 2
+    },
+    {
+      "title": "Experimentation Design & Analysis | The GitLab Handbook",
+      "type": "Docs",
+      "url": "https://handbook.gitlab.com/handbook/product/groups/product-analysis/experimentation/",
+      "author": "GitLab",
+      "level": 3
+    },
+    {
+      "title": "Experimentation | The GitLab Handbook",
+      "type": "Docs",
+      "url": "https://handbook.gitlab.com/handbook/engineering/development/growth/experimentation/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "How to Prioritize a Product Backlog by Revenue | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/how-to-prioritize-a-product-backlog-by-revenue/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Innovation Questions: How To Get Useful Customer Feedback",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/idea-management/customer-questions-for-product-innovation",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Kano Survey for feature prioritization | The GitLab Handbook",
+      "type": "Docs",
+      "url": "https://handbook.gitlab.com/handbook/upstream-studios/experience-research/kano-model/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Planning Product Discovery - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/planning-product-discovery/",
+      "author": "SVPG",
+      "level": 3
+    },
+    {
+      "title": "Product discovery | Atlassian",
+      "type": "Docs",
+      "url": "https://www.atlassian.com/agile/product-management/discovery",
+      "author": "Atlassian",
+      "level": 2
+    },
+    {
+      "title": "Product Discovery: How It Drives Your Product Roadmap",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/how-product-discovery-influences-the-product-roadmap",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Prioritization Frameworks | Productboard",
+      "type": "Docs",
+      "url": "https://www.productboard.com/glossary/product-prioritization-frameworks/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Product Roadmapping Guide & Tips | Productboard",
+      "type": "Docs",
+      "url": "https://www.productboard.com/glossary/product-roadmap/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Product Strategy: How a Clear One Leads to Success",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-strategy",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Roadmap Planning: A Must-Have Guide for PMs",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/roadmap/ultimate-guide",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Technology roadmap | Atlassian",
+      "type": "Docs",
+      "url": "https://www.atlassian.com/agile/project-management/technology-roadmap",
+      "author": "Atlassian",
+      "level": 2
+    },
+    {
+      "title": "The Product Discovery Plan - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/product-discovery-plan/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Time-Boxing Product Discovery - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/time-boxing-product-discovery/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "What is a Product Strategy? [+How to Build One] | Atlassian",
+      "type": "Docs",
+      "url": "https://www.atlassian.com/agile/product-management/product-strategy",
+      "author": "Atlassian",
+      "level": 2
+    },
+    {
+      "title": "Product Testing: How To Test Your Product Before Launch",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/release-management/test-product-before-launch",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Roadmaps: How To Customize Them for Your Audience",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-roadmap/how-do-product-managers-build-the-right-roadmap",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Agile Roadmaps: What They Are and How To Build One",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/agile/agile-roadmap",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Writing the eval plan: AI Product Management lesson · NextGens Academy",
+      "type": "Course",
+      "url": "https://nextgens.io/learn/ai-pm/writing-the-eval-plan",
+      "author": "NextGens Academy",
+      "level": 2
+    },
+    {
+      "title": "Designing failure states: AI Product Management lesson · NextGens Academy",
+      "type": "Course",
+      "url": "https://nextgens.io/learn/ai-pm/designing-failure-states",
+      "author": "NextGens Academy",
+      "level": 2
+    },
+    {
+      "title": "Latency and cost as product constraints: AI Product Management lesson · NextGens Academy",
+      "type": "Course",
+      "url": "https://nextgens.io/learn/ai-pm/latency-and-cost-as-product-constraints",
+      "author": "NextGens Academy",
+      "level": 2
+    },
+    {
+      "title": "User Story Mapping: How To Create a User Story Map",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/release-management/what-is-user-story-mapping",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Human in the loop: choosing the level of control: AI Product Management lesson · NextGens Academy",
+      "type": "Course",
+      "url": "https://nextgens.io/learn/ai-pm/human-in-the-loop-choosing-the-level-of-control",
+      "author": "NextGens Academy",
+      "level": 2
+    },
+    {
+      "title": "Product Strategy - Insights - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/product-strategy-insights/",
+      "author": "SVPG",
+      "level": 3
+    },
+    {
+      "title": "Product Roadmap Example: 7 Real-World Samples | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/7-product-roadmap-examples/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Building a Single Source of Truth Product Roadmap | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/why-a-single-source-of-truth-is-critical-for-product-roadmapping/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "The secret ingredient to building a product roadmap? Collaboration. | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/the-secret-ingredient-to-building-a-product-roadmap-collaboration/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Product Feature Prioritization Tips | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/best-practices-for-better-product-feature-prioritization/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Discovery - Feedback - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/discovery-feedback/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Feature Prioritization: How to Prioritize the Right Features",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/release-management/prioritize-product-features",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Roadmap Communication: Sharing Plans With Customers",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-roadmap/how-to-communicate-your-product-roadmap-to-customers",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Feature Checklist: Steps for Defining Features",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/release-management/product-feature-checklist",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Business Roadmaps: Best Practices for Strategic Planning",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/roadmap/business-roadmap",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Discovery - Problem vs. Solution - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/discovery-problem-vs-solution/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Discovery vs. Design - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/discovery-vs-design/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Align your product roadmap to your company strategy | Productboard",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/align-your-product-roadmap-to-your-company-strategy/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Software Prototypes: 8 Examples Product Managers Can Use To Test Ideas",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/how-to-create-a-software-prototype",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Innovation Roadmaps: Best Practices for Product Teams",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/roadmap/innovation-roadmap",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Setting Product Goals: A Guide for PMs",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-strategy/goals",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Analyzing Product Strategy - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/analyzing-product-strategy/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Product Strategy - Management - Silicon Valley Product Group : Silicon Valley Product Group",
+      "type": "Article",
+      "url": "https://www.svpg.com/product-strategy-management/",
+      "author": "SVPG",
+      "level": 2
+    },
+    {
+      "title": "Research prioritization | The GitLab Handbook",
+      "type": "Docs",
+      "url": "https://handbook.gitlab.com/handbook/upstream-studios/experience-research/research-prioritization/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Cross Functional Prioritization | The GitLab Handbook",
+      "type": "Docs",
+      "url": "https://handbook.gitlab.com/handbook/product/product-processes/cross-functional-prioritization/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Customer Issues Prioritization Framework | The GitLab Handbook",
+      "type": "Docs",
+      "url": "https://handbook.gitlab.com/handbook/product/product-processes/customer-issues-prioritization-framework/",
+      "author": "GitLab",
+      "level": 2
+    },
+    {
+      "title": "Open vs closed models: AI Product Management lesson · NextGens Academy",
+      "type": "Course",
+      "url": "https://nextgens.io/learn/ai-pm/open-vs-closed-models",
+      "author": "NextGens Academy",
+      "level": 2
+    },
+    {
+      "title": "What's different about an AI spec: AI Product Management lesson · NextGens Academy",
+      "type": "Course",
+      "url": "https://nextgens.io/learn/ai-pm/what-s-different-about-an-ai-spec",
+      "author": "NextGens Academy",
+      "level": 2
+    },
+    {
+      "title": "The complete guide to agile metrics",
+      "type": "Article",
+      "url": "https://www.aha.io/roadmapping/guide/agile/agile-metrics",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "The Ultimate Guide to Product Management",
+      "type": "Article",
+      "url": "https://www.productboard.com/what-is-product-management/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Mastering Product Strategy",
+      "type": "Article",
+      "url": "https://www.romanpichler.com/training-courses/product-strategy-roadmap/",
+      "author": "Roman Pichler",
+      "level": 2
+    },
+    {
+      "title": "Product Management Job Hunt: How to get an Interview and Nail it",
+      "type": "Article",
+      "url": "https://www.mindtheproduct.com/product-management-job-hunt-how-to-get-an-interview-and-nail-it/",
+      "author": "Mind the Product",
+      "level": 2
+    },
+    {
+      "title": "Product Discovery Fundamentals",
+      "type": "Article",
+      "url": "https://www.producttalk.org/product-discovery-fundamentals-course/",
+      "author": "Product Talk",
+      "level": 2
+    },
+    {
+      "title": "AI Product Discovery Frameworks: How AI Is Changing the Way Teams Build",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/ai-product-discovery-frameworks/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Product Goals and Initiatives: Tips for Product Teams",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-strategy/what-are-product-goals-and-initiatives",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Validation: A Complete Guide for Product Teams",
+      "type": "Article",
+      "url": "https://www.productboard.com/blog/understanding-product-validation/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Continuous Discovery Habits",
+      "type": "Article",
+      "url": "https://www.producttalk.org/continuous-discovery-habits-book/",
+      "author": "Product Talk",
+      "level": 2
+    },
+    {
+      "title": "The GO Product Roadmap",
+      "type": "Article",
+      "url": "https://www.romanpichler.com/tools/the-go-product-roadmap/",
+      "author": "Roman Pichler",
+      "level": 2
+    },
+    {
+      "title": "How to implement scrum",
+      "type": "Article",
+      "url": "https://www.aha.io/roadmapping/guide/agile/how-to-implement-scrum",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Story-Based Customer Interviews",
+      "type": "Article",
+      "url": "https://www.producttalk.org/glossary-discovery-story-based-customer-interviews/",
+      "author": "Product Talk",
+      "level": 2
+    },
+    {
+      "title": "Guide: What is Product Management?",
+      "type": "Article",
+      "url": "https://www.productboard.com/the-ultimate-guide-to-product-management/",
+      "author": "Productboard",
+      "level": 2
+    },
+    {
+      "title": "Visual Product Roadmap: How To Showcase Plans Effectively",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-roadmap/visualize-data",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Positioning: Finding the Right Approach",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-strategy/what-is-product-positioning",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Stakeholder Alignment in Product Management: Getting Buy-In",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-management/how-product-managers-achieve-stakeholder-alignment",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Roadmaps: How To Build Your Annual Plan",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-roadmap/how-to-build-an-annual-product-roadmap",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Roadmapping Best Practices: Essential Elements of a Product Roadmap",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/roadmap/best-practices",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product Metrics: What They Are and Which Ones To Track",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/what-are-product-metrics",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Idea Management: How To Capture, Evaluate, and Prioritize Ideas",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/idea-management",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "User research: What It Is and How It Fits Into Product Discovery",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/what-is-user-research",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "Product-Market Fit: How Teams Can Measure and Achieve It",
+      "type": "Docs",
+      "url": "https://www.aha.io/roadmapping/guide/product-strategy/what-is-product-market-fit",
+      "author": "Aha!",
+      "level": 2
+    },
+    {
+      "title": "User Interviews",
+      "type": "Article",
+      "url": "https://www.producttalk.org/glossary-discovery-user-interviews/",
+      "author": "Product Talk",
+      "level": 2
+    },
+    {
+      "title": "How development teams implement kanban",
+      "type": "Article",
+      "url": "https://www.aha.io/roadmapping/guide/agile/how-development-teams-implement-kanban",
+      "author": "Aha!",
+      "level": 2
     }
   ]
 }

@@ -378,6 +378,230 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=8nQAKphXADU",
       "author": "Learn With Shopify"
+    },
+    {
+      "title": "Build a discounts UI with admin UI extensions",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/discounts/build-ui-extension",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Build a Shopify app using React Router",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/build?framework=reactRouter",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create an admin UI extension for a cart and checkout validation function",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/checkout/cart-checkout-validation/create-admin-ui-validation?extension=polaris",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create an Events subscription",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/events/get-started",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create checkout validation",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/checkout/cart-checkout-validation/create-checkout-validation?extension=react",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Automate Shopify inventory reordering with predictive analytics and Google Sheets | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/11799-automate-shopify-inventory-reordering-with-predictive-analytics-and-google-sheets/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Build a Discount Function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/discounts/build-discount-function?extension=javascript",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Managing high-risk orders with Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/shopify-flow",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Send low-stock Shopify reorder alerts with Google Sheets, Slack and Gmail | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/23540-send-low-stock-shopify-reorder-alerts-with-google-sheets-slack-and-gmail/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Manage webhook subscriptions",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/subscribe",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a post-purchase subscription",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/checkout/product-offers/create-a-post-purchase-subscription",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Create a marketing automation action",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/automations/create-marketing-automation-actions",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Verify webhook deliveries",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/verify-deliveries",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a Flow action",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/actions/create",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build for order action menus",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/customer-accounts/order-action-extensions/build-for-order-action-menus",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a Flow trigger",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/flow/triggers/create",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Shopify Help Center | Creating workflows in Shopify Flow manually or from a template",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/create/create-workflow",
+      "author": "Shopify",
+      "level": 1
+    },
+    {
+      "title": "Shopify Help Center | Retrying workflow runs in Shopify Flow",
+      "type": "Docs",
+      "url": "https://help.shopify.com/en/manual/shopify-flow/manage/manual-retry",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build a post-purchase product offer checkout extension",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/checkout/product-offers/build-a-post-purchase-offer",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build a fulfillment constraints function",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/orders-fulfillment/order-routing-apps/build-fulfillment-constraints-function",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Recover abandoned Shopify carts with OpenAI and SMTP data tables | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/22635-recover-abandoned-shopify-carts-with-openai-and-smtp-data-tables/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Build the configuration UI",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/flow/actions/build-config-ui",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Create a customer-facing purchase option portal",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/purchase-options/customer-portal/create-customer-portal",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Webhooks delivery structure",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/delivery-structure",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build a discount UI extension",
+      "type": "Course",
+      "url": "https://shopify.dev/docs/apps/build/pos/tutorials/build-discount-extension",
+      "author": "Shopify",
+      "level": 3
+    },
+    {
+      "title": "Run Shopify purchasing end to end with Gmail, Google Sheets and Claude | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/25413-run-shopify-purchasing-end-to-end-with-gmail-google-sheets-and-claude/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Automatically transfer Shopify order data to structured Airtable records | n8n workflow template",
+      "type": "Docs",
+      "url": "https://n8n.io/workflows/6494-automatically-transfer-shopify-order-data-to-structured-airtable-records/",
+      "author": "n8n",
+      "level": 3
+    },
+    {
+      "title": "Bulk import data with the GraphQL Admin API",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/apis/graphql-admin/bulk-operations/imports",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Build web pixels",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/marketing/build-web-pixels",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Discounts with network access in custom storefronts",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/discounts/network-access-in-cart",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Import B2B orders",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/b2b/import-orders",
+      "author": "Shopify",
+      "level": 2
+    },
+    {
+      "title": "Create a webhook subscription",
+      "type": "Docs",
+      "url": "https://shopify.dev/docs/apps/build/webhooks/get-started?deliveryMethod=https",
+      "author": "Shopify",
+      "level": 2
     }
   ]
 }

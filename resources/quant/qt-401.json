@@ -1836,6 +1836,321 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=TZdlqTlcgXc",
       "author": "PLOT"
+    },
+    {
+      "title": "6.2. Lesson: Vector Analysis - QGIS Documentation documentation",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/vector_analysis/basic_analysis.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "7.3. Lesson: Terrain Analysis - QGIS Documentation documentation",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/rasters/terrain_analysis.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "13. Module: Assessment - QGIS Documentation documentation",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/assessment/index.html",
+      "author": "QGIS",
+      "level": 3
+    },
+    {
+      "title": "Geometric manipulations - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/geometric_manipulations.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Lesson: Combining the Analyses",
+      "type": "Course",
+      "url": "https://docs.qgis.org/4.4/en/docs/training_manual/complete_analysis/analysis_combination.html",
+      "author": "QGIS project",
+      "level": 2
+    },
+    {
+      "title": "Projections - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/projections.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Set operations with overlay - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/set_operations.html",
+      "author": "GeoPandas",
+      "level": 3
+    },
+    {
+      "title": "Rapid Classification of Croplands | Google Earth Engine | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/classify-maizeland-ng",
+      "author": "Google Earth Engine",
+      "level": 3
+    },
+    {
+      "title": "Spatial indexing - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/spatial_indexing.html",
+      "author": "GeoPandas",
+      "level": 3
+    },
+    {
+      "title": "Sentinel-2 Cloud Masking with s2cloudless | Google Earth Engine | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/earth-engine/tutorials/community/sentinel-2-s2cloudless",
+      "author": "Google Earth Engine",
+      "level": 2
+    },
+    {
+      "title": "Merging data - GeoPandas 1.2.1 documentation",
+      "type": "Docs",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/mergingdata.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Spatial Joins - GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/spatial_joins.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Overlays - GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/overlays.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Plotting polygons with Folium - GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/polygon_plotting_with_folium.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "8.4. Lesson: Supplementary Exercise ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/analysis_exercise.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "2.4. Lesson: Symbology ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/symbology.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "Clip Vector Data with GeoPandas — GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/plot_clip.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Using GeoPandas with Rasterio to sample point data — GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/geopandas_rasterio_sample.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Creating a GeoDataFrame from a DataFrame with coordinates — GeoPandas 1.2.1 documentation",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/gallery/create_geopandas_from_pandas.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "2.2. Lesson: Adding your first layers ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/preparation.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "2.3. Lesson: Navigating the Map Canvas ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/basic_map/mapviewnavigation.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "3.1. Lesson: Vector Attribute Data ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/vector_classification/attribute_data.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "3.2. Lesson: Labels ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/vector_classification/label_tool.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "4.1. Lesson: Using Print Layout ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/map_composer/map_composer.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "4.2. Lesson: Creating a Dynamic Print Layout ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/map_composer/dynamic_layout.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "5.3. Lesson: Forms ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/create_vector_data/forms.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "5.4. Lesson: Actions ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/create_vector_data/actions.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "7.1. Lesson: Working with Raster Data ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/rasters/data_manipulation.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "7.2. Lesson: Changing Raster Symbology ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/rasters/changing_symbology.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "8.1. Lesson: Raster to Vector Conversion ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/raster_to_vector.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "8.2. Lesson: Combining the Analyses ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/complete_analysis/analysis_combination.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "9.1. Lesson: Installing and Managing Plugins ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/qgis_plugins/fetching_plugins.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "9.2. Lesson: Useful QGIS Plugins ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/qgis_plugins/plugin_examples.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "10.1. Lesson: Web Mapping Services ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/online_resources/wms.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "10.2. Lesson: Web Feature Services ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/online_resources/wfs.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "11.2. Lesson: Serving WMS ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/qgis_server/wms.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "12.1. Lesson: GRASS Setup ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/grass/grass_setup.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "12.2. Lesson: GRASS Tools ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/grass/grass_tools.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.3. Lesson: Digitizing Forest Stands ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/stands_digitizing.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.4. Lesson: Updating Forest Stands ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/updating_stands.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.5. Lesson: Systematic Sampling Design ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/systematic_sampling.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "14.6. Lesson: Creating Detailed Maps with the Atlas Tool ",
+      "type": "Course",
+      "url": "https://docs.qgis.org/3.40/en/docs/training_manual/forestry/forest_maps.html",
+      "author": "QGIS",
+      "level": 2
+    },
+    {
+      "title": "Aggregation with dissolve #",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/aggregation_with_dissolve.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Re-projecting using GDAL with Rasterio and Fiona #",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/reproject_fiona.html",
+      "author": "GeoPandas",
+      "level": 2
+    },
+    {
+      "title": "Migration from PyGEOS geometry backend to Shapely 2.0 #",
+      "type": "Course",
+      "url": "https://geopandas.org/en/stable/docs/user_guide/pygeos_to_shapely.html",
+      "author": "GeoPandas",
+      "level": 2
     }
   ]
 }

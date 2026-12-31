@@ -1950,6 +1950,426 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=xvVvBKk9dN4",
       "author": "Lazy Tech Geek"
+    },
+    {
+      "title": "AI Magic Wand with TensorFlow Lite for Microcontrollers and Arduino | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/magicwand",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Build a Matter device | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/matter-device",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Build a Matter virtual device | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/matter-device-virtual",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Build a mobile app using the Home APIs on Android | Home APIs - Android | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/home-apis-android-build-mobile-app",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Build and deploy a custom object detection model with TensorFlow Lite (Android) | Google for Developers",
+      "type": "Course",
+      "url": "https://developers.google.com/codelabs/tflite-object-detection-android",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "edge-ai-tinyml/camera-image-classification-esp32.mdx at main · SiliconWit/edge-ai-tinyml",
+      "type": "Course",
+      "url": "https://github.com/SiliconWit/edge-ai-tinyml/blob/main/camera-image-classification-esp32.mdx",
+      "author": "SiliconWit",
+      "level": 3
+    },
+    {
+      "title": "edgeimpulse/example-ming-stack: MING stack with Edge Impulse running on Docker for Arduino UNO Q",
+      "type": "Repo",
+      "url": "https://github.com/edgeimpulse/ei-ming-stack-example",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "edgeimpulse/workshop-arduino-tinyml-roshambo",
+      "type": "Repo",
+      "url": "https://github.com/edgeimpulse/workshop-arduino-tinyml-roshambo",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Image classification - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/image-classification",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Make a smart webcam in JavaScript with a TensorFlow.js pre-trained Machine Learning model | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/tensorflowjs-object-detection",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Matter Scenes Quick Start Guide | Matter Application Development | Silicon Labs Matter | v2.8.0 | Silicon Labs",
+      "type": "Course",
+      "url": "https://docs.silabs.com/matter/2.8.0/matter-application-development/matter-scenes-quick-start-guide",
+      "author": "Silicon Labs",
+      "level": 3
+    },
+    {
+      "title": "Object detection with bounding boxes - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/object-detection-bounding-boxes",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "Recognize text and facial features with ML Kit: Android | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/codelabs/mlkit-android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "ShawnHymel/openmv-lego-brick-finder",
+      "type": "Repo",
+      "url": "https://github.com/ShawnHymel/openmv-lego-brick-finder",
+      "author": "Shawn Hymel",
+      "level": 2
+    },
+    {
+      "title": "Visual anomaly detection - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/visual-anomaly-detection",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "wiki-documents/sites/en/docs/Sensor/SeeedStudio_XIAO/SeeedStudio_XIAO_ESP32S3/Application/Edgeimpulse/Image_classification_project.md at docusaurus-version · Seeed-Studio/wiki-documents",
+      "type": "Course",
+      "url": "https://github.com/Seeed-Studio/wiki-documents/blob/docusaurus-version/sites/en/docs/Sensor/SeeedStudio_XIAO/SeeedStudio_XIAO_ESP32S3/Application/Edgeimpulse/Image_classification_project.md",
+      "author": "Seeed Studio",
+      "level": 2
+    },
+    {
+      "title": "Abhislit/ESP32-CAM-TinyML-Image-Classification---Fruits-vs-Veggies",
+      "type": "Repo",
+      "url": "https://github.com/Abhislit/ESP32-CAM-TinyML-Image-Classification---Fruits-vs-Veggies",
+      "author": "Abhislit",
+      "level": 2
+    },
+    {
+      "title": "apicov/esp32s3_cam_mqtt",
+      "type": "Repo",
+      "url": "https://github.com/apicov/esp32s3_cam_mqtt",
+      "author": "Apicov",
+      "level": 2
+    },
+    {
+      "title": "soham-2020/Edge-Visual-Inspection-ESP32",
+      "type": "Repo",
+      "url": "https://github.com/soham-2020/Edge-Visual-Inspection-ESP32",
+      "author": "Soham Vashistha",
+      "level": 3
+    },
+    {
+      "title": "Build a handwritten digit classifier Android app with MediaPipe Tasks | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/mp-digit-classifier-android",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Object detection with centroids - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/object-detection-centroids",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "Build an Android App for Matter | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/matter-sample-app",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "Motion recognition with anomaly detection - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/motion-recognition",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Keyword spotting - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/keyword-spotting",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Sound recognition - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/sound-recognition",
+      "author": "Edge Impulse",
+      "level": 2
+    },
+    {
+      "title": "Visual regression - Edge Impulse Documentation",
+      "type": "Course",
+      "url": "https://docs.edgeimpulse.com/tutorials/end-to-end/visual-regression",
+      "author": "Edge Impulse",
+      "level": 3
+    },
+    {
+      "title": "Coral Edge TPU with MQTT on a Raspberry Pi | ConnectMQ",
+      "type": "Course",
+      "url": "https://connectmq.com/blog/coral-edge-tpu/",
+      "author": "ConnectMQ",
+      "level": 3
+    },
+    {
+      "title": "tinyML/README.md at master · wxarm/tinyML",
+      "type": "Course",
+      "url": "https://github.com/wxarm/tinyML/blob/master/README.md",
+      "author": "Arm / wxarm",
+      "level": 3
+    },
+    {
+      "title": "Overview | Running TensorFlow Lite Object Recognition on the Raspberry Pi 4 or Pi 5 | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/running-tensorflow-lite-on-the-raspberry-pi-4?view=all",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Home Assistant | Zigbee2MQTT",
+      "type": "Docs",
+      "url": "https://www.zigbee2mqtt.io/guide/usage/integrations/home_assistant.html",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "Enable local fulfillment for Cloud-to-cloud integrations | Google Home Developers",
+      "type": "Course",
+      "url": "https://developers.home.google.com/codelabs/smarthome-local",
+      "author": "Google Home",
+      "level": 3
+    },
+    {
+      "title": "How to deploy YOLO11n - - - ESP-DL User Guide latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_yolo11n.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "Overview | Raspberry Pi + Teachable Machine = Teachable Pi | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/teachable-machine-raspberry-pi-tensorflow-camera?view=all",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "How to deploy YOLO11n-pose - - - ESP-DL User Guide latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_yolo11n-pose.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "Overview | CircuitPython OctoPrint Controller and Monitor | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/circuitpython-octoprint-controller-and-monitor?view=all",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "expert-projects/readme/prototype-and-concept-projects/getting-started-openmv-rt1062.md at main · edgeimpulse/expert-projects",
+      "type": "Course",
+      "url": "https://github.com/edgeimpulse/expert-projects/blob/main/readme/prototype-and-concept-projects/getting-started-openmv-rt1062.md",
+      "author": "Edge Impulse / Roni Bandini",
+      "level": 2
+    },
+    {
+      "title": "7.3. Hello BlazeFace - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/ml/foundations/hello-blazeface.html",
+      "author": "OpenMV",
+      "level": 2
+    },
+    {
+      "title": "Support new devices | Zigbee2MQTT",
+      "type": "Docs",
+      "url": "https://www.zigbee2mqtt.io/advanced/support-new-devices/01_support_new_devices.html",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "How to deploy MobileNetV2 -  -  — ESP-DL User Guide latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_deploy_mobilenetv2.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "Networking with the wifi module | Networking in CircuitPython | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/networking-in-circuitpython/networking-with-the-wifi-module",
+      "author": "Adafruit",
+      "level": 1
+    },
+    {
+      "title": "GitHub - SairamKotekar/Embedded-TinyML-Object-Detection · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/SairamKotekar/Embedded-TinyML-Object-Detection",
+      "author": "Sairam Kotekar",
+      "level": 3
+    },
+    {
+      "title": "Getting started | Zigbee2MQTT",
+      "type": "Course",
+      "url": "https://www.zigbee2mqtt.io/guide/getting-started/",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "MQTT TCP Example -  -  — ESP-Techpedia latest documentation",
+      "type": "Course",
+      "url": "https://docs.espressif.com/projects/esp-techpedia/en/latest/esp-friends/get-started/case-study/protocols-examples/mqtt-examples/mqtt-tcp-example.html",
+      "author": "Espressif",
+      "level": 2
+    },
+    {
+      "title": "Getting Started on Adafruit IO | MQTT, Adafruit IO & You! | Adafruit Learning System",
+      "type": "Course",
+      "url": "https://learn.adafruit.com/mqtt-adafruit-io-and-you/getting-started-on-adafruit-io",
+      "author": "Adafruit",
+      "level": 2
+    },
+    {
+      "title": "Image Recognition with TinyML, Nano 33 BLE and OV7670 - Hackster.io",
+      "type": "Article",
+      "url": "https://www.hackster.io/umpheki/image-recognition-with-tinyml-nano-33-ble-and-ov7670-084b2a",
+      "author": "Hackster / Umpheki",
+      "level": 2
+    },
+    {
+      "title": "5.25. Finding blobs - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/finding/blobs.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.28. QR codes and AprilTags - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/decoding/qr-apriltag.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "2. Developing with ESP Zigbee SDK - ESP32 -  — ESP Zigbee SDK latest documentation",
+      "type": "Docs",
+      "url": "https://docs.espressif.com/projects/esp-zigbee-sdk/en/latest/esp32/developing.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "7.14. YOLOv8 walkthrough - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/ml/postprocessing/yolov8-walkthrough.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "Binding | Zigbee2MQTT",
+      "type": "Docs",
+      "url": "https://www.zigbee2mqtt.io/guide/usage/binding.html",
+      "author": "Zigbee2MQTT",
+      "level": 2
+    },
+    {
+      "title": "5.11. Frame differencing - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/pixel-math/frame-differencing.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.14. Gaussian smoothing and edges - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/filters/gaussian-and-edges.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.15. Morphological operations - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/filters/morphology.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.20. Regression and similarity - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/analysis/regression-and-similarity.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.22. Lens and perspective correction - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/transforms/lens-and-perspective.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.23. Perspective correction - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/transforms/perspective-correction.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.30. Template matching - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/matching/template-and-similarity.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "5.31. Displacement matching - OpenMV MicroPython 1.28 documentation",
+      "type": "Docs",
+      "url": "https://docs.openmv.io/dev/openmvcam/tutorial/image/matching/displacement-and-keypoints.html",
+      "author": "OpenMV",
+      "level": 3
+    },
+    {
+      "title": "How to quantize model -  -  — ESP-DL User Guide latest documentation",
+      "type": "Docs",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_quantize_model.html",
+      "author": "Espressif",
+      "level": 3
+    },
+    {
+      "title": "How to load & test & profile model -  -  — ESP-DL User Guide latest documentation",
+      "type": "Docs",
+      "url": "https://docs.espressif.com/projects/esp-dl/en/latest/tutorials/how_to_load_test_profile_model.html",
+      "author": "Espressif",
+      "level": 3
     }
   ]
 }

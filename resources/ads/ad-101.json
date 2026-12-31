@@ -2688,6 +2688,132 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=7lSrLTSzfAU",
       "author": "Pablo Valdivia"
+    },
+    {
+      "title": "Create a video experiment - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/10436762?hl=en",
+      "author": "Google",
+      "level": 3
+    },
+    {
+      "title": "How to create a split test | TikTok Ads Manager",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/create-split-test?lang=en",
+      "author": "TikTok",
+      "level": 2
+    },
+    {
+      "title": "Set up a custom experiment - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6261395/set-up-a-campaign-experiment",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Set up an ad variation - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7439892/set-up-an-ad-variation",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Test with confidence with the Experiments page",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7281575",
+      "author": "Google Ads Help",
+      "level": 2
+    },
+    {
+      "title": "Ad measurement: A/B testing ads on Facebook and Instagram | Meta for Business",
+      "type": "Docs",
+      "url": "https://business.facebook.com/business/measurement/ab-testing/",
+      "author": "Meta",
+      "level": 2
+    },
+    {
+      "title": "About Bidding & Optimization Split Testing | TikTok Ads Manager",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/about-bidding-and-optimization-split-testing-for-your-upgraded-smart",
+      "author": "TikTok",
+      "level": 2
+    },
+    {
+      "title": "About Split Testing | TikTok Ads Manager",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/split-testing",
+      "author": "TikTok",
+      "level": 2
+    },
+    {
+      "title": "Create A/B experiments for Demand Gen campaigns - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/13719071?hl=en",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "About Performance Max optimization experiments: Asset testing - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16030588?hl=en",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Monitor your experiments - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/6318747",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Ad Testing Guide: Optimize Campaigns & Maximize ROI",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/business/en-US/guides/ad-testing-guide",
+      "author": "TikTok",
+      "level": 2
+    },
+    {
+      "title": "About AI Max experiments - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/16450159",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Monitor your ad variations - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7438745",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Split Testing Variables | TikTok Ads Manager",
+      "type": "Docs",
+      "url": "https://ads.tiktok.com/resources/help/article/split-testing-variables?lang=en",
+      "author": "TikTok",
+      "level": 2
+    },
+    {
+      "title": "About ad variations - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/7438541",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "App Uplift experiment best practices - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/14074599",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "The statistical methodology behind experiments - Google Ads Help",
+      "type": "Docs",
+      "url": "https://support.google.com/google-ads/answer/9232676",
+      "author": "Google",
+      "level": 3
     }
   ]
 }

@@ -336,6 +336,181 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=JW1cDqbaTJE",
       "author": "Quantrove"
+    },
+    {
+      "title": "Automated Content Location with AI | GhostFlow Story | Make",
+      "type": "Article",
+      "url": "https://www.make.com/success-stories/automated-content-locatiozation-with-ai-ghostflow",
+      "author": "Make",
+      "level": 3
+    },
+    {
+      "title": "Greyt cuts document processing time 95% with Make | Make",
+      "type": "Article",
+      "url": "https://www.make.com/success-stories/greyt-make-success-ai-powered-automation",
+      "author": "Make",
+      "level": 3
+    },
+    {
+      "title": "How Daxium saves 50 days annually & $20K with Make | Make",
+      "type": "Article",
+      "url": "https://www.make.com/success-stories/make-daxium-alegria-group-success-story",
+      "author": "Make",
+      "level": 3
+    },
+    {
+      "title": "How Easy Aiz saves 100+ hours a month with AI and Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/easy-aiz-scaled-content-creation-with-ai-and-zapier/",
+      "author": "Zapier",
+      "level": 3
+    },
+    {
+      "title": "How Freshy scaled support for 2,800+ sites with AI",
+      "type": "Article",
+      "url": "https://zapier.com/blog/freshy-scaled-supports-ops-with-automation/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How Youtech made phone revenue visible with Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/youtech-phone-revenue-attribution/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How Dropsolid enhances digital experiences with n8n",
+      "type": "Article",
+      "url": "https://n8n.io/case-studies/dropsolid/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "How ITNT Media Group runs an AI driven business on n8n",
+      "type": "Article",
+      "url": "https://n8n.io/case-studies/itnt-media-group/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "How we reduced client onboarding time to 5 minutes using Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-our-agency-uses-zapier-to-onboard-clients/",
+      "author": "Franbeau Rhaz Beduya / Zapier",
+      "level": 2
+    },
+    {
+      "title": "The get(map)) use case · Make Academy",
+      "type": "Course",
+      "url": "https://academy-content.make.com/courses/make-intermediate-get-map/04-the-get-map-use-case/",
+      "author": "Make Academy",
+      "level": 2
+    },
+    {
+      "title": "n8n-docs/docs/get-started/build-your-first-workflow.md at main · n8n-io/n8n-docs",
+      "type": "Course",
+      "url": "https://github.com/n8n-io/n8n-docs/blob/main/docs/get-started/build-your-first-workflow.md",
+      "author": "n8n",
+      "level": 1
+    },
+    {
+      "title": "How to add logic and filters to Zaps to close deals | Zapier",
+      "type": "Docs",
+      "url": "https://zapier.com/blog/use-logic-and-filters-to-close-deals/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How Scentia Saves 10/hrs a Week with Client Onboarding Automation | Make",
+      "type": "Article",
+      "url": "https://www.make.com/success-stories/customer-onboarding-automation-case-study",
+      "author": "Make",
+      "level": 2
+    },
+    {
+      "title": "Case study System AI",
+      "type": "Article",
+      "url": "https://n8n.io/case-studies/system-ai/",
+      "author": "n8n",
+      "level": 2
+    },
+    {
+      "title": "Automation helped this Australian marketing agency run hundreds of profitable campaigns",
+      "type": "Article",
+      "url": "https://zapier.com/blog/automation-to-share-leads-with-clients/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How #makeitfuture Tripled AI Support Resolution Rate with Make | Make",
+      "type": "Article",
+      "url": "https://www.make.com/success-stories/how-makeitfuture-tripled-ai-accuracy-with-make",
+      "author": "Make",
+      "level": 2
+    },
+    {
+      "title": "How automation helped a pet resort save 20 hours a week",
+      "type": "Article",
+      "url": "https://zapier.com/blog/automation-helped-a-pet-resort-save-and-scale/",
+      "author": "Zapier",
+      "level": 3
+    },
+    {
+      "title": "How Datatoolbox Uses Make To Save Hundreds Of Hours And Cut Costs By 90% | Make",
+      "type": "Article",
+      "url": "https://www.make.com/success-stories/datatoolbox-uses-make-save-hundreds-hours",
+      "author": "Make",
+      "level": 2
+    },
+    {
+      "title": "Client onboarding automation for financial advisors | Zapier",
+      "type": "Docs",
+      "url": "https://zapier.com/blog/client-onboarding-for-financial-advisors/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "A Digital Agency Saves 30 Hours a Week Automating with ManyChat and Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/messenger-funnels/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How to get the most out of Zapier workflows for your team",
+      "type": "Article",
+      "url": "https://zapier.com/blog/build-zap-workflows-for-teams/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How Evan Nison transformed his agency with Zapier MCP",
+      "type": "Article",
+      "url": "https://zapier.com/blog/evan-nison-transformed-agency-with-zapier-mcp/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How SmartClick helps clients grow their revenue with Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/smartclick-systems-automates-millions-in-revenue/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How a freelancer automated her client onboarding and grew her business | Zapier",
+      "type": "Article",
+      "url": "https://zapier.com/blog/shweta-dawar-automate-client-onboarding/",
+      "author": "Zapier",
+      "level": 2
+    },
+    {
+      "title": "How a digital marketing agency books more clients using Zapier Canvas",
+      "type": "Article",
+      "url": "https://zapier.com/blog/how-chatham-oaks-books-clients-with-zapier-canvas/",
+      "author": "Zapier",
+      "level": 2
     }
   ]
 }

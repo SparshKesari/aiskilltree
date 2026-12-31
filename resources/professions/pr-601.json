@@ -16877,6 +16877,790 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/a221d22ff6a33599142c8299c7ed06bb-Abstract-Conference.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Fluent Syntax Guide",
+      "type": "Docs",
+      "url": "https://projectfluent.org/fluent/guide/print.html",
+      "author": "Project Fluent",
+      "level": 2
+    },
+    {
+      "title": "Implementing localization to your Svelte App: A step-by-step guide | Tolgee",
+      "type": "Course",
+      "url": "https://tolgee.io/blog/implementing-localization-to-your-svelte-app",
+      "author": "Tolgee",
+      "level": 2
+    },
+    {
+      "title": "Internationalization (I18n) - Ruby on Rails Guides",
+      "type": "Docs",
+      "url": "https://guides.rubyonrails.org/i18n.html",
+      "author": "Rails",
+      "level": 2
+    },
+    {
+      "title": "Localization Guide - How to Translate Your Website Into Different World Languages [Full Book]",
+      "type": "Course",
+      "url": "https://www.freecodecamp.org/news/localization-book-how-to-translate-your-website/",
+      "author": "freeCodeCamp",
+      "level": 1
+    },
+    {
+      "title": "Next.js App Router internationalization (i18n) - Internationalization (i18n) for Next.js",
+      "type": "Course",
+      "url": "https://next-intl.dev/docs/getting-started/app-router",
+      "author": "next-intl",
+      "level": 2
+    },
+    {
+      "title": "Quickstart - OpenNMT-py documentation",
+      "type": "Course",
+      "url": "https://opennmt.net/OpenNMT-py/quickstart.html",
+      "author": "OpenNMT",
+      "level": 3
+    },
+    {
+      "title": "Translation | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/topics/i18n/translation/",
+      "author": "Django",
+      "level": 2
+    },
+    {
+      "title": "Translation · Hugging Face",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/nlp-course/chapter7/4",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "argosopentech/argos-translate: Open-source offline translation library written in Python",
+      "type": "Repo",
+      "url": "https://github.com/argosopentech/argos-translate",
+      "author": "Argos Open Technologies",
+      "level": 3
+    },
+    {
+      "title": "Component Interpolation | Vue I18n",
+      "type": "Docs",
+      "url": "https://vue-i18n.intlify.dev/guide/advanced/component",
+      "author": "Vue I18n",
+      "level": 2
+    },
+    {
+      "title": "Contexts (GNU gettext utilities)",
+      "type": "Docs",
+      "url": "https://www.gnu.org/software/gettext/manual/html_node/Contexts.html",
+      "author": "GNU",
+      "level": 2
+    },
+    {
+      "title": "Continuous localization - Weblate 2027.1.0 documentation",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/admin/continuous.html",
+      "author": "Weblate",
+      "level": 2
+    },
+    {
+      "title": "Creating HTML Pages in Arabic, Hebrew and Other Right-to-left Scripts (tutorial)",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/tutorials/bidi-xhtml/index.en.html",
+      "author": "W3C Internationalization",
+      "level": 2
+    },
+    {
+      "title": "Declaring language in HTML",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/questions/qa-html-language-declarations",
+      "author": "W3C",
+      "level": 1
+    },
+    {
+      "title": "Format localization | Django documentation | Django",
+      "type": "Docs",
+      "url": "https://docs.djangoproject.com/en/5.2/topics/i18n/formatting/",
+      "author": "Django Software Foundation",
+      "level": 2
+    },
+    {
+      "title": "Getting started | Vue I18n",
+      "type": "Course",
+      "url": "https://vue-i18n.intlify.dev/guide/essentials/started",
+      "author": "Vue I18n",
+      "level": 2
+    },
+    {
+      "title": "Giving good feedback - Documentation for Mozilla localizers",
+      "type": "Docs",
+      "url": "https://mozilla-l10n.github.io/localizer-documentation/community/l10n_feedback.html",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "google-research/mt-metrics-eval",
+      "type": "Repo",
+      "url": "https://github.com/google-research/mt-metrics-eval",
+      "author": "Google Research",
+      "level": 3
+    },
+    {
+      "title": "Inline markup and bidirectional text in HTML",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/articles/inline-bidi-markup/",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Installation | FormatJS",
+      "type": "Docs",
+      "url": "https://formatjs.github.io/docs/getting-started/installation/",
+      "author": "FormatJS",
+      "level": 2
+    },
+    {
+      "title": "Internationalization Quick Tips for the Web",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/quicktips/",
+      "author": "W3C",
+      "level": 1
+    },
+    {
+      "title": "Localization | Laravel PHP 12.x",
+      "type": "Docs",
+      "url": "https://laravel.com/docs/12.x/localization",
+      "author": "Laravel",
+      "level": 2
+    },
+    {
+      "title": "M2M100 · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/transformers/model_doc/m2m_100",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "MarianMT · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/transformers/model_doc/marian",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Mark Keywords (GNU gettext utilities)",
+      "type": "Docs",
+      "url": "https://www.gnu.org/software/gettext/manual/html_node/Mark-Keywords.html",
+      "author": "GNU",
+      "level": 2
+    },
+    {
+      "title": "Overview - Fluent DOML10n",
+      "type": "Docs",
+      "url": "https://projectfluent.org/dom-l10n-documentation/",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "Plural forms (GNU gettext utilities)",
+      "type": "Docs",
+      "url": "https://www.gnu.org/software/gettext/manual/html_node/Plural-forms.html",
+      "author": "GNU",
+      "level": 2
+    },
+    {
+      "title": "Pluralization | Vue I18n",
+      "type": "Docs",
+      "url": "https://vue-i18n.intlify.dev/guide/essentials/pluralization",
+      "author": "Vue I18n",
+      "level": 2
+    },
+    {
+      "title": "Strings and bidi",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/strings-and-bidi/",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Structural markup and right-to-left text in HTML",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/questions/qa-html-dir",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Testing localization of Mozilla projects - Documentation for Mozilla localizers",
+      "type": "Docs",
+      "url": "https://mozilla-l10n.github.io/localizer-documentation/products/l10n_testing.html",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "translate/translate: Useful localization tools with Python API for building localization & translation systems",
+      "type": "Repo",
+      "url": "https://github.com/translate/translate",
+      "author": "Translate Toolkit",
+      "level": 3
+    },
+    {
+      "title": "Working with language in HTML (tutorial)",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/tutorials/language-decl/index.var",
+      "author": "W3C Internationalization",
+      "level": 2
+    },
+    {
+      "title": "ymoslem/Adaptive-MT-LLM-Fine-tuning: Fine-tuning Open-Source LLMs for Adaptive Machine Translation",
+      "type": "Repo",
+      "url": "https://github.com/ymoslem/Adaptive-MT-LLM-Fine-tuning",
+      "author": "Yasmin Moslem",
+      "level": 4
+    },
+    {
+      "title": "ymoslem/DesktopTranslator",
+      "type": "Repo",
+      "url": "https://github.com/ymoslem/DesktopTranslator",
+      "author": "Yasmin Moslem",
+      "level": 3
+    },
+    {
+      "title": "ymoslem/MT-Preparation: Machine Translation (MT) Preparation Scripts",
+      "type": "Repo",
+      "url": "https://github.com/ymoslem/MT-Preparation",
+      "author": "Yasmin Moslem",
+      "level": 3
+    },
+    {
+      "title": "Optum/nmt",
+      "type": "Repo",
+      "url": "https://github.com/Optum/nmt",
+      "author": "Optum",
+      "level": 3
+    },
+    {
+      "title": "Gettext Tutorial: How to Use Gettext for App Translation & Python i18n | Lokalise Integration",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_pDZzE6Yvn4",
+      "author": "Lokalise",
+      "level": 2
+    },
+    {
+      "title": "YuriBalashov/eamt2026-eval-tutorial",
+      "type": "Repo",
+      "url": "https://github.com/YuriBalashov/eamt2026-eval-tutorial",
+      "author": "Yuri Balashov",
+      "level": 3
+    },
+    {
+      "title": "Localize your app | App architecture | Android Developers",
+      "type": "Docs",
+      "url": "https://developer.android.com/guide/topics/resources/localization",
+      "author": "Android Developers",
+      "level": 2
+    },
+    {
+      "title": "Create satellite assemblies - .NET | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/extensions/create-satellite-assemblies",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Cli | FormatJS",
+      "type": "Docs",
+      "url": "https://formatjs.github.io/docs/tooling/cli/",
+      "author": "FormatJS",
+      "level": 2
+    },
+    {
+      "title": "WWDC25: Code-along: Explore localization with Xcode | Apple",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=dcfrrz9iCEE",
+      "author": "Apple Developer",
+      "level": 2
+    },
+    {
+      "title": "ondrejklejch/MT-ComparEval: Tool for comparison and evaluation of machine translation.",
+      "type": "Repo",
+      "url": "https://github.com/ondrejklejch/MT-ComparEval",
+      "author": "Ondřej Klejch",
+      "level": 3
+    },
+    {
+      "title": "Tutorial - Joey NMT 1.2 documentation",
+      "type": "Course",
+      "url": "https://joeynmt.readthedocs.io/en/latest/tutorial.html",
+      "author": "JoeyNMT",
+      "level": 3
+    },
+    {
+      "title": "Internationalizing Flutter apps",
+      "type": "Course",
+      "url": "https://docs.flutter.dev/ui/internationalization",
+      "author": "Flutter",
+      "level": 2
+    },
+    {
+      "title": "SapienzaNLP/ea-mt-eval",
+      "type": "Repo",
+      "url": "https://github.com/SapienzaNLP/ea-mt-eval",
+      "author": "SapienzaNLP",
+      "level": 3
+    },
+    {
+      "title": "Marian :: Training with Marian",
+      "type": "Course",
+      "url": "https://marian-nmt.github.io/examples/training-overview",
+      "author": "Marian NMT",
+      "level": 3
+    },
+    {
+      "title": "pmichel31415/jsalt-2019-mt-tutorial: MT Tutorial for the JSALT 2019 Summer School",
+      "type": "Course",
+      "url": "https://github.com/pmichel31415/jsalt-2019-mt-tutorial",
+      "author": "JSALT",
+      "level": 3
+    },
+    {
+      "title": "Evaluation of MT with automatic metrics using Sacrebleu and COMET · mtuoc/MTUOC-Machine-Translation-Practical-Course Wiki",
+      "type": "Course",
+      "url": "https://github.com/mtuoc/MTUOC-Machine-Translation-Practical-Course/wiki/Evaluation-of-MT-with-automatic-metrics-using-Sacrebleu-and-COMET",
+      "author": "MTUOC",
+      "level": 3
+    },
+    {
+      "title": "ankushhKapoor/transformer-from-scratch",
+      "type": "Repo",
+      "url": "https://github.com/ankushhKapoor/transformer-from-scratch/",
+      "author": "Ankush Kapoor",
+      "level": 3
+    },
+    {
+      "title": "Internationalization - Sphinx documentation",
+      "type": "Course",
+      "url": "https://sphinx-doc.org/en/master/usage/advanced/intl.html",
+      "author": "Sphinx",
+      "level": 2
+    },
+    {
+      "title": "Internationalization",
+      "type": "Docs",
+      "url": "https://nextjs.org/docs/app/guides/internationalization",
+      "author": "Next.js",
+      "level": 2
+    },
+    {
+      "title": "hunterschep/TAME-MT: Training-Aware Machine Translation Evaluation",
+      "type": "Repo",
+      "url": "https://github.com/hunterschep/TAME-MT",
+      "author": "TAME-MT",
+      "level": 3
+    },
+    {
+      "title": "Unbabel/MT-Telescope",
+      "type": "Repo",
+      "url": "https://github.com/Unbabel/MT-Telescope",
+      "author": "Unbabel",
+      "level": 3
+    },
+    {
+      "title": "Statistical Machine Translation and Automatic Evaluation",
+      "type": "Course",
+      "url": "https://nlp.lsi.upc.edu/lrec-mttutorial/",
+      "author": "Universitat Politècnica de Catalunya",
+      "level": 3
+    },
+    {
+      "title": "A complete guide to i18n in Python · Matt Layman",
+      "type": "Course",
+      "url": "https://www.mattlayman.com/blog/i18n",
+      "author": "Matt Layman",
+      "level": 2
+    },
+    {
+      "title": "Internationalization and localization with webapp2 - webapp2 3.0.0b1 documentation",
+      "type": "Course",
+      "url": "https://webapp2.readthedocs.io/en/latest/tutorials/i18n.html",
+      "author": "webapp2",
+      "level": 2
+    },
+    {
+      "title": "Localizing Applications | MonoDevelop",
+      "type": "Docs",
+      "url": "https://www.monodevelop.com/documentation/localizing-applications/",
+      "author": "MonoDevelop",
+      "level": 2
+    },
+    {
+      "title": "Getting started | react-i18next documentation",
+      "type": "Course",
+      "url": "https://react.i18next.com/guides/quick-start",
+      "author": "react-i18next",
+      "level": 2
+    },
+    {
+      "title": "Getting started | i18next documentation",
+      "type": "Docs",
+      "url": "https://www.i18next.com/overview/getting-started",
+      "author": "i18next",
+      "level": 2
+    },
+    {
+      "title": "neubig/lowresource-nlp-bootcamp-2020",
+      "type": "Course",
+      "url": "https://github.com/neubig/lowresource-nlp-bootcamp-2020",
+      "author": "Carnegie Mellon University",
+      "level": 3
+    },
+    {
+      "title": "Choosing a language tag",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/questions/qa-choosing-language-tags",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Localization - .NET MAUI | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/dotnet/maui/fundamentals/localization",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Overview (GNU gettext utilities)",
+      "type": "Docs",
+      "url": "https://www.gnu.org/software/gettext/manual/html_node/Overview.html",
+      "author": "GNU Project",
+      "level": 2
+    },
+    {
+      "title": "React Intl | FormatJS",
+      "type": "Docs",
+      "url": "https://formatjs.github.io/docs/react-intl/",
+      "author": "FormatJS",
+      "level": 3
+    },
+    {
+      "title": "Localization - .NET | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/extensions/localization",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Internationalization of Elixir applications with Gettext and Transifex - Forza Football Tech Blog",
+      "type": "Article",
+      "url": "https://tech.forzafootball.com/blog/internationalization-of-elixir-applications-with-gettext-and-transifex",
+      "author": "Forza Football",
+      "level": 2
+    },
+    {
+      "title": "Checking your files with PO filter - Translate Toolkit 3.5.3 documentation",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/stable-3.5.x/guides/using_pofilter.html",
+      "author": "Translate Toolkit",
+      "level": 3
+    },
+    {
+      "title": "podebug - Translate Toolkit 3.21.4 documentation",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/latest/commands/podebug.html",
+      "author": "Translate Toolkit",
+      "level": 2
+    },
+    {
+      "title": "Globalization and localization in ASP.NET Core | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/localization",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Styling vertical Chinese, Japanese, Korean and Mongolian text",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/vertical-text/",
+      "author": "W3C",
+      "level": 3
+    },
+    {
+      "title": "Localization",
+      "type": "Docs",
+      "url": "https://docs.expo.dev/guides/localization/",
+      "author": "Expo",
+      "level": 3
+    },
+    {
+      "title": "Translation Memory - Weblate 2027.1.0 documentation",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/admin/memory.html",
+      "author": "Weblate",
+      "level": 2
+    },
+    {
+      "title": "NLLB · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/transformers/model_doc/nllb",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Creating a terminology list from your existing translations - Translate Toolkit 3.21.4 documentation",
+      "type": "Course",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/latest/guides/creating_a_terminology_list_from_your_existing_translations.html",
+      "author": "Translate Toolkit",
+      "level": 2
+    },
+    {
+      "title": "Guiding users to translated pages",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-site-conneg",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Adding a New Locale",
+      "type": "Docs",
+      "url": "https://pontoon.mozilla.org/docs/admin/adding-new-locale/",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "Setting Project Objectives",
+      "type": "Article",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/project_objectives.html",
+      "author": "Translate House",
+      "level": 2
+    },
+    {
+      "title": "Translator advice (GNU gettext utilities)",
+      "type": "Docs",
+      "url": "https://www.gnu.org/software/gettext/manual/html_node/Translator-advice.html",
+      "author": "GNU",
+      "level": 2
+    },
+    {
+      "title": "Translating software using GNU gettext",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/devel/gettext.html",
+      "author": "Weblate",
+      "level": 3
+    },
+    {
+      "title": "New l10n repository - Localization at Mozilla - Internal Documentation",
+      "type": "Docs",
+      "url": "https://mozilla-l10n.github.io/documentation/misc/creating_new_repository.html",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "Document translation - Translate Toolkit 3.21.4 documentation",
+      "type": "Course",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/latest/guides/document_translation.html",
+      "author": "Translate Toolkit",
+      "level": 2
+    },
+    {
+      "title": "Translation process",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/admin/translating.html",
+      "author": "Weblate",
+      "level": 2
+    },
+    {
+      "title": "Working with language in HTML (tutorial)",
+      "type": "Course",
+      "url": "https://www.w3.org/International/tutorials/language-decl/",
+      "author": "W3C",
+      "level": 1
+    },
+    {
+      "title": "Checking for inconsistencies in your translations - Translate Toolkit 3.21.4 documentation",
+      "type": "Course",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/latest/guides/checking_for_inconsistencies.html",
+      "author": "Translate Toolkit",
+      "level": 2
+    },
+    {
+      "title": "Multi-platform localization",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/devel/mobile.html",
+      "author": "Weblate",
+      "level": 2
+    },
+    {
+      "title": "Building for the World: A Developer's Guide to Internationalization and Localization",
+      "type": "Article",
+      "url": "https://playfulprogramming.com/posts/building-for-the-world-developers-guide-to-i18n-and-l10n/",
+      "author": "Playful Programming",
+      "level": 2
+    },
+    {
+      "title": "Translating documentation using Sphinx",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/devel/sphinx.html",
+      "author": "Weblate",
+      "level": 3
+    },
+    {
+      "title": "Translation Workspace",
+      "type": "Docs",
+      "url": "https://pontoon.mozilla.org/docs/localizer/translation-workspace/",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "Language tags in HTML and XML",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/articles/language-tags/",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Using HTML's translate attribute",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/questions/qa-translate-flag",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Migrating to Unicode",
+      "type": "Docs",
+      "url": "https://www.w3.org/International/articles/unicode-migration/",
+      "author": "W3C",
+      "level": 3
+    },
+    {
+      "title": "Working with Composite Messages",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/composite-messages/",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Text size in translation",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/article-text-size",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Language definitions - Weblate 2027.1.0 documentation",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/admin/languages.html",
+      "author": "Weblate",
+      "level": 2
+    },
+    {
+      "title": "Personal names around the world",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-personal-names",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Accept-Language used for locale setting",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-accept-lang-locales",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Problems with bidirectional source text in markup",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-bidi-source",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "An Introduction to Multilingual Web Addresses",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/idn-and-iri/",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Approaches to line breaking",
+      "type": "Article",
+      "url": "https://www.w3.org/International/articles/typography/linebreak.en",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Styling using language attributes",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-css-lang",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Using <select> to Link to Localized Content",
+      "type": "Article",
+      "url": "https://www.w3.org/International/questions/qa-navigation-select",
+      "author": "W3C",
+      "level": 2
+    },
+    {
+      "title": "Translating HTML and JavaScript using Weblate CDN",
+      "type": "Docs",
+      "url": "https://docs.weblate.org/en/latest/devel/html.html",
+      "author": "Weblate",
+      "level": 3
+    },
+    {
+      "title": "How to Translate",
+      "type": "Docs",
+      "url": "https://pontoon.mozilla.org/docs/localizer/translate/",
+      "author": "Mozilla",
+      "level": 2
+    },
+    {
+      "title": "Using csv2po",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/translate-toolkit/en/latest/guides/using_csv2po.html",
+      "author": "Translate Toolkit",
+      "level": 3
+    },
+    {
+      "title": "The Golden Rules",
+      "type": "Article",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/golden_rules.html",
+      "author": "Translate House",
+      "level": 2
+    },
+    {
+      "title": "Common Translation Errors",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/pofilter_examples.html",
+      "author": "Translate House",
+      "level": 3
+    },
+    {
+      "title": "Accelerator Keys",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/translation/accelerators.html",
+      "author": "Translate House",
+      "level": 3
+    },
+    {
+      "title": "Translating HTML",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/translation/html.html",
+      "author": "Translate House",
+      "level": 2
+    },
+    {
+      "title": "Testing Translations",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/testing.html",
+      "author": "Translate House",
+      "level": 2
+    },
+    {
+      "title": "Using CSV and your Spreadsheet to edit translations",
+      "type": "Docs",
+      "url": "https://docs.translatehouse.org/projects/localization-guide/en/latest/guide/tools/spreadsheet.html",
+      "author": "Translate House",
+      "level": 3
     }
   ]
 }

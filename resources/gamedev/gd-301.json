@@ -3462,6 +3462,83 @@
       "type": "Docs",
       "url": "https://docs.godotengine.org/en/stable/tutorials/best_practices/data_preferences.html",
       "author": "Godot"
+    },
+    {
+      "title": "Making your first Phaser Game - Phaser Guide | Phaser",
+      "type": "Course",
+      "url": "https://phaser.io/tutorials/making-your-first-phaser-3-game",
+      "author": "Phaser",
+      "level": 1
+    },
+    {
+      "title": "Your first 2D game - Godot Engine (stable) documentation in English",
+      "type": "Course",
+      "url": "https://docs.godotengine.org/en/stable/getting_started/first_2d_game/",
+      "author": "Godot Engine",
+      "level": 1
+    },
+    {
+      "title": "gdquest-demos/godot-3-beginner-2d-platformer",
+      "type": "Repo",
+      "url": "https://github.com/gdquest-demos/godot-3-beginner-2d-platformer",
+      "author": "GDQuest",
+      "level": 2
+    },
+    {
+      "title": "godot-demo-projects/2d/platformer/README.md at master · godotengine/godot-demo-projects",
+      "type": "Repo",
+      "url": "https://github.com/godotengine/godot-demo-projects/blob/master/2d/platformer/README.md",
+      "author": "Godot Foundation",
+      "level": 2
+    },
+    {
+      "title": "How To Make A Simple Pong In Godot (Beginner Guide)",
+      "type": "Course",
+      "url": "https://aenguspatterson.com/pages/guides/How-To-Make-Simple-Pong-In-Godot-Beginner-Guide/",
+      "author": "Aengus Patterson",
+      "level": 1
+    },
+    {
+      "title": "Create Your Own Game on Roblox - 1 Hour Activity Plan | Documentation - Roblox Creator Hub",
+      "type": "Course",
+      "url": "https://create.roblox.com/docs/education/lesson-plans/build-an-obby-lesson",
+      "author": "Roblox",
+      "level": 2
+    },
+    {
+      "title": "GitHub - gdquest-demos/godot-open-rpg: Learn to create turn-based combat with this Open Source RPG demo ⚔ · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/gdquest-demos/godot-open-rpg",
+      "author": "GDQuest",
+      "level": 2
+    },
+    {
+      "title": "Happy Flower",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/happy-flower",
+      "author": "Microsoft MakeCode",
+      "level": 1
+    },
+    {
+      "title": "Lemon Leak",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/lemon-leak",
+      "author": "Microsoft MakeCode",
+      "level": 1
+    },
+    {
+      "title": "Barrel Dodger",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/barrel-dodger",
+      "author": "Microsoft MakeCode",
+      "level": 1
+    },
+    {
+      "title": "Chase the Pizza",
+      "type": "Course",
+      "url": "https://arcade.makecode.com/tutorials/chase-the-pizza",
+      "author": "Microsoft MakeCode",
+      "level": 1
     }
   ]
 }

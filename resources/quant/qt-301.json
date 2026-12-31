@@ -1330,6 +1330,209 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=Bl4FyPa-hEU",
       "author": "The Good Steward Online Bookkeeping"
+    },
+    {
+      "title": "10.1 Describe and Demonstrate the Basic Inventory Valuation Methods and Their Cost Flow Assumptions - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "2.3 Prepare an Income Statement, Statement of Owner’s Equity, and Balance Sheet - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/2-3-prepare-an-income-statement-statement-of-owners-equity-and-balance-sheet",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "3.5 Use Journal Entries to Record Transactions and Post to T-Accounts - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-5-use-journal-entries-to-record-transactions-and-post-to-t-accounts",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "3.6 Prepare a Trial Balance - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-6-prepare-a-trial-balance",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "4.3 Record and Post the Common Types of Adjusting Entries - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-3-record-and-post-the-common-types-of-adjusting-entries",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "4.5 Prepare Financial Statements Using the Adjusted Trial Balance - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-5-prepare-financial-statements-using-the-adjusted-trial-balance",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "8.6 Define the Purpose of a Bank Reconciliation, and Prepare a Bank Reconciliation and Its Associated Journal Entries - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-6-define-the-purpose-of-a-bank-reconciliation-and-prepare-a-bank-reconciliation-and-its-associated-journal-entries",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "invoice2data/docs/tutorial.md at master · invoice-x/invoice2data",
+      "type": "Docs",
+      "url": "https://github.com/invoice-x/invoice2data/blob/master/docs/tutorial.md",
+      "author": "invoice-x",
+      "level": 2
+    },
+    {
+      "title": "12.2 Analyze, Journalize, and Report Current Liabilities - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/12-2-analyze-journalize-and-report-current-liabilities",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "7.3 Analyze and Journalize Transactions Using Special Journals - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-3-analyze-and-journalize-transactions-using-special-journals",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "6.7 Appendix: Analyze and Record Transactions for Merchandise Purchases and Sales Using the Periodic Inventory System - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-7-appendix-analyze-and-record-transactions-for-merchandise-purchases-and-sales-using-the-periodic-inventory-system",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "10.2 Calculate the Cost of Goods Sold and Ending Inventory Using the Periodic Method - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/10-2-calculate-the-cost-of-goods-sold-and-ending-inventory-using-the-periodic-method",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "11.3 Explain and Apply Depreciation Methods to Allocate Capitalized Costs - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "Analyzing invoices and receipts with Amazon Textract Core - Amazon Textract",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/textract/latest/dg/analyzing-document-expense.html",
+      "author": "Amazon Web Services",
+      "level": 3
+    },
+    {
+      "title": "4.2 Discuss the Adjustment Process and Illustrate Common Types of Adjusting Entries",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-2-discuss-the-adjustment-process-and-illustrate-common-types-of-adjusting-entries",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "5.1 Describe and Prepare Closing Entries for a Business",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-1-describe-and-prepare-closing-entries-for-a-business",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "7.4 Prepare a Subsidiary Ledger - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/7-4-prepare-a-subsidiary-ledger",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "5.3 Apply the Results from the Adjusted Trial Balance to Compute Current Ratio and Working Capital Balance, and Explain How These Measures Represent Liquidity",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-3-apply-the-results-from-the-adjusted-trial-balance-to-compute-current-ratio-and-working-capital-balance-and-explain-how-these-measures-represent-liquidity",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "Ch. 8 Exercise Set B - Principles of Accounting, Volume 1: Financial Accounting | OpenStax",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/8-exercise-set-b",
+      "author": "OpenStax, Rice University",
+      "level": 2
+    },
+    {
+      "title": "3.4 Analyze Business Transactions Using the Accounting Equation and Show the Impact of Business Transactions on Financial Statements",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/3-4-analyze-business-transactions-using-the-accounting-equation-and-show-the-impact-of-business-transactions-on-financial-statements",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "4.1 Explain the Concepts and Guidelines Affecting Adjusting Entries",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-1-explain-the-concepts-and-guidelines-affecting-adjusting-entries",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "4.4 Use the Ledger Balances to Prepare an Adjusted Trial Balance",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/4-4-use-the-ledger-balances-to-prepare-an-adjusted-trial-balance",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "5.2 Prepare a Post-Closing Trial Balance",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-2-prepare-a-post-closing-trial-balance",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "5.4 Appendix: Complete a Comprehensive Accounting Cycle for a Business",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/5-4-appendix-complete-a-comprehensive-accounting-cycle-for-a-business",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.1 Compare and Contrast Merchandising versus Service Activities and Transactions",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-1-compare-and-contrast-merchandising-versus-service-activities-and-transactions",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.2 Compare and Contrast Perpetual versus Periodic Inventory Systems",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-2-compare-and-contrast-perpetual-versus-periodic-inventory-systems",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.3 Analyze and Record Transactions for Merchandise Purchases Using the Perpetual Inventory System",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-3-analyze-and-record-transactions-for-merchandise-purchases-using-the-perpetual-inventory-system",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.4 Analyze and Record Transactions for the Sale of Merchandise Using the Perpetual Inventory System",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-4-analyze-and-record-transactions-for-the-sale-of-merchandise-using-the-perpetual-inventory-system",
+      "author": "OpenStax",
+      "level": 2
+    },
+    {
+      "title": "6.5 Discuss and Record Transactions Applying the Two Commonly Used Freight-In Methods",
+      "type": "Course",
+      "url": "https://openstax.org/books/principles-financial-accounting/pages/6-5-discuss-and-record-transactions-applying-the-two-commonly-used-freight-in-methods",
+      "author": "OpenStax",
+      "level": 2
     }
   ]
 }

@@ -799,6 +799,181 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=X2D8b52uksg",
       "author": "Grow With Miz"
+    },
+    {
+      "title": "Dubbing quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/dubbing/",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "How to translate speech - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/how-to-translate-speech",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "How to use video translation - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/video-translation-get-started",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Lipsync quickstart",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/cookbooks/lipsync",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Dubbing Studio | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-creative/products/dubbing/dubbing-studio",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Quickstart",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/v2-photo-avatar-quickstart",
+      "author": "D-ID",
+      "level": 2
+    },
+    {
+      "title": "Refine and regenerate a dub | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/dubbing/refine-and-regenerate",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "Speech translation quickstart - Speech service - Foundry Tools | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/get-started-speech-translation",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "How to Translate Videos in Descript: AI Dubbing, Lip Sync & On-Screen Text I Descript Webinar",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=e4ltLSdIsw4",
+      "author": "Descript",
+      "level": 2
+    },
+    {
+      "title": "Rask AI Tutorial: Dubbing 2.0 and On-Screen Text Translation",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=GcvVmTJNI4Q",
+      "author": "Rask AI",
+      "level": 2
+    },
+    {
+      "title": "How to Localize Your Videos: Full Product Guide to Rask AI",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=9RaZ8CTk10o",
+      "author": "Rask AI",
+      "level": 2
+    },
+    {
+      "title": "Quickstart",
+      "type": "Docs",
+      "url": "https://docs.d-id.com/docs/v3-instant-avatar-quickstart",
+      "author": "D-ID",
+      "level": 2
+    },
+    {
+      "title": "Dub speech to add translated voiceover - Descript Help Center",
+      "type": "Docs",
+      "url": "https://help.descript.com/repurpose/dubbing",
+      "author": "Descript",
+      "level": 2
+    },
+    {
+      "title": "Translate Videos Effortlessly with Synthesia’s AI Tools",
+      "type": "Docs",
+      "url": "https://docs.synthesia.io/docs/video-translation",
+      "author": "Synthesia",
+      "level": 2
+    },
+    {
+      "title": "Video Translation - Precision - HeyGen Documentation",
+      "type": "Docs",
+      "url": "https://www.heygen.com/docs/video-translation-precision",
+      "author": "HeyGen",
+      "level": 2
+    },
+    {
+      "title": "Bring your own transcript | ElevenLabs Documentation",
+      "type": "Docs",
+      "url": "https://elevenlabs.io/docs/eleven-api/guides/how-to/dubbing/bring-your-own-transcript",
+      "author": "ElevenLabs",
+      "level": 2
+    },
+    {
+      "title": "GitHub - krishaygarg/VideoTranslation: High-fidelity video dubbing pipeline combining face detection, MuseTalk lip-sync, and compositing. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/krishaygarg/VideoTranslation",
+      "author": "krishaygarg",
+      "level": 2
+    },
+    {
+      "title": "GitHub - masis-ai/masis-dub: Open-source AI video dubbing: translate any video into 600+ languages in the original voices. Runs locally, with Claude, OpenAI or local LLMs. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/masis-ai/masis-dub",
+      "author": "masis-ai",
+      "level": 2
+    },
+    {
+      "title": "GitHub - mego74/Foreign-Whisper: An open-source video dubbing pipeline from YouTube URL to dubbed output using Whisper, argostranslate, and Chatterbox TTS · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mego74/Foreign-Whisper",
+      "author": "mego74",
+      "level": 2
+    },
+    {
+      "title": "GitHub - ZiqiaoPeng/SyncTalk: [CVPR 2024] This is the official source for our paper \"SyncTalk: The Devil is in the Synchronization for Talking Head Synthesis\" · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/ZiqiaoPeng/SyncTalk",
+      "author": "ZiqiaoPeng",
+      "level": 2
+    },
+    {
+      "title": "GitHub - jmpnop/vdub: vdub — video dubbing and subtitle engine. Rust + MLX. Free local ASR/TTS. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/jmpnop/vdub",
+      "author": "jmpnop",
+      "level": 2
+    },
+    {
+      "title": "GitHub - dngrs-dev/dublaro: Open-source CLI for local AI video dubbing with ASR, translation, speaker voices, timing repair, subtitles, batch runs, and source separation. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/dngrs-dev/dublaro",
+      "author": "dngrs-dev",
+      "level": 2
+    },
+    {
+      "title": "GitHub - mowshon/lipsync: lipsync is a simple and updated Python library for lip synchronization, based on Wav2Lip. It synchronizes lips in videos and images based on provided audio, supports CPU/CUDA, and uses caching for faster processing. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/mowshon/lipsync",
+      "author": "mowshon",
+      "level": 2
+    },
+    {
+      "title": "GitHub - litheshpa80/Auto_Dub · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/litheshpa80/Auto_Dub",
+      "author": "litheshpa80",
+      "level": 2
+    },
+    {
+      "title": "GitHub - sheronjay/CrossLingual-FaceDub: Cross-lingual audiovisual translation stack integrating ASR, neural translation, TTS, and facial lip-sync synthesis. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/sheronjay/CrossLingual-FaceDub",
+      "author": "sheronjay",
+      "level": 2
     }
   ]
 }

@@ -979,6 +979,314 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=h-_Veaob7R0",
       "author": "Abhay PS Rajawat"
+    },
+    {
+      "title": "After Effects Basics: Using Content-Aware Fill for Video with Ian Robinson | Adobe Creative Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=CGj7GiY1FWo",
+      "author": "Adobe Creative Cloud",
+      "level": 2
+    },
+    {
+      "title": "Combine images in Photoshop",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/transform-manipulate-reshape/combine-images-in-photoshop.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "How to Create Green Screen Assets with Aleph 2.0 | Runway",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OyLNTJI53DM",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "How to Remove Any Object from Video with Inpainting | Runway",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Afg9VlZOqaM",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "How To Remove Objects in Davinci Resolve 19 (Studio) | Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=BgACc6JsXpc",
+      "author": "Arman",
+      "level": 2
+    },
+    {
+      "title": "How to rotoscope in After Effects | Roto Brush tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MkquUHzfv64",
+      "author": "Envato Video",
+      "level": 2
+    },
+    {
+      "title": "How To Use DaVinci Resolve [Magic Mask, Fusion & Motion Tracking Tutorial]",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=2A2zqQontwo",
+      "author": "Tim Belchamber",
+      "level": 2
+    },
+    {
+      "title": "Learn 3D Camera Tracking In After Effects | Essential Workflows with Cinecom | Adobe Creative Cloud",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=MC7Ou6nIHb0",
+      "author": "Adobe Creative Cloud",
+      "level": 2
+    },
+    {
+      "title": "Learn How to Rotoscope in After Effects in Under Four Minutes | Adobe Video x @filmriot",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=eoOIrdb_0ko",
+      "author": "Adobe Video",
+      "level": 2
+    },
+    {
+      "title": "MAGIC MASK | Davinci Resolve 19 Tutorial for Beginners",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=_Bw7Phx8xWE",
+      "author": "Resolve With Rob",
+      "level": 2
+    },
+    {
+      "title": "Premiere Pro: Harness the Power of Text-based Editing with James Bonanno",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=4IjOOlhWAGo",
+      "author": "Adobe Live",
+      "level": 2
+    },
+    {
+      "title": "Use Neural Filters to enhance images",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/neural-filters/use-neural-filters-to-enhance-images.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Retouch a large area with the Healing Brush tool",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/healing-brush-tool.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Paint in Vanishing Point",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/artistic-stylize-filters/paint-in-vanishing-point.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Manipulate the planes to adjust perspective",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/manipulate-the-planes-to-adjust-perspective.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Colorize old photographs",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/quick-actions/colorize-old-photographs.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Remove objects and related elements",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/remove-objects-fill-space/remove-related-elements.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Match color between two images",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/selective-color-adjustments/match-color-between-two-images.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Edit video in Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/intro-to-editing/edit-video-in-premiere.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Create and edit a multi-camera target sequence",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/set-up-multi-camera-sequences-for-editing/create-and-edit-a-multi-camera-target-sequence.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Edit transcripts using Text-Based Editing",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/edit-transcripts-using-text-based-editing.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Using Auto-Reframe in Premiere Pro | Premiere Pro Tutorial with Gabrielle Moses | Adobe Video",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=PRs4VF3f4Bc",
+      "author": "Adobe Video",
+      "level": 2
+    },
+    {
+      "title": "Apply color adjustments with the Adjustments panel",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-corrections/apply-color-adjustments-with-adjustments-panel.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Noisy Audio? 🔊😱 Fix it with VOICE ISOLATION in DaVinci Resolve",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=U0gz6odTIwA",
+      "author": "Kevin Blanco",
+      "level": 2
+    },
+    {
+      "title": "Automatically duck audio",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Colorize images with Neural Filters",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/neural-filters/colorize-images-with-neural-filters.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Create captions",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/create-captions.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Apply Enhance Audio to clips",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/apply-enhance-audio-to-clips.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Auto-align image layers",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/align-image-layers.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Adjust image color and tone",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/adjust-color/color-corrections/adjust-image-color-and-tone.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Synchronize audio and video",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/basic-audio-editing/synchronize-audio-and-video.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Export video and audio files",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-video-and-audio-files.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Auto-match audio loudness",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/auto-match-audio-loudness.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Remove objects with Delete and Fill Selection",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/remove-objects-with-delete-and-fill-selection.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Enhance image quality with Generative Upscale",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/enhance-image-quality-with-generative-upscale.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Remove reflections",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/repair-retouch/clean-restore-images/remove-reflections.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Smooth skin in portrait photos",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/neural-filters/smooth-skin-portraits.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Enhance images with generative AI filters",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/artistic-stylize-filters/enhance-images-with-generative-ai-filters.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Add frames using Generative Extend",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-with-generative-ai/add-frames-using-generative-extend.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Object masking in Premiere",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/object-masking.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Create masks using HSL and Luminance",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/create-masks-using-hsl-and-luminance.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Auto transcribe video using Speech to Text",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/auto-transcribe-video-using-speech-to-text.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Translate captions",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/translate-captions.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Detect and delete pauses in transcripts",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/premiere/desktop/edit-projects/edit-video-using-text-based-editing/detect-and-delete-pauses-in-transcripts.html",
+      "author": "Adobe",
+      "level": 2
     }
   ]
 }

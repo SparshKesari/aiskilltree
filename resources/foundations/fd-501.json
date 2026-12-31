@@ -1768,6 +1768,160 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=cDrJ7t_NuuI",
       "author": "Neeraj Mathrani"
+    },
+    {
+      "title": "DataFit - Developing Data & Physical Activity Literacy - Data Education in Schools",
+      "type": "Course",
+      "url": "https://dataschools.education/resource/datafit-developing-data-physical-activity-literacy/",
+      "author": "Data Education in Schools",
+      "level": 2
+    },
+    {
+      "title": "Fitness Trackers Assignment - Dr. Mike Murphy",
+      "type": "Course",
+      "url": "https://ww2.coastal.edu/mmurphy2/courses/sp24/csci435/fitness/index.html",
+      "author": "Coastal Carolina University",
+      "level": 2
+    },
+    {
+      "title": "Google Data Analytics Capstone: Bellabeat Fitness Tracker Analysis | Ossian Hempel",
+      "type": "Article",
+      "url": "https://www.ossianhempel.com/posts/google-analytics-capstone",
+      "author": "Ossian Hempel",
+      "level": 2
+    },
+    {
+      "title": "Steps",
+      "type": "Course",
+      "url": "https://oxwearables.github.io/RMLHDS/steps",
+      "author": "OxWearables, University of Oxford",
+      "level": 3
+    },
+    {
+      "title": "Digital Habits Checkup | Project Zero",
+      "type": "Course",
+      "url": "https://pz.harvard.edu/resources/digital-habits-checkup",
+      "author": "Harvard Project Zero",
+      "level": 2
+    },
+    {
+      "title": "nazihkalo/Apple-Health-Data-Analysis: Analyzing data from Apple Health App in python",
+      "type": "Repo",
+      "url": "https://github.com/nazihkalo/Apple-Health-Data-Analysis",
+      "author": "Nazih Kalo",
+      "level": 2
+    },
+    {
+      "title": "tuchandra/sleep-analysis: A Python project to analyze my Fitbit sleep data.",
+      "type": "Repo",
+      "url": "https://github.com/tuchandra/sleep-analysis",
+      "author": "T. Chandra",
+      "level": 2
+    },
+    {
+      "title": "evans-njau/fitness-tracker",
+      "type": "Repo",
+      "url": "https://github.com/evans-njau/fitness-tracker",
+      "author": "Evans Njau",
+      "level": 2
+    },
+    {
+      "title": "Prac3 Data Analytics",
+      "type": "Course",
+      "url": "https://oxwearables.github.io/wearable-teaching/prac3-data-analytics",
+      "author": "OxWearables, University of Oxford",
+      "level": 2
+    },
+    {
+      "title": "ivailop7/Health-Data-Analysis: Personal Health Data Analysis in Jupyter Notebook",
+      "type": "Repo",
+      "url": "https://github.com/ivailop7/Health-Data-Analysis",
+      "author": "Ivaylo Pavlov",
+      "level": 2
+    },
+    {
+      "title": "Enhancing the Readability of Online Patient Education Materials Using Large Language Models: Cross-Sectional Study - PMC",
+      "type": "Paper",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177420/",
+      "author": "Will et al.",
+      "level": 3
+    },
+    {
+      "title": "Sleep: Its Health Benefits, How Much You Need, and Strategies to Get More - Extension Store",
+      "type": "Article",
+      "url": "https://extension-store.montana.edu/montguides/sleep-its-health-benefits-how-much-you-need-and-strategies-to-get-more",
+      "author": "Montana State University Extension",
+      "level": 1
+    },
+    {
+      "title": "Digital Health | GDSH Teens",
+      "type": "Course",
+      "url": "https://www.gdsh.org/education/teens/topics/digital-health",
+      "author": "GDSH",
+      "level": 1
+    },
+    {
+      "title": "Mobile Health App Developers: FTC Best Practices | Federal Trade Commission",
+      "type": "Docs",
+      "url": "https://www.ftc.gov/business-guidance/resources/mobile-health-app-developers-ftc-best-practices",
+      "author": "Federal Trade Commission",
+      "level": 2
+    },
+    {
+      "title": "Artificial intelligence (AI) and your care :: Hampshire and Isle of Wight Healthcare NHS Foundation Trust",
+      "type": "Article",
+      "url": "https://hiowhealthcare.nhs.uk/your-care-and-information/artificial-intelligence-ai-and-your-care",
+      "author": "Hampshire and Isle of Wight Healthcare NHS Foundation Trust",
+      "level": 1
+    },
+    {
+      "title": "Wearable devices and your privacy - Office of the Privacy Commissioner of Canada",
+      "type": "Docs",
+      "url": "https://www.priv.gc.ca/en/privacy-topics/technology/mobile-and-digital-devices/digital-devices/02_05_d_73_wd/",
+      "author": "Office of the Privacy Commissioner of Canada",
+      "level": 1
+    },
+    {
+      "title": "Section 2 Involve Your Audience in the Design Process - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 4.3 Write in plain language - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/write-plain-language",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 2.1 Recruit people with a range of perspectives, experiences, skills, and abilities — including people with limited health literacy skills - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process/recruit-people-range-perspectives-experiences-skills-and-abilities-including-people-limited-health-literacy-skills",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 3.6 Make sure your site is accessible to people with disabilities. - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/ensure-accessibility/make-sure-your-site-accessible-people-disabilities",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 4.8 Ensure forms are user-friendly - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/create-actionable-content/ensure-forms-are-user-friendly",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
+    },
+    {
+      "title": "Section 2.8 Test on mobile - Health Literacy Online | odphp.health.gov",
+      "type": "Article",
+      "url": "https://odphp.health.gov/healthliteracyonline/involve-your-audience-design-process/test-mobile",
+      "author": "Office of Disease Prevention and Health Promotion",
+      "level": 2
     }
   ]
 }

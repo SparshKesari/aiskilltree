@@ -3888,6 +3888,237 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=OdyRCvcYy9g",
       "author": "Dan Kieft"
+    },
+    {
+      "title": "Creating with Gen-4 Video - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/37327109429011-Creating-with-Gen-4-Video",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "Edit videos | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/edit-videos",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Extend videos | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/extend-videos",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Generate videos using first and last video frames | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-first-and-last-frames",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Best practices for generating videos | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/best-practice",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Gen-4 Video Prompting Guide - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/39789879462419-Gen-4-Video-Prompting-Guide",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "Generate videos from references | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-references",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Prompting Guide | Runway Academy",
+      "type": "Docs",
+      "url": "https://academy.runwayml.com/guides/prompting-guide",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "Using reference media to guide your generations - Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/52963720640275-Using-reference-media-to-guide-your-generations",
+      "author": "Runway",
+      "level": 3
+    },
+    {
+      "title": "How to Make Consistent Characters in Veo 3 (AI Video Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=RK-989PgFk4",
+      "author": "AI Video School",
+      "level": 2
+    },
+    {
+      "title": "Generate video with Firefly models and add it to the timeline | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/firefly-video-editor/generate-videos/generate-video-using-firefly-models.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Seedance 2.0 Officially Public! Full Prompting Tutorial (Claude + Higgsfield)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=-k6BAe27dDU",
+      "author": "Matt Loui",
+      "level": 2
+    },
+    {
+      "title": "How to Use Runway's NEW References | Subject + Scene + Style Tools (Gen-4 Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Iq6enWg9gQc",
+      "author": "Lines To Designs",
+      "level": 2
+    },
+    {
+      "title": "How To Use Google FLOW W/ VEO 3 (Easy Beginners Tutorial)",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=Yb_88t3o4bc",
+      "author": "Austin Armstrong",
+      "level": 2
+    },
+    {
+      "title": "How I Created This AI Film Trailer | KlingAi Tutorial",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=XjFsxzAoCJI",
+      "author": "Uhura Creators Academy",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.0 series prompt guide - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region%3Aap-southeast-1/docs/seedance-2-0-prompt-guide",
+      "author": "BytePlus",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.0 series tutorial - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://console.byteplus.com/ark/region%3Aap-southeast-1/docs/seedance-2-0",
+      "author": "BytePlus",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.6 and 2.5 series tutorial - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-and-2-6",
+      "author": "ai.byteplus.com",
+      "level": 2
+    },
+    {
+      "title": "Generate videos using text prompts | Firefly",
+      "type": "Docs",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-audio-and-video/work-with-video/generate-videos-using-text-prompts.html",
+      "author": "Adobe",
+      "level": 2
+    },
+    {
+      "title": "Creating videos with Seedance 2.6 – Runway",
+      "type": "Course",
+      "url": "https://help.runwayml.com/hc/en-us/articles/58708917159315-Creating-videos-with-Seedance-2-6",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Generate videos from an image  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Course",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/generate-videos-from-an-image",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Kling Video 2.6 Motion Control Prompt Guide | fal",
+      "type": "Course",
+      "url": "https://fal.ai/learn/devs/kling-video-2-6-motion-control-prompt-guide",
+      "author": "darkzOGx",
+      "level": 2
+    },
+    {
+      "title": "Video generation prompt guide  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/video/video-gen-prompt-guide",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Performance Capture with Act-Two – Runway",
+      "type": "Docs",
+      "url": "https://help.runwayml.com/hc/en-us/articles/42311337895827-Performance-Capture-with-Act-Two",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "How to Animate Specific Parts of an Image: The Motion Brush Guide",
+      "type": "Docs",
+      "url": "https://kling.ai/quickstart/how-to-animate-image-parts",
+      "author": "Kling AI",
+      "level": 2
+    },
+    {
+      "title": "How to Make Longer AI Videos: A Guide to Video Extension",
+      "type": "Docs",
+      "url": "https://kling.ai/quickstart/ai-video-extension",
+      "author": "Kling AI",
+      "level": 2
+    },
+    {
+      "title": "Kling 4.0 User Guide",
+      "type": "Docs",
+      "url": "https://kling.ai/quickstart/kling-4-model-user-guide",
+      "author": "Kling AI",
+      "level": 2
+    },
+    {
+      "title": "Quickstart | Runway Dev",
+      "type": "Course",
+      "url": "https://docs.dev.runwayml.com/guides/quickstart/",
+      "author": "Runway",
+      "level": 2
+    },
+    {
+      "title": "Generate short videos with the Replicate playground – Replicate blog",
+      "type": "Course",
+      "url": "https://replicate.com/blog/generate-videos-with-playground",
+      "author": "darkzOGx",
+      "level": 2
+    },
+    {
+      "title": "Multi-shot video generation code examples - Amazon Nova",
+      "type": "Course",
+      "url": "https://docs.aws.amazon.com/nova/latest/userguide/video-gen-code-examples2.html",
+      "author": "darkzOGx",
+      "level": 2
+    },
+    {
+      "title": "Dreamina-Seedance-2.5 series prompt guide - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-2-5-prompt-guide",
+      "author": "ai.byteplus.com",
+      "level": 2
+    },
+    {
+      "title": "Video generation tutorial - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/video-generation-tutorial",
+      "author": "ai.byteplus.com",
+      "level": 2
+    },
+    {
+      "title": "Create portrait videos with Dreamina-Seedance models - BytePlus ModelArk Documentation",
+      "type": "Docs",
+      "url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/seedance-portrait-asset-guide",
+      "author": "ai.byteplus.com",
+      "level": 2
     }
   ]
 }

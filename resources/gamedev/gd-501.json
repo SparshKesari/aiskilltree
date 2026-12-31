@@ -540,6 +540,139 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=UGwBMF7tvrk",
       "author": "PocketGamerbiz"
+    },
+    {
+      "title": "Store Graphical Assets",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/assets/standard",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Testing On Steam",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/testing",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "UTM Analytics",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/utm_analytics",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Your first itch.io page",
+      "type": "Docs",
+      "url": "https://itch.io/docs/creators/getting-started",
+      "author": "itch.io",
+      "level": 1
+    },
+    {
+      "title": "Uploading to Steam (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/sdk/uploading",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Steam Playtest (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/features/playtest",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Steam Next Fest (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Updating Your Game - Best Practices (Steamworks Documentation)",
+      "type": "Article",
+      "url": "https://partner.steamgames.com/doc/store/updates?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Release Process (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/releasing",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Pushing builds · The butler manual - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/butler/pushing.html",
+      "author": "itch.io",
+      "level": 2
+    },
+    {
+      "title": "Store Page, Building and Editing (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/page?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Builds (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/builds?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Testing On Steam (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/testing?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Review Process (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/review_process",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Branches (Betas) (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/branches?l=english",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Coming Soon (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/coming_soon",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Demos (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/store/application/demos",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Events and Announcements Tools (Steamworks Documentation)",
+      "type": "Docs",
+      "url": "https://partner.steamgames.com/doc/marketing/event_tools",
+      "author": "Valve",
+      "level": 2
+    },
+    {
+      "title": "Quick start · The itch.io app book - itch.io",
+      "type": "Docs",
+      "url": "https://itch.io/docs/itch/integrating/quickstart.html",
+      "author": "itch.io",
+      "level": 2
     }
   ]
 }

@@ -2292,6 +2292,111 @@
       "type": "Docs",
       "url": "https://docs.blender.org/manual/en/latest/render/freestyle/view_layer/line_style/modifiers/thickness/distance_from_camera.html",
       "author": "Blender"
+    },
+    {
+      "title": "LearnOpenGL - Basic Lighting",
+      "type": "Course",
+      "url": "https://learnopengl.com/index.php?p=Lighting/Basic-Lighting",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "Lighting",
+      "type": "Docs",
+      "url": "https://learnopengl.com/PBR/Lighting",
+      "author": "Joey de Vries",
+      "level": 3
+    },
+    {
+      "title": "Sprite Fright Master Class: Lighting & Rendering",
+      "type": "Article",
+      "url": "https://studio.blender.org/blog/Sprite-Fright-Master-Class-Lighting-Rendering/",
+      "author": "Andy Goralczyk",
+      "level": 3
+    },
+    {
+      "title": "How to Create Photorealistic Interior Lighting in Blender",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=kxKUnQLn8cQ",
+      "author": "coral lab",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Lighting maps",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Lighting-maps",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "Understanding Products Lighting in Blender like a photographer (Blender Lighting 101 Series )",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=7nlJAQe15c8",
+      "author": "Wenbo Zhao",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Light casters",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Light-casters",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Multiple lights",
+      "type": "Course",
+      "url": "https://learnopengl.com/Lighting/Multiple-lights",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Shadow Mapping",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Shadow-Mapping",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Point Shadows",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Shadows/Point-Shadows",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Normal Mapping",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Normal-Mapping",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Parallax Mapping",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Parallax-Mapping",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Bloom",
+      "type": "Course",
+      "url": "https://learnopengl.com/Advanced-Lighting/Bloom",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Diffuse irradiance",
+      "type": "Course",
+      "url": "https://learnopengl.com/PBR/IBL/Diffuse-irradiance",
+      "author": "Joey de Vries",
+      "level": 2
+    },
+    {
+      "title": "LearnOpenGL - Specular IBL",
+      "type": "Course",
+      "url": "https://learnopengl.com/PBR/IBL/Specular-IBL",
+      "author": "Joey de Vries",
+      "level": 2
     }
   ]
 }

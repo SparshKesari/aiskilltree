@@ -816,6 +816,27 @@
       "type": "Article",
       "url": "https://dev.to/theatomicshift/closing-the-loop-how-clockworks-built-in-ai-agent-uses-kane-cli-to-verify-the-games-it-builds-17a9",
       "author": "The Atomic Shift"
+    },
+    {
+      "title": "Make a Finite State Machine in Godot 4 · GDQuest",
+      "type": "Course",
+      "url": "https://www.gdquest.com/tutorial/godot/design-patterns/finite-state-machine/",
+      "author": "GDQuest",
+      "level": 2
+    },
+    {
+      "title": "Implementation of A*",
+      "type": "Docs",
+      "url": "https://www.redblobgames.com/pathfinding/a-star/implementation.html",
+      "author": "Red Blob Games",
+      "level": 2
+    },
+    {
+      "title": "How to do top-down game movement in Godot · GDQuest",
+      "type": "Docs",
+      "url": "https://gdquest.com/tutorial/godot/2d/top-down-movement/",
+      "author": "GDQuest",
+      "level": 2
     }
   ]
 }

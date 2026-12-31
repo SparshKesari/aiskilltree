@@ -5821,6 +5821,447 @@
       "type": "Paper",
       "url": "https://proceedings.mlr.press/v205/wi23a.html",
       "author": "Youngsun Wi"
+    },
+    {
+      "title": "Actors - Gazebo harmonic documentation",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/actors/",
+      "author": "Gazebo",
+      "level": 3
+    },
+    {
+      "title": "Adding a frame (Python) - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Adding-A-Frame-Py.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Adding physical and collision properties - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Adding-Physical-and-Collision-Properties-to-a-URDF-Model.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Building a Custom RViz Display - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/RViz-Custom-Display/RViz-Custom-Display.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Building a movable robot model - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Building-a-Movable-Robot-Model-with-URDF.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Building a visual robot model from scratch - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Building-a-Visual-Robot-Model-with-URDF-from-Scratch.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Debugging - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Debugging-Tf2-Problems.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Marker: Points and Lines (C++) - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/Marker-Points-and-Lines/Marker-Points-and-Lines.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Camera calibration With OpenCV",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d4/d94/tutorial_camera_calibration.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Camera calibration with square chessboard",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/dc/d43/tutorial_camera_calibration_square_chess.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Interactive camera calibration application",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d7/d21/tutorial_interactive_calibration.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Real Time pose estimation of a textured object",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/dc/d2c/tutorial_real_time_pose.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "Quaternion fundamentals - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Quaternion-Fundamentals.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "RViz User Guide - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/RViz/RViz-User-Guide/RViz-User-Guide.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Sensors",
+      "type": "Docs",
+      "url": "https://gazebosim.org/docs/harmonic/sensors/",
+      "author": "Gazebo Project",
+      "level": 2
+    },
+    {
+      "title": "Using Xacro to clean up your code - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Using-Xacro-to-Clean-Up-a-URDF-File.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Writing a broadcaster (Python) - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Broadcaster-Py.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Writing a listener (Python) - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Listener-Py.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Writing a static broadcaster (Python) - ROS 2 Documentation: Jazzy documentation",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Static-Broadcaster-Py.html",
+      "author": "ROS 2",
+      "level": 3
+    },
+    {
+      "title": "Navigating with Speed Limits - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_speed_filter/navigation2_with_speed_filter/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Lidar-Free, Vision-Based Navigation - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/isaac_perceptor/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Ground Terrain Segmentation using 3D Lidar - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_ground_consistency_layer/navigation2_with_ground_consistency_layer/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Using VIO to Augment Robot Odometry - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/integrating_vio/integrating_vio/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "Dynamic Object Following - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_dynamic_point_following/navigation2_dynamic_point_following/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Introduction to SIFT (Scale-Invariant Feature Transform)",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/da/df5/tutorial_py_sift_intro.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Feature Matching",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/dc/dc3/tutorial_py_matcher.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Hough Line Transform",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d6/d10/tutorial_py_houghlines.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Image Segmentation with Watershed Algorithm",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d3/db4/tutorial_py_watershed.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Interactive Foreground Extraction using GrabCut Algorithm",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d8/d83/tutorial_py_grabcut.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "Navigating with Semantic Segmentation (Nvidia Jetson) - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_with_semantic_segmentation/navigation2_with_semantic_segmentation/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "AI Depth Estimation with Nav2 Costmap - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/depth_ai_integration/depth_ai_integration/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Harris Corner Detection",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/dc/d0d/tutorial_py_features_harris.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: FAST Algorithm for Corner Detection",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/df/d0c/tutorial_py_fast.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: BRIEF (Binary Robust Independent Elementary Features)",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/dc/d7d/tutorial_py_brief.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: ORB (Oriented FAST and Rotated BRIEF)",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d1/d89/tutorial_py_orb.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "Camera Calibration - Nav2 Docs",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/camera_calibration/camera_calibration/",
+      "author": "Nav2",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Shi-Tomasi Corner Detector & Good Features to Track",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d4/d8c/tutorial_py_shi_tomasi.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "OpenCV: Feature Matching + Homography to find Objects",
+      "type": "Course",
+      "url": "https://docs.opencv.org/4.13.0/d1/de0/tutorial_py_feature_homography.html",
+      "author": "OpenCV",
+      "level": 3
+    },
+    {
+      "title": "Using stamped datatypes with tf2_ros::MessageFilter ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Using-Stamped-Datatypes-With-Tf2-Ros-MessageFilter.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Writing a New Navigator Plugin",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_navigator_plugin/",
+      "author": "Nav2",
+      "level": 2
+    },
+    {
+      "title": "Installing Gazebo with ROS #",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/ros_installation/",
+      "author": "Gazebo",
+      "level": 2
+    },
+    {
+      "title": "Using Collision Monitor",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/using_collision_monitor/using_collision_monitor/",
+      "author": "Nav2",
+      "level": 2
+    },
+    {
+      "title": "Writing a static broadcaster (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Static-Broadcaster-Cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "ROS 2 Gazebo Vendor Packages #",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/ros2_gz_vendor_pkgs/",
+      "author": "Gazebo",
+      "level": 2
+    },
+    {
+      "title": "Writing a broadcaster (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Broadcaster-Cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Writing a New Behavior Plugin",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_behavior_plugin/",
+      "author": "Nav2",
+      "level": 2
+    },
+    {
+      "title": "Manipulating Models #",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/manipulating_models/",
+      "author": "Gazebo",
+      "level": 2
+    },
+    {
+      "title": "Writing a listener (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Writing-A-Tf2-Listener-Cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Adding a frame (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Adding-A-Frame-Cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Using time (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Learning-About-Tf2-And-Time-Cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Using URDF with robot_state_publisher (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Using-URDF-with-Robot-State-Publisher-cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Using URDF with robot_state_publisher (Python) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Using-URDF-with-Robot-State-Publisher-py.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Generating an URDF File ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/Exporting-an-URDF-File.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Understanding the GUI #",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/gui/",
+      "author": "Gazebo",
+      "level": 2
+    },
+    {
+      "title": "Model Insertion from Fuel #",
+      "type": "Course",
+      "url": "https://gazebosim.org/docs/harmonic/fuel_insert/",
+      "author": "Gazebo",
+      "level": 2
+    },
+    {
+      "title": "Using turtlesim , ros2 , and rqt ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Introducing-Turtlesim/Introducing-Turtlesim.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Recording and playing back data ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Recording-And-Playing-Back-Data/Recording-And-Playing-Back-Data.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Introducing tf2 ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Introduction-To-Tf2.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Traveling in time (C++) ",
+      "type": "Course",
+      "url": "https://docs.ros.org/en/jazzy/Tutorials/Intermediate/Tf2/Time-Travel-With-Tf2-Cpp.html",
+      "author": "ROS 2",
+      "level": 2
+    },
+    {
+      "title": "Writing a New Costmap2D Plugin",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/plugin_tutorials/writing_new_costmap2d_plugin/writing_new_costmap2d_plugin/",
+      "author": "Nav2",
+      "level": 2
+    },
+    {
+      "title": "Navigating with a Physical Turtlebot 3",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/navigation2_on_real_turtlebot3/navigation2_on_real_turtlebot3/",
+      "author": "Nav2",
+      "level": 2
+    },
+    {
+      "title": "Rebuilding TensorRT Engine for Isaac Perceptor on Nova Carter",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/isaac_perceptor/rebuilding_tensorrt_engine/",
+      "author": "Nav2",
+      "level": 2
+    },
+    {
+      "title": "ROSCon UK 2025: State Estimation for Mobile Robotics Workshop",
+      "type": "Course",
+      "url": "https://docs.nav2.org/rolling/tutorials/general_tutorials/roscon_uk_2025_state_estimation/",
+      "author": "Nav2",
+      "level": 2
     }
   ]
 }

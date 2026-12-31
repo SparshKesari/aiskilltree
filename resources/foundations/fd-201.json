@@ -1605,6 +1605,237 @@
       "type": "Article",
       "url": "https://dev.to/aichannode/how-to-write-prompts-when-youre-vibe-coding-32gb",
       "author": "aichannode"
+    },
+    {
+      "title": "ArulaAI/copilot-prompt-engineering-lab-java: Arula.AI Prompt engineering lab for GitHub Copilot - Java version",
+      "type": "Repo",
+      "url": "https://github.com/ArulaAI/copilot-prompt-engineering-lab-java",
+      "author": "ArulaAI",
+      "level": 2
+    },
+    {
+      "title": "prompt-engineering-quest-workshop/README.md at main · aws-samples/prompt-engineering-quest-workshop",
+      "type": "Course",
+      "url": "https://github.com/aws-samples/prompt-engineering-quest-workshop/blob/main/README.md",
+      "author": "AWS Samples",
+      "level": 2
+    },
+    {
+      "title": "Vibe Code with Gemini in Google AI Studio | Google Codelabs",
+      "type": "Course",
+      "url": "https://codelabs.developers.google.com/vibe-code-with-gemini-in-aistudio",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "chatgpt-unleashed/labs/lab-01-prompt-engineering-foundations.md at main · Innovation-In-Software/chatgpt-unleashed",
+      "type": "Course",
+      "url": "https://github.com/Innovation-In-Software/chatgpt-unleashed/blob/main/labs/lab-01-prompt-engineering-foundations.md",
+      "author": "Innovation In Software",
+      "level": 2
+    },
+    {
+      "title": "Cohere Text Generation Tutorial | Cohere",
+      "type": "Docs",
+      "url": "https://docs.cohere.com/docs/text-generation-tutorial",
+      "author": "Cohere",
+      "level": 2
+    },
+    {
+      "title": "generative-ai-for-beginners/04-prompt-engineering-fundamentals/README.md at main · microsoft/generative-ai-for-beginners",
+      "type": "Course",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/04-prompt-engineering-fundamentals/README.md",
+      "author": "Microsoft",
+      "level": 1
+    },
+    {
+      "title": "nuitrcs/CoDEx-LLM-Workshop: Materials for the workshop \"How to code with LLMs\" - CoDEx 2024",
+      "type": "Repo",
+      "url": "https://github.com/nuitrcs/CoDEx-LLM-Workshop",
+      "author": "CoDEx",
+      "level": 2
+    },
+    {
+      "title": "rabidvermin/Prompt_Engineering_Workshop: CYBR.HAK.CON Prompt Engineering Workshop",
+      "type": "Repo",
+      "url": "https://github.com/rabidvermin/Prompt_Engineering_Workshop",
+      "author": "CYBR.HAK.CON",
+      "level": 2
+    },
+    {
+      "title": "WPLUS-Azure-AI-Platform-and-Services/Lab 06 - Prompt Engineering/README.md at main · Azure/WPLUS-Azure-AI-Platform-and-Services",
+      "type": "Course",
+      "url": "https://github.com/Azure/WPLUS-Azure-AI-Platform-and-Services/blob/main/Lab%2006%20-%20Prompt%20Engineering/README.md",
+      "author": "Microsoft Azure",
+      "level": 2
+    },
+    {
+      "title": "generative-ai-for-beginners/05-advanced-prompts/README.md at main · microsoft/generative-ai-for-beginners",
+      "type": "Course",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners/blob/main/05-advanced-prompts/README.md",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Few-Shot Prompting with LangChain | IBM",
+      "type": "Course",
+      "url": "https://www.ibm.com/think/tutorials/few-shot-prompting-langchain",
+      "author": "IBM",
+      "level": 3
+    },
+    {
+      "title": "Use role prompting with Watsonx and Granite | IBM",
+      "type": "Course",
+      "url": "https://www.ibm.com/think/tutorials/using-role-prompting-with-watsonx-and-granite",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "Construct and store reusable prompts with Prompt management in Amazon Bedrock - Amazon Bedrock",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management.html",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "Prompt engineering techniques - Microsoft Foundry | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/prompt-engineering",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Prompting best practices - Claude Platform Docs",
+      "type": "Docs",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+      "author": "Anthropic",
+      "level": 2
+    },
+    {
+      "title": "Prompt engineering techniques and best practices: Learn by doing with Anthropic’s Claude 3 on Amazon Bedrock | Artificial Intelligence",
+      "type": "Article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/prompt-engineering-techniques-and-best-practices-learn-by-doing-with-anthropics-claude-3-on-amazon-bedrock/",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "A Guide to Crafting Effective Prompts | Cohere",
+      "type": "Docs",
+      "url": "https://docs.cohere.com/docs/crafting-effective-prompts",
+      "author": "Cohere",
+      "level": 1
+    },
+    {
+      "title": "Overview of prompting strategies | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/prompt-design-strategies",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Summarizing Text with the Chat Endpoint",
+      "type": "Docs",
+      "url": "https://docs.cohere.com/docs/summarizing-text",
+      "author": "Cohere",
+      "level": 2
+    },
+    {
+      "title": "GitHub - DeltaCorvi/PromptEng-101: Lab instructions and assets for an introductory workshop on prompt engineering. · GitHub",
+      "type": "Repo",
+      "url": "https://github.com/DeltaCorvi/PromptEng-101",
+      "author": "DeltaCorvi",
+      "level": 2
+    },
+    {
+      "title": "Improve the performance of your Generative AI applications with Prompt Optimization on Amazon Bedrock | Artificial Intelligence",
+      "type": "Article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/improve-the-performance-of-your-generative-ai-applications-with-prompt-optimization-on-amazon-bedrock/",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "What Is Context Engineering? | IBM",
+      "type": "Article",
+      "url": "https://www.ibm.com/think/topics/context-engineering",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "How to work with large language models",
+      "type": "Article",
+      "url": "https://developers.openai.com/cookbook/articles/how_to_work_with_large_language_models",
+      "author": "OpenAI",
+      "level": 1
+    },
+    {
+      "title": "Prompt engineering for foundation models - Amazon SageMaker AI",
+      "type": "Docs",
+      "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/jumpstart-foundation-models-customize-prompt-engineering.html",
+      "author": "AWS",
+      "level": 2
+    },
+    {
+      "title": "Basics of Prompting | Prompt Engineering Guide",
+      "type": "Article",
+      "url": "https://www.promptingguide.ai/introduction/basics",
+      "author": "Prompt Engineering Guide",
+      "level": 1
+    },
+    {
+      "title": "Self-Consistency | Prompt Engineering Guide",
+      "type": "Article",
+      "url": "https://www.promptingguide.ai/techniques/consistency",
+      "author": "Prompt Engineering Guide",
+      "level": 3
+    },
+    {
+      "title": "Introduction to prompting  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/prompts/introduction-prompt-design",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Evaluate and improve performance of Amazon Bedrock Knowledge Bases | Artificial Intelligence",
+      "type": "Article",
+      "url": "https://aws.amazon.com/blogs/machine-learning/evaluate-and-improve-performance-of-amazon-bedrock-knowledge-bases/",
+      "author": "AWS",
+      "level": 3
+    },
+    {
+      "title": "Adding prompts | IBM watsonx as a Service SaaS | IBM Documentation",
+      "type": "Docs",
+      "url": "https://www.ibm.com/docs/en/watsonx/saas?topic=lab-adding-prompts",
+      "author": "IBM",
+      "level": 2
+    },
+    {
+      "title": "LLM Settings",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/settings",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    },
+    {
+      "title": "Elements of a Prompt",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/elements",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    },
+    {
+      "title": "Examples of Prompts",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/introduction/examples",
+      "author": "Prompt Engineering Guide",
+      "level": 2
+    },
+    {
+      "title": "Tree of Thoughts (ToT)",
+      "type": "Docs",
+      "url": "https://www.promptingguide.ai/techniques/tot",
+      "author": "Prompt Engineering Guide",
+      "level": 2
     }
   ]
 }

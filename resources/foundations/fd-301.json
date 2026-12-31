@@ -2344,6 +2344,160 @@
       "type": "Video",
       "url": "https://www.youtube.com/watch?v=070mFn0mq8c",
       "author": "Chinese Zero to Hero"
+    },
+    {
+      "title": "AI Recipes to Practice Language Learning - UVA Teaching Hub",
+      "type": "Course",
+      "url": "https://teaching.virginia.edu/resources/ai-recipes-to-practice-language-learning",
+      "author": "University of Virginia",
+      "level": 2
+    },
+    {
+      "title": "Build reading fluency with Reading Coach",
+      "type": "Course",
+      "url": "https://learn.microsoft.com/en-us/training/modules/build-reading-fluency-reading-coach/",
+      "author": "Microsoft Learn",
+      "level": 1
+    },
+    {
+      "title": "Getting started with AI in the language classroom | TeachingEnglish | British Council",
+      "type": "Article",
+      "url": "https://www.teachingenglish.org.uk/professional-development/teachers/using-digital-technologies/getting-started-ai-language-classroom",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "Sarvenaz Hatami: ChatGPT for Language Learning | California State University Long Beach",
+      "type": "Article",
+      "url": "https://www.csulb.edu/academic-technology-services/faculty-connections/page/sarvenaz-hatami-chatgpt-for-language-learning",
+      "author": "California State University Long Beach",
+      "level": 2
+    },
+    {
+      "title": "The risks and benefits of AI | TeachingEnglish | British Council",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/upper-intermediate-b2/risks-and-benefits-ai",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "Generative AI, Language Resource Center - Wesleyan University",
+      "type": "Docs",
+      "url": "https://www.wesleyan.edu/cgs/lrc/teachingresources/gen_ai.html",
+      "author": "Wesleyan University",
+      "level": 1
+    },
+    {
+      "title": "Spring AI and Pedagogy Workshop :: Digital Humanities @ Stanford",
+      "type": "Article",
+      "url": "https://digitalhumanities.stanford.edu/ai-and-pedagogy-workshop/",
+      "author": "Stanford",
+      "level": 2
+    },
+    {
+      "title": "Learn a New Language by Speaking With ChatGPT",
+      "type": "Video",
+      "url": "https://www.youtube.com/watch?v=OkWVpP-RzPs",
+      "author": "Join AI Lab",
+      "level": 2
+    },
+    {
+      "title": "Lesson plan: My AI teacher",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/pre-intermediate-a2/my-ai-teacher",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "AI for Student Success | CITT | University of Florida",
+      "type": "Course",
+      "url": "https://citt.it.ufl.edu/resources/artificial-intelligence/ai-for-students/",
+      "author": "University of Florida",
+      "level": 2
+    },
+    {
+      "title": "Using AI to personalise learning materials and activities | British Council",
+      "type": "Article",
+      "url": "https://africa.teachingenglish.org.uk/skills/tips/ai-personalised-learning-materials",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "ACTFL | AI Interchange - AI Conversation for World Language Students",
+      "type": "Course",
+      "url": "https://www.actfl.org/educator-resources/resources/ai-interchange",
+      "author": "ACTFL",
+      "level": 2
+    },
+    {
+      "title": "Generative AI and the language classroom | TeachingEnglish | British Council",
+      "type": "Article",
+      "url": "https://www.teachingenglish.org.uk/professional-development/teachers/using-digital-technologies/generative-ai-and-language-classroom",
+      "author": "British Council",
+      "level": 2
+    },
+    {
+      "title": "Lesson plan: What is AI?",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/intermediate-b1/what-ai",
+      "author": "British Council",
+      "level": 1
+    },
+    {
+      "title": "AI and ethics in education - B2/C1 lesson plan",
+      "type": "Course",
+      "url": "https://www.teachingenglish.org.uk/teaching-resources/teaching-secondary/lesson-plans/advanced-c1/ai-and-ethics-education",
+      "author": "British Council",
+      "level": 3
+    },
+    {
+      "title": "AI and Language Learning: Practice Conversation Skills - HumTech - UCLA",
+      "type": "Docs",
+      "url": "https://humtech.ucla.edu/instruction/ai-and-language-learning-practice-conversation-skills/",
+      "author": "UCLA",
+      "level": 2
+    },
+    {
+      "title": "AI in Language Learning  - HumTech - UCLA",
+      "type": "Article",
+      "url": "https://humtech.ucla.edu/instructional-support/ai-toolkit-for-the-humanities-classroom/ai-in-language-learning/",
+      "author": "UCLA",
+      "level": 2
+    },
+    {
+      "title": "From Prompt to Dialogue: Blackboard AI Conversation Role-plays in Languages – T&L Exchange",
+      "type": "Article",
+      "url": "https://sites.reading.ac.uk/t-and-l-exchange/2026/06/11/from-prompt-to-dialogue-blackboard-ai-conversation-role-plays-in-languages/",
+      "author": "University of Reading",
+      "level": 2
+    },
+    {
+      "title": "Assessing the Usability of ChatGPT for Formal English Language Learning",
+      "type": "Article",
+      "url": "https://www.mdpi.com/2254-9625/13/9/140",
+      "author": "European Journal of Investigation in Health, Psychology and Education",
+      "level": 3
+    },
+    {
+      "title": "ChatGPT: Initial Implications for Language Teaching and Learning | JALT Publications",
+      "type": "Article",
+      "url": "https://jalt-publications.org/articles/28349-chatgpt-initial-implications-language-teaching-and-learning",
+      "author": "JALT",
+      "level": 2
+    },
+    {
+      "title": "Incorporating AI in foreign language education: An investigation into ChatGPT’s effect on foreign language learners | Education and Information Technologies | Springer Nature Link",
+      "type": "Article",
+      "url": "https://link.springer.com/article/10.1007/s10639-024-12574-6",
+      "author": "Springer",
+      "level": 3
+    },
+    {
+      "title": "Can You Use ChatGPT to Practice Languages?",
+      "type": "Article",
+      "url": "https://blog.duolingo.com/chatbot-language-practice/",
+      "author": "Duolingo",
+      "level": 2
     }
   ]
 }

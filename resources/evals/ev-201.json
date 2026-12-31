@@ -1638,6 +1638,97 @@
       "type": "Paper",
       "url": "https://papers.neurips.cc/paper_files/paper/2024/hash/085185ea97db31ae6dcac7497616fd3e-Abstract-Datasets_and_Benchmarks_Track.html",
       "author": "NeurIPS 2024"
+    },
+    {
+      "title": "Evaluation",
+      "type": "Course",
+      "url": "https://huggingface.co/learn/llm-course/en/chapter11/5",
+      "author": "Hugging Face",
+      "level": 3
+    },
+    {
+      "title": "Production ML systems: Deployment testing | Machine Learning | Google for Developers",
+      "type": "Docs",
+      "url": "https://developers.google.com/machine-learning/crash-course/production-ml-systems/deployment-testing",
+      "author": "Google",
+      "level": 2
+    },
+    {
+      "title": "Run evaluations from the Microsoft Foundry portal - Microsoft Foundry | Microsoft Learn",
+      "type": "Docs",
+      "url": "https://learn.microsoft.com/en-us/azure/ai-studio/how-to/evaluate-generative-ai-app",
+      "author": "Microsoft",
+      "level": 2
+    },
+    {
+      "title": "Evaluate and Improve a RAG App",
+      "type": "Course",
+      "url": "https://docs.ragas.io/en/latest/howtos/applications/evaluate-and-improve-rag/",
+      "author": "Ragas",
+      "level": 3
+    },
+    {
+      "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
+      "type": "Course",
+      "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement/guides/agent_improvement_loop/readme",
+      "author": "OpenAI",
+      "level": 3
+    },
+    {
+      "title": "Tutorial: Perform evaluation using the console | Gemini platform | Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation/genai-console",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Evaluate generative AI agents using the GenAI Client in Gemini platform SDK  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation/agents-client",
+      "author": "Google Cloud",
+      "level": 3
+    },
+    {
+      "title": "Evaluate a simple RAG system",
+      "type": "Course",
+      "url": "https://docs.ragas.io/en/v0.3.8/tutorials/rag/",
+      "author": "Ragas",
+      "level": 3
+    },
+    {
+      "title": "A quick tour · Hugging Face",
+      "type": "Docs",
+      "url": "https://huggingface.co/docs/evaluate/a_quick_tour",
+      "author": "Hugging Face",
+      "level": 2
+    },
+    {
+      "title": "Evaluate a prompt",
+      "type": "Course",
+      "url": "https://docs.ragas.io/en/latest/tutorials/prompt/",
+      "author": "Ragas",
+      "level": 3
+    },
+    {
+      "title": "Case Study: Putting Evals Into Production",
+      "type": "Article",
+      "url": "https://hamel.dev/notes/llm/ai-product-engineering/evals-production.html",
+      "author": "Hamel Husain",
+      "level": 3
+    },
+    {
+      "title": "Tutorial: Perform evaluation using the Python SDK  |  Gemini platform  |  Google Cloud Documentation",
+      "type": "Docs",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation/quickstart",
+      "author": "Google Cloud",
+      "level": 2
+    },
+    {
+      "title": "Run an evaluation from the Playground - Docs by LangChain",
+      "type": "Docs",
+      "url": "https://docs.langchain.com/langsmith/run-evaluation-from-playground",
+      "author": "LangChain",
+      "level": 2
     }
   ]
 }

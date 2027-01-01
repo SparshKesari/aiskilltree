@@ -8007,6 +8007,12 @@
       "url": "https://github.com/LambdaTest/kane-cli",
       "author": "TestMu AI",
       "level": 2
-    }
-  ]
+    },
+    {
+      "title": "How to Run GitHub Actions Jobs on TestMu Embody Runners",
+      "type": "Docs",
+      "url": "https://www.testmuai.com/support/docs/embody-runners/",
+      "author": "TestMu AI",
+      "level": 2
+    }  ]
 }
